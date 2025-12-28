@@ -1,0 +1,2519 @@
+{
+  "route": {
+    "routeId": "PH",
+    "routeShortName": "SPL",
+    "routeLongName": "LRT Sri Petaling Line",
+    "routeType": "LRT",
+    "routeColor": "76232f",
+    "isActive": true,
+    "description": "The LRT Sri Petaling Line serves as a critical backbone of the Klang Valley Integrated Transit System, connecting Kuala Lumpur's city center with its densely populated southern suburbs. Designated as Line 4 on transit maps and identified by its signature maroon color, the route begins at Sentul Timur in the north, sharing tracks with the Ampang Line through the central business district before diverging at Chan Sow Lin. From this junction, the line heads south to serve major residential and commercial hubs including Bandar Tasik Selatan, Bukit Jalil, Puchong, and Kinrara, finally terminating at Putra Heights. It acts as a vital commuter link, offering seamless connectivity through key interchanges such as Masjid Jamek, Hang Tuah, and the integrated transport hub at Bandar Tasik Selatan, which connects to KTM Komuter and airport transit services. Originally developed as part of the System Transit Aliran Ringan (STAR) network, the line’s history is deeply intertwined with Malaysia’s hosting of the 1998 Commonwealth Games. The southern branch towards Bukit Jalil was prioritized to transport spectators to the National Sports Complex, marking a pivotal moment in the nation's public transport development. For over a decade, the line terminated at Sri Petaling, but the landscape changed significantly with the completion of the LRT Extension Project (LEP) in 2016. This expansion extended the track by nearly 18 kilometers through Puchong, adding significant coverage and closing the transit loop by connecting with the Kelana Jaya Line at Putra Heights. A notable operational feature of the Sri Petaling Line is its use of high-capacity, six-car trains (AMY) which replaced older rolling stock to accommodate growing ridership. The engineering along the Puchong stretch is particularly distinctive, as the elevated guideways often run parallel to and above the Damansara-Puchong Expressway (LDP), creating a futuristic visual corridor through the suburbs. Furthermore, the Putra Heights terminus stands out as a cross-platform interchange, allowing passengers to transfer effortlessly between the Sri Petaling and Kelana Jaya lines on the same level, significantly enhancing transit efficiency across Greater Kuala Lumpur."
+  },
+  "stations": [
+    {
+      "stopId": "SP31",
+      "stopName": "Putra Heights",
+      "stopLat": 2.996016,
+      "stopLon": 101.575521,
+      "routeId": "PH",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.575521,
+          2.996016
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "Jet Bus",
+          "tenant": "Perkhidmatan Hafeena S/B",
+          "category": "Service"
+        },
+        {
+          "name": "7-Eleven",
+          "tenant": "7-Eleven Malaysia Sdn Bhd",
+          "category": "Convenience Store"
+        },
+        {
+          "name": "Vretail",
+          "tenant": "VRetail Solutions Sdn Bhd",
+          "category": "Vending Machine"
+        },
+        {
+          "name": "Atlas VM",
+          "tenant": "Atlas Vending (M) Sdn Bhd",
+          "category": "Vending Machine"
+        },
+        {
+          "name": "Diolko Parcel Hub",
+          "tenant": "Diolko Logistics (M) Sdn Bhd",
+          "category": "Postal Kiosk"
+        },
+        {
+          "name": "Zero Power Station",
+          "tenant": "Zero Healthcare Sdn Bhd",
+          "category": "Massage Chair"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "76232f",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Putra Heights to Sentul Timur",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 1
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Putra Heights",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 29
+        }
+      ],
+      "isActive": true,
+      "description": "Putra Heights LRT station stands as a pivotal transit hub within the RapidKL rail network, located in the residential township of Putra Heights in Subang Jaya, Selangor. Designated with the station codes SP31 and KJ37, it holds the unique distinction of serving as the southern terminus for both the Sri Petaling Line and the Kelana Jaya Line. This dual-terminus status makes it a critical interchange point, allowing commuters to transfer seamlessly between these two major LRT arteries without needing to travel into the Kuala Lumpur city center to switch lines. The station serves a wide catchment area, bridging the connectivity gap for residents in Subang Jaya, USJ, Puchong, and Shah Alam. Designed as an elevated structure, the station is fully modern and complies with universal design standards, featuring essential accessibility facilities such as lifts, escalators, and tactile paving to assist persons with disabilities, ensuring a comfortable transit experience for all demographics.\n\nThe station derives its name directly from the surrounding master-planned township, Putra Heights, which was developed by Sime Darby Property starting in the late 1990s. The word \"Putra\" is of Sanskrit origin, meaning \"son\" or \"prince\" in Malay, and is a frequent element in Malaysian toponymy, often used to pay homage to Tunku Abdul Rahman Putra Al-Haj, the country's first Prime Minister, or to signify national significance as seen in Putrajaya. The \"Heights\" suffix reflects the undulating topography of the area, particularly the presence of Bukit Cermin, which serves as a backdrop to the development. The station officially opened its doors to the public on June 30, 2016, marking the culmination of the LRT Extension Project (LEP). This opening was a significant milestone in Klang Valley's public transport history, as it effectively linked the extended Kelana Jaya and Sri Petaling lines, creating a comprehensive rail loop for the southwestern suburbs.\n\nBeyond its function as a rail interchange, the Putra Heights station is notable for its role as an integrated transport node. One of its most distinct features is its function as a departure point for the Jet Bus service, which provides direct, affordable shuttle connectivity to the Kuala Lumpur International Airport (KLIA) and KLIA2. This service makes the station a popular choice for travelers from Subang and Puchong who wish to avoid driving to the airport. Architecturally, the station features a high roof and open-air platforms typical of the extension line's design language, maximizing natural ventilation. The track layout includes four tracks and two island platforms to accommodate the termination and turnaround operations of two separate lines simultaneously, a complex configuration compared to standard intermediate stations.\n\nThe immediate vicinity of the station is characterized by established residential neighborhoods and commercial conveniences. Within walking distance or a short feeder bus ride, commuters can access the Giant Hypermarket Putra Heights, which serves as a primary retail destination for the community. The station also services the Kingsley International School, located on a nearby rise that dominates the local skyline. Other notable residential enclaves served by the station include The Glades and Laman Putra, which are known for their upscale housing. By integrating rail connectivity with local bus services and airport shuttles, the Putra Heights station has transformed from a quiet terminus into a bustling gateway for the southern Klang Valley corridor."
+    },
+    {
+      "stopId": "SP29",
+      "stopName": "Puchong Prima",
+      "stopLat": 2.999808,
+      "stopLon": 101.596692,
+      "routeId": "PH",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.596692,
+          2.999808
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "myNEWS.com",
+          "tenant": "MyNews Retail Sdn Bhd",
+          "category": "Convenience Store"
+        },
+        {
+          "name": "7-Eleven",
+          "tenant": "7-Eleven Malaysia Sdn Bhd",
+          "category": "Convenience Store"
+        },
+        {
+          "name": "Zero Power Station",
+          "tenant": "Zero Healthcare Sdn Bhd",
+          "category": "Massage Chair"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "76232f",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Putra Heights to Sentul Timur",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 2
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Putra Heights",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 28
+        }
+      ],
+      "isActive": true,
+      "description": "Puchong Prima LRT station, designated as station SP29, is a key elevated rapid transit stop on the Sri Petaling Line, serving the bustling township of Puchong in Selangor, Malaysia. Situated strategically within the Taman Puchong Prima residential area, the station acts as a vital transportation hub for local residents, providing a direct rail link to Kuala Lumpur city center and neighboring suburbs like Putra Heights and Bandar Kinrara. The station follows the architectural language of the Line Extension Project (LEP), featuring an elevated island platform design covered by a large, distinctively curved roof that offers shelter from the tropical weather. Designed with inclusivity in mind, the station is fully accessible to passengers with disabilities, incorporating facilities such as elevators, ramps, and tactile paving for the visually impaired to ensure seamless mobility for all commuters.\n\nThe station derives its name directly from the surrounding township, \"Puchong Prima.\" The word \"Puchong\" is historically believed to have originated from the \"Burung Puchong\" (Purple Heron), a bird commonly found in the mining ponds that once characterized the area, or potentially from an old type of produce bin used in the early agricultural days. The suffix \"Prima\" denotes the specific development phase or neighborhood identity, implying quality or \"prime\" status. Officially opened to the public on June 30, 2016, Puchong Prima was part of the significant LRT Extension Project which extended the Sri Petaling Line from Sri Petaling to Putra Heights, marking a major milestone in the modernization of the Klang Valley's public transport infrastructure.\n\nOne of the notable aspects of the Puchong Prima station is its role in mitigating the heavy traffic congestion often experienced on the Damansara-Puchong Expressway (LDP). Before the station's construction, residents relied heavily on private vehicles and buses to navigate the congested corridors of Puchong. The station is equipped with essential amenities including a dedicated Muslim prayer room (Surau) and restrooms, catering to the daily needs of commuters. The station's layout is designed to handle the significant morning and evening peak hour crowds typical of a dense residential suburb, with efficient flow management from the street-level concourse up to the platforms.\n\nIn terms of its immediate surroundings, the station is deeply integrated into the local community fabric. It is located adjacent to the Puchong Prima Commercial Centre, a vibrant hub of activity housing various retail outlets, banks, and eateries that serve the daily needs of the populace. A pedestrian bridge connects the station directly to these commercial rows, enhancing safety and convenience for pedestrians crossing the busy roads below. Nearby landmarks include the OTK Supermarket, which is a popular grocery destination for locals, as well as educational institutions such as SMK Puchong Permai located a short distance away. The station's proximity to these amenities makes it a convenient focal point for the neighborhood, transforming Puchong Prima from a strictly residential zone into a connected and accessible transit-oriented community."
+    },
+    {
+      "stopId": "SP28",
+      "stopName": "Puchong Perdana",
+      "stopLat": 3.007913,
+      "stopLon": 101.605021,
+      "routeId": "PH",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.605021,
+          3.007913
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "Atlas VM",
+          "tenant": "Atlas Vending (M) Sdn Bhd",
+          "category": "Vending Machine"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "76232f",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Putra Heights to Sentul Timur",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 3
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Putra Heights",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 27
+        }
+      ],
+      "isActive": true,
+      "description": "Puchong Perdana LRT station is an elevated rapid transit facility located in the bustling township of Puchong, Selangor. Serving the Sri Petaling Line with the station code SP28, it acts as a critical connectivity node for the dense residential neighborhoods south of Kuala Lumpur. The station is situated directly above Persiaran Puchong Perdana, offering convenient access to commuters residing in Taman Puchong Perdana, Taman Puchong Indah, and the surrounding areas. As part of the modern infrastructure developed for the RapidKL network, the station is fully equipped with universal access features, including lifts, escalators, and tactile guidance for the visually impaired, ensuring a seamless travel experience for all passengers. It serves as a vital alternative to road transport, alleviating some of the traffic pressure on the frequently congested Damansara-Puchong Expressway (LDP).\n\nThe station derives its name directly from the housing estate it serves, Taman Puchong Perdana. In the Malay language, \"Perdana\" translates to \"Prime\" or \"Premier,\" a common suffix in Malaysian urban planning used to denote major residential or commercial developments. The station officially opened its doors to the public on June 30, 2016, as part of the significant LRT Extension Project (LEP). This extension extended the Sri Petaling Line from Sri Petaling station all the way to Putra Heights, integrating the Puchong district into the Klang Valley's integrated rail transit map for the first time. Prior to its opening, residents relied heavily on bus services to connect to the nearest rail lines, making this station a transformative addition to the local public transport landscape.\n\nA notable characteristic of the Puchong Perdana station is its visual and geographic relationship with the stunning Masjid As-Salam, commonly known as the \"Floating Mosque of Puchong.\" Located just a short distance away on the edge of the Puchong Perdana Lake, the mosque's golden dome and minarets are visible from the station platform and surrounding viaducts, providing a scenic backdrop against the suburban skyline. The station's elevated design allows for cross-breeze ventilation and offers commuters a vantage point over the busy localized traffic circles and commercial rows below.\n\nStrategically positioned within a mature township, Puchong Perdana station serves several key landmarks and commercial hubs. It is within walking distance of the Puchong Perdana Complex, a long-standing local shopping center, and the newer Hilton Garden Inn Puchong, which is attached to the M Square commercial development. The station also facilitates access to essential community services and educational institutions, including SMK Puchong Perdana and SK Puchong Perdana. By linking these local landmarks with the greater Kuala Lumpur area, the station supports both the daily commute of residents and the commercial vitality of the Puchong district."
+    },
+    {
+      "stopId": "SP27",
+      "stopName": "Bandar Puteri",
+      "stopLat": 3.017111,
+      "stopLon": 101.612855,
+      "routeId": "PH",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.612855,
+          3.017111
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "myNEWS.com",
+          "tenant": "MyNews Retail Sdn Bhd",
+          "category": "Convenience Store"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "76232f",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Putra Heights to Sentul Timur",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 4
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Putra Heights",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 26
+        }
+      ],
+      "isActive": true,
+      "description": "Bandar Puteri LRT station, identified by the station code SP27, serves as a significant transportation node on the Sri Petaling Line within the RapidKL rail network. Located in the heart of the Bandar Puteri Puchong township in Selangor, Malaysia, this elevated station is strategically positioned along the busy Damansara-Puchong Expressway (LDP). It was constructed as part of the Sri Petaling Line Extension Project (LEP), which successfully connected the line from its previous terminus to the interchange at Putra Heights. The station is designed to serve the high-density commercial and residential areas of Puchong, providing a vital alternative to road transport in a district known for heavy traffic congestion. Its architecture follows the modern design language of the extension line, featuring a high, curved roof that promotes natural airflow and shelters the island platform, while offering full accessibility features including lifts, escalators, and tactile paving for the visually impaired.\n\nThe name \"Bandar Puteri\" translates directly from Malay to English as \"Princess Town,\" where \"Bandar\" means town or city and \"Puteri\" denotes a princess. The name originates from the surrounding township, a mature and affluent mixed-development project spearheaded by IOI Properties Group. The choice of name reflects a branding strategy intended to convey elegance, prestige, and high status, a common practice in Malaysian property development during the late 20th and early 21st centuries. While there are no ancient historical legends of royalty specific to the immediate construction site, the name has become synonymous with the commercial vibrancy and upscale residential enclaves that define the area today.\n\nSince commencing operations on March 31, 2016, Bandar Puteri station has established itself as a key stop for business commuters. A notable characteristic of the station's catchment area is its status as the unofficial \"financial hub\" of Puchong. The commercial blocks flanking the station house an unusually high concentration of major domestic and international bank branches, making the station a primary destination for financial services and business commerce. Additionally, the station sits adjacent to the sprawling IOI Mall Puchong catchment area, though it serves a more localized commercial crowd compared to the nearby IOI Puchong Jaya station. The station also features a dedicated feeder bus service hub, linking it to deeper residential areas within the township.\n\nTravelers exiting the station find themselves in a bustling commercial district filled with notable landmarks and amenities. The most prominent nearby development is the Puchong Financial Corporate Centre (PFCC), which includes MSC-status office towers and the Four Points by Sheraton hotel, serving as a landmark for corporate activity in the region. The area is also famous for its extensive culinary scene, with rows of shophouses offering everything from local hawker fare to international cuisine. Nearby, the Puteri Mart provides a modern wet market and food court experience for locals. The station also serves as a gateway to the nearby Columbia Asia Hospital and the lush, landscaped residential precincts that make up the core of the Bandar Puteri township."
+    },
+    {
+      "stopId": "SP26",
+      "stopName": "Taman Perindustrian Puchong",
+      "stopLat": 3.022814,
+      "stopLon": 101.613514,
+      "routeId": "PH",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.613514,
+          3.022814
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "Kedai Anda & Café Anda",
+          "tenant": "Koperasi Pertubuhan Amal Uncle Kentang Malaysia",
+          "category": "Convenient Store"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "76232f",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Putra Heights to Sentul Timur",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 5
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Putra Heights",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 25
+        }
+      ],
+      "isActive": true,
+      "description": "Taman Perindustrian Puchong LRT station is a key stop on the Sri Petaling Line, identified by the station code SP26. Located in the bustling township of Puchong within the state of Selangor, this elevated station plays a vital role in connecting the area's workforce to the wider Klang Valley rail network. Strategically positioned along the busy Damansara-Puchong Expressway (LDP), the station offers a convenient public transport alternative to the frequently congested highway. As part of the LRT Extension Project (LEP), the station features a modern, functional design with an island platform configuration, ensuring efficient passenger movement. The facility is fully equipped with universal access features, including lifts, escalators, and tactile paving for the visually impaired, making it compliant with accessibility standards for passengers with disabilities.\n\nThe name \"Taman Perindustrian Puchong\" is derived from the Malay language, translating directly to \"Puchong Industrial Park.\" This straightforward nomenclature reflects the primary land use of the immediate surroundings, which consists of light industrial zones, showrooms, and commercial factories. \"Taman\" is a common prefix for neighborhoods or estates in Malaysia, while \"Perindustrian\" indicates the industrial nature of the precinct. The station was officially opened to the public on March 31, 2016, as part of the Phase 2 extension of the Sri Petaling Line, which significantly expanded rail connectivity into the heart of Puchong and towards Putra Heights. Its opening marked a shift in the local commute, providing a reliable rail option for thousands of employees working in the adjacent industrial and commercial sectors.\n\nWhile the station is utilitarian in design, it serves as a critical node in Puchong's economic corridor. One interesting characteristic of the station is its placement sandwiched between the highway and the commercial shop lots, requiring pedestrian bridges to safely navigate passengers across the wide and busy LDP traffic. Unlike stations that primarily serve residential housing, Taman Perindustrian Puchong sees a distinct rhythm of passenger traffic that aligns heavily with business hours, reflecting the working population of the area. The station environment is typically bustling during peak morning and evening rush hours, serving as a transit point for office workers and industrial staff alike.\n\nThe immediate vicinity of the station is defined by a mix of commercial and industrial landmarks. It is situated near the bustling Kompleks Roplex and is within reasonable proximity to the Puchong Financial Corporate Centre (PFCC), a major MSC Cybercentre status building that anchors the business district. The station also provides access to the Four Points by Sheraton Puchong, a notable hospitality landmark in the area. Furthermore, the surrounding streets are lined with various furniture showrooms, hardware suppliers, and automotive service centers that characterize the industrial park, making the station a convenient stop for those visiting these specific businesses."
+    },
+    {
+      "stopId": "SP25",
+      "stopName": "Pusat Bandar Puchong",
+      "stopLat": 3.033194,
+      "stopLon": 101.616057,
+      "routeId": "PH",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.616057,
+          3.033194
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "myNEWS.com",
+          "tenant": "MyNews Retail Sdn Bhd",
+          "category": "Convenience Store"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "76232f",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Putra Heights to Sentul Timur",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 6
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Putra Heights",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 24
+        }
+      ],
+      "isActive": true,
+      "description": "Pusat Bandar Puchong LRT station, designated as station SP25, serves as a vital transportation hub within the Sri Petaling Line network. Located in the bustling township of Puchong in Selangor, Malaysia, this elevated station is strategically positioned to serve the dense commercial and residential areas of the town center. The station operates as part of the RapidKL rail system and plays a crucial role in alleviating traffic congestion along the notorious Damansara-Puchong Expressway (LDP), which runs directly parallel to the station structure. As a modern facility, it is fully equipped with universal access features, including elevators, tactile paving for the visually impaired, and standard amenities such as restrooms and prayer rooms (surau), ensuring a comfortable commute for all passengers.\n\nThe name \"Pusat Bandar Puchong\" directly translates from Malay to English as \"Puchong Town Centre.\" This nomenclature accurately reflects the station's geographical and functional position within the heart of the Puchong district. Puchong itself has evolved from a historic tin mining and rubber plantation area into a major urban agglomeration. The \"Pusat Bandar\" designation highlights the area's status as a primary commercial zone, distinct from neighboring residential precincts like Bandar Puteri or Puchong Jaya. The station was commissioned as part of the LRT Extension Project (LEP), specifically under Phase 2, and officially commenced operations on March 31, 2016. This extension significantly improved connectivity for the residents of Puchong, linking them directly to Kuala Lumpur city center and other suburbs without necessitating a transfer to other transit modes.\n\nArchitecturally, the station follows the standardized design of the Sri Petaling Line extension, featuring a high roof for natural ventilation and protection from tropical weather. A distinguishing feature of the Pusat Bandar Puchong station is its pedestrian connectivity. It features a prominent pedestrian overhead bridge that spans across the wide and busy LDP highway. This bridge is essential for commuter safety, allowing passengers to cross between the station and the commercial areas on the opposite side of the expressway without interacting with the heavy vehicular traffic below. This connectivity has made the station a focal point for the surrounding neighborhoods, integrating public transit with the local pedestrian network effectively.\n\nIn terms of nearby landmarks and commercial generators, the station is heavily utilized by shoppers and workers visiting the immediate area. The most notable landmark served by this station is the massive Lotus's Puchong hypermarket (formerly known as Tesco Puchong), which is situated practically adjacent to the station premises. The pedestrian bridge provides direct access to the hypermarket's vicinity, making it incredibly convenient for grocery shoppers. Additionally, the station serves the vibrant commercial rows of Pusat Bandar Puchong, which house numerous banks, restaurants, and corporate offices. Across the highway, accessible via the bridge, lies the SetiaWalk mixed-use development, known for its entertainment outlets, retail spaces, and water features. While the nearby IOI Mall is primarily served by the neighboring IOI Puchong Jaya station, Pusat Bandar Puchong remains a key entry point for the wider commercial district that defines this energetic Selangor township."
+    },
+    {
+      "stopId": "SP24",
+      "stopName": "IOI Puchong Jaya",
+      "stopLat": 3.048101,
+      "stopLon": 101.62095,
+      "routeId": "PH",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.62095,
+          3.048101
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "Atlas VM",
+          "tenant": "Atlas Vending (M) Sdn Bhd",
+          "category": "Vending Machine"
+        },
+        {
+          "name": "Szindore VM",
+          "tenant": "Getlink Resources",
+          "category": "Vending Machine"
+        },
+        {
+          "name": "Zero Power Station",
+          "tenant": "Zero Healthcare Sdn Bhd",
+          "category": "Massage Chair"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "76232f",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Putra Heights to Sentul Timur",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 7
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Putra Heights",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 23
+        }
+      ],
+      "isActive": true,
+      "description": "IOI Puchong Jaya (SP24) is a prominent light rapid transit (LRT) station situated in the bustling township of Puchong Jaya, Selangor. Serving as a key stop on the Sri Petaling Line, the station is strategically elevated above the Damansara–Puchong Expressway (LDP), one of the busiest and most vital arterial highways in the Klang Valley. It functions as a critical transport hub for residents and commuters traveling between the densely populated Puchong district and the city center of Kuala Lumpur. As part of the modern infrastructure expansion in the region, the station helps alleviate the notorious traffic congestion often experienced on the highway below. The facility is designed with full accessibility in mind, featuring elevators, escalators, and tactile paving to ensure safe and convenient access for all passengers, including the elderly and persons with disabilities.\n\nThe station derives its name from the surrounding township, Bandar Puchong Jaya, and the iconic IOI Mall located directly adjacent to the site. The acronym \"IOI\" refers to IOI Properties Group, the major developer responsible for transforming this area from former mining land and plantations into a thriving residential and commercial hub. Historically, the company name stood for \"Industrial Oxygen Incorporated\" before the conglomerate diversified into property development and palm oil plantations. The suffix \"Jaya,\" meaning \"success\" or \"victory\" in Malay, is a standard appellation for developed townships in Malaysia. The station commenced operations in 2016 as part of the LRT Extension Project (LEP), which extended the Sri Petaling Line from Sri Petaling to Putra Heights, significantly transforming the public transport landscape for the Puchong community.\n\nA defining feature of the IOI Puchong Jaya station is its seamless pedestrian integration with the surrounding commercial zone. It features a direct pedestrian overhead bridge that links the station concourse to IOI Mall Puchong, allowing commuters to safely cross the wide and busy LDP highway without engaging with street-level traffic. This bridge also connects to the business center across the highway, making the station a dual-sided entry point for the commercial district. The station's architecture reflects the standardized, functional modern aesthetic of the line extension, utilizing high, curved roofs to provide shelter from tropical rain while maximizing natural ventilation.\n\nThe immediate vicinity is anchored by IOI Mall Puchong, one of the longest-standing and most popular shopping complexes in the southern Klang Valley, which draws significant footfall to the station on weekends and public holidays. Beyond the mall, the station serves the IOI Business Park and the Puchong Financial Corporate Centre (PFCC), a major commercial hub housing various multinational offices and the Four Points by Sheraton hotel. Additionally, the Binary University of Management & Entrepreneurship is located within walking distance, making the station a convenient transit point for students. The surrounding area is a vibrant mix of banks, restaurants, and retail shophouses, cementing IOI Puchong Jaya as a central pulse point for commerce and lifestyle in Puchong."
+    },
+    {
+      "stopId": "SP22",
+      "stopName": "Kinrara BK5",
+      "stopLat": 3.050506,
+      "stopLon": 101.644294,
+      "routeId": "PH",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.644294,
+          3.050506
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "myNEWS.com",
+          "tenant": "MyNews Retail Sdn Bhd",
+          "category": "Convenience Store"
+        },
+        {
+          "name": "VRetail",
+          "tenant": "NaN",
+          "category": "Vending Machine"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "76232f",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Putra Heights to Sentul Timur",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 8
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Putra Heights",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 22
+        }
+      ],
+      "isActive": true,
+      "description": "Kinrara BK5 is a pivotal light rapid transit station located in the mature township of Bandar Kinrara in Puchong, Selangor. Assigned the station code SP22, it operates on the Sri Petaling Line and serves as a vital transportation hub for the dense residential neighborhoods of Bandar Kinrara, specifically servicing Sections 1 through 5. The station was constructed as part of the LRT Line Extension Project (LEP), which significantly expanded the rail network from Sri Petaling into the heart of Puchong and Putra Heights. Situated along the busy Bukit Jalil Highway, the elevated station offers a strategic alternative to road transport, helping to alleviate traffic congestion on the Damansara-Puchong Expressway (LDP) and Jalan Puchong. The station architecture follows the modern, functional design language of the extension line, featuring high ceilings for natural ventilation, island platforms, and full accessibility features including tactile paving, lifts, and escalators to accommodate all passengers, including the elderly and persons with disabilities.\n\nThe name \"Kinrara\" is deeply rooted in the area's history, originating from the Kinrara Estate, a vast rubber plantation that occupied the land before its conversion into residential and commercial developments beginning in the late 20th century. The name itself is believed to be of Scottish origin, likely named after Kinrara in the Highlands of Scotland, a common practice among British colonial planters who named their estates after familiar locations back home. The suffix \"BK5\" refers to Bandar Kinrara Section 5, the specific precinct where the station is physically located. The station officially opened its doors to the public on October 31, 2015, as part of the first phase of the Sri Petaling Line extension, marking a new era of connectivity for the residents of Puchong who previously had limited access to urban rail transit.\n\nA distinguishing feature of the Kinrara BK5 station is its location directly adjacent to the Kinrara Oval, the premier cricket stadium in Malaysia. This makes the station a crucial logistical point during major domestic and international cricket tournaments, as it allows spectators and athletes easy access to the venue. In 2017, the station saw increased activity when the Kinrara Oval hosted events for the Southeast Asian Games (SEA Games). Furthermore, the station is equipped with a designated Park and Ride facility, encouraging residents from the wider Puchong area to park their vehicles and commute into the Kuala Lumpur city center via rail, thereby promoting sustainable urban mobility.\n\nThe immediate vicinity of the station is anchored by the Giant Hypermarket Bandar Kinrara, a large retail complex that serves as a primary shopping destination for the local community. The hypermarket is easily accessible from the station, making it convenient for commuters to run errands on their way home. Beside the station lies Eight Kinrara, a mixed-use development featuring serviced apartments and retail lots that integrates with the transit node. Other notable landmarks within a short radius include the SMK Seksyen 3 Bandar Kinrara and SMK Seksyen 4 Bandar Kinrara, serving the educational needs of the local population. To the north, the sprawling greens of the Kinrara Golf Club provide a scenic backdrop, further emphasizing the blend of suburban living and recreational facilities that defines the Bandar Kinrara township."
+    },
+    {
+      "stopId": "SP21",
+      "stopName": "Alam Sutera",
+      "stopLat": 3.0547,
+      "stopLon": 101.656468,
+      "routeId": "PH",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.656468,
+          3.0547
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "Atlas VM",
+          "tenant": "Atlas Vending (M) Sdn Bhd",
+          "category": "Vending Machine"
+        },
+        {
+          "name": "Hairun Mart Convenience",
+          "tenant": "Pasar Mini Annur",
+          "category": "Convenient Store"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "Lifts",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalators",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilets",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "76232f",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Putra Heights to Sentul Timur",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 9
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Putra Heights",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 21
+        }
+      ],
+      "isActive": true,
+      "description": "The Alam Sutera LRT station is an elevated rapid transit facility located in Kuala Lumpur, Malaysia, forming part of the Sri Petaling Line. Identified by the station code SP21, it is strategically positioned to serve the residential areas bordering Bukit Jalil and Bandar Kinrara. The station officially began operations on October 31, 2015, as part of the extensive LRT Extension Project (LEP), which extended the rail network from Sri Petaling to Putra Heights. Built alongside the Shah Alam Expressway (KESAS), the station features a modern architectural design consistent with other stations on the extension line, incorporating a high roof for natural ventilation and shelter from tropical weather. It is fully equipped with universal access features, including elevators, escalators, and tactile paving to assist visually impaired passengers, ensuring smooth connectivity for all commuters entering the rapid transit network.\n\nThe name \"Alam Sutera\" is derived directly from the adjacent residential neighborhood, Taman Alam Sutera, which the station primarily serves. In the Malay language, the word \"Alam\" translates to \"realm,\" \"nature,\" or \"world,\" while \"Sutera\" means \"silk.\" Together, the name evokes the imagery of a \"Silk Realm,\" a moniker likely chosen by developers to project an image of elegance, comfort, and tranquility for the low-density housing area. Unlike stations named after historic townships or major geographical features, Alam Sutera represents the wave of transit-oriented development in the Klang Valley where infrastructure names often reflect the immediate residential developments they support. The station stands as a testament to the urban expansion of Kuala Lumpur, catering to populations that have moved from the city center to the suburban outskirts.\n\nWhile it operates as a standard intermediate station rather than a major interchange hub, Alam Sutera plays a critical role in reducing traffic congestion on the adjacent KESAS highway by offering a viable public transport alternative for local residents. The station utilizes an island platform configuration and is often utilized by residents of the nearby condominiums and landed properties. One of the notable characteristics of this station is its visibility from the highway; it serves as a distinct landmark for motorists traveling between Subang Jaya and Kuala Lumpur. The station is designed to facilitate quick drop-offs and pick-ups, integrating into the daily commute of the surrounding community.\n\nThe immediate vicinity of the station is characterized by a mix of residential and institutional landmarks. Directly adjacent to the station is The Zest, a prominent mixed-use development consisting of serviced apartments and commercial retail lots, which relies heavily on the station for connectivity. Furthermore, the station provides convenient access to significant educational institutions that have relocated to the area to serve the growing population, including SJK(C) Lai Meng and the Tzu Chi International School. These schools are located within a short distance, making the station a potential transit point for students and staff. Although the area is primarily residential, the station also serves as a gateway to the broader Bukit Jalil area, known for its recreational parks and the National Stadium, which are just a few stops away on the same line."
+    },
+    {
+      "stopId": "SP20",
+      "stopName": "Muhibbah",
+      "stopLat": 3.062229,
+      "stopLon": 101.662552,
+      "routeId": "PH",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.662552,
+          3.062229
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "KK Super Mart",
+          "tenant": "KK Supermart & Superstore Sdn Bhd",
+          "category": "Convenience Store"
+        },
+        {
+          "name": "Star Empower Trading",
+          "tenant": "Star Empower Trading",
+          "category": "Gadget Kiosk"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "76232f",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Putra Heights to Sentul Timur",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 10
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Putra Heights",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 20
+        }
+      ],
+      "isActive": true,
+      "description": "Muhibbah LRT station is an elevated rapid transit station situated in Kuala Lumpur, Malaysia, serving the Sri Petaling Line. Identified by the station code SP20, it is strategically located along the busy Jalan Puchong corridor, bridging the gap between the established residential areas of Old Klang Road and the township of Puchong. As part of the LRT Extension Project (LEP) which commenced full operations in 2016, the station plays a crucial role in connecting high-density residential precincts to the wider Klang Valley integrated transit network. The station's architecture reflects the modern utilitarian design standard of the extension line, featuring a concourse level equipped with ticketing facilities and an upper platform level covered by a distinctively curved roof intended to provide natural ventilation and shelter from the tropical weather. Designed with inclusivity in mind, the station is fully accessible to universal design standards, featuring facilities such as lifts, escalators, and tactile paving for the visually impaired, ensuring ease of travel for all commuters.\n\nThe name \"Muhibbah\" carries significant cultural weight in the Malaysian context. Derived from an Arabic root, the Malay word *muhibbah* translates to \"goodwill,\" \"camaraderie,\" or \"harmony,\" and is often used to describe the harmonious coexistence of Malaysia's multi-ethnic society. The station specifically derives its name from the adjacent residential area, Taman Muhibbah, and the prominent People's Housing Project (PPR) known as PPR Muhibbah (Rumah Pangsa Muhibbah). This naming convention aligns with RapidKL's practice of identifying stations based on key local landmarks or established neighborhood names to facilitate easy navigation for passengers. The concept of *muhibbah* historically represents the spirit of unity, making it a fitting moniker for a public transport node intended to bring people together from various walks of life.\n\nAs a component of the Sri Petaling Line extension, the Muhibbah station contributes to the alleviation of traffic congestion along Jalan Puchong. Before the extension opened, residents in this area relied heavily on buses or private vehicles to reach the city center. The station features two side platforms flanking the double tracks, a standard configuration for the line. While it acts as a neighborhood-centric station rather than a major interchange hub, it serves a vital function as a connection point for the dense local population. The station is equipped with essential amenities including a *surau* (prayer room) for Muslim travelers and restrooms, ensuring a comfortable transit experience. It is located between the Awan Besar and Alam Sutera stations.\n\nIn terms of nearby landmarks and connectivity, the station primarily serves the residential communities of Kampung Muhibbah, Taman OUG (Overseas Union Garden), and Bukit OUG. The most immediate and recognizable landmark is the PPR Muhibbah flats, which are within walking distance, making the LRT a primary mode of transport for many residents living there. Additionally, the station provides access to commercial shop lots along the main road, offering various dining and retail options. The station is also situated near SJK (T) Ladang Bukit Jalil and serves as a convenient access point for the industrial and commercial lots scattered along the borders of Kuala Lumpur and Puchong."
+    },
+    {
+      "stopId": "SP19",
+      "stopName": "Awan Besar",
+      "stopLat": 3.062131,
+      "stopLon": 101.670555,
+      "routeId": "PH",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.670555,
+          3.062131
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "Atlas VM",
+          "tenant": "Atlas Vending (M) Sdn Bhd",
+          "category": "Vending Machine"
+        },
+        {
+          "name": "Diolko Parcel Hub",
+          "tenant": "Diolko Logistics (M) Sdn Bhd",
+          "category": "Postal Kiosk"
+        },
+        {
+          "name": "Zero Power Station",
+          "tenant": "Zero Healthcare Sdn Bhd",
+          "category": "Massage Chair"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "76232f",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Putra Heights to Sentul Timur",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 11
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Putra Heights",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 19
+        }
+      ],
+      "isActive": true,
+      "description": "Awan Besar is a prominent elevated rapid transit station situated on the Sri Petaling Line in Kuala Lumpur, Malaysia. Designated with the station code SP19, it serves as a vital transportation hub for the densely populated residential areas of Bukit Jalil, Overseas Union Garden (OUG), and the surrounding southern suburbs. The station was constructed as part of the LRT Extension Project (LEP), which extended the line from its former terminus at Sri Petaling to Putra Heights, significantly enhancing rail connectivity in the Klang Valley. Architecturally, Awan Besar features a modern, functional design characterized by high, arched roofs that promote natural ventilation and lighting, a standard aesthetic for stations built during this extension phase. The station is fully accessible to passengers with disabilities, featuring elevators, tactile paving for the visually impaired, and wheelchair-friendly fare gates. A key component of its infrastructure is the adjacent multi-storey Park & Ride facility, which encourages commuters from the surrounding neighborhoods to park their private vehicles and utilize the rail network for travel into the city center, thereby helping to reduce traffic congestion on major highways.\n\nThe station derives its name from the locality it serves, specifically referencing Persiaran Awan Besar, a major road in the vicinity. In the Malay language, \"Awan Besar\" translates literally to \"Big Cloud,\" with \"awan\" meaning cloud and \"besar\" meaning big. While the name evokes a poetic image, it serves primarily as a geographical identifier for this specific precinct within the greater Bukit Jalil development corridor. Awan Besar officially opened to the public on October 31, 2015, as part of the first phase of the line's extension, commencing operations alongside neighboring stations Muhibbah, Alam Sutera, and Kinrara BK5. Its opening marked a significant improvement in public transport accessibility for a region that had previously relied heavily on bus services and private transport.\n\nStrategically positioned near the intersection of the Shah Alam Expressway (KESAS) and the Bukit Jalil Highway, Awan Besar functions as a gateway for traffic entering Kuala Lumpur from the southwest. Operationally, the station is significant as it often serves as an intermediate terminus; while the line extends to Putra Heights, certain peak-hour service patterns see trains terminating at Awan Besar before reversing direction back towards Sentul Timur. This operational flexibility helps manage frequency and capacity during high-demand periods. The station utilizes an island platform configuration, which allows for convenient cross-platform movement. The area surrounding the station has seen substantial growth in high-rise residential developments, partly driven by the enhanced connectivity provided by the LRT service.\n\nThe immediate vicinity of the Awan Besar LRT station is defined by a mix of established housing estates and modern condominiums. Notable residential landmarks within the station's catchment area include the Bukit OUG Condominiums, Kiara Residence, and The Z Residence. While the station is located in a primarily residential zone, it serves as a crucial access point for visitors heading to the nearby Pavilion Bukit Jalil, a major regional shopping mall that is accessible via feeder bus services originating from the station. Additionally, the station provides access to The Link 2, a mixed commercial hub featuring retail shops and dining establishments, and is situated reasonably close to the Bukit Jalil Recreational Park, a sprawling green space popular for jogging and outdoor activities."
+    },
+    {
+      "stopId": "SP18",
+      "stopName": "Sri Petaling",
+      "stopLat": 3.061445,
+      "stopLon": 101.687074,
+      "routeId": "PH",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.687074,
+          3.061445
+        ]
+      },
+      "kiosks": [],
+      "facilities": [
+        {
+          "name": "OKU Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "76232f",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Putra Heights to Sentul Timur",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 12
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Putra Heights",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 18
+        }
+      ],
+      "isActive": true,
+      "description": "The Sri Petaling LRT station serves as a vital transportation hub within the suburb of Bandar Baru Sri Petaling in Kuala Lumpur, Malaysia. Designated as station SP18, it operates on the RapidKL Sri Petaling Line. For nearly two decades, this station held significant operational importance as the southern terminus of the line, known then as the STAR LRT, before the LRT Extension Project extended the route to Putra Heights in 2016. Situated strategically near the intersection of the KESAS Highway and the Kuala Lumpur-Seremban Expressway, the station provides essential connectivity for the dense residential populations in the southern corridor of the Klang Valley. The facility is elevated and equipped with standard accessibility features, including lifts and tactile paving, ensuring convenient access for all passengers.\n\nThe name \"Sri Petaling\" is rooted in the Malay language and local geography. \"Sri\" is a Sanskrit-derived honorific often appearing in Malaysian place names to denote splendor, radiance, or prosperity. \"Petaling\" refers to a specific type of hardwood tree, *Ochanostachys amentacea*, which is native to the region and historically abundant in the area; this tree also lends its name to the broader Petaling district and the city of Petaling Jaya. The station was officially opened in July 1998 as part of Phase 2 of the STAR LRT system. This timing was critical, as the infrastructure was developed to support the influx of visitors for the 1998 Commonwealth Games, hosted at the nearby National Sports Complex.\n\nA notable historical aspect of the station is its former status as a \"dead-end\" terminus. From 1998 until late 2015, all trains on this branch line terminated here, utilizing a crossover track past the platforms to reverse direction. Today, it functions as a through-station but remains one of the busier stops on the line due to the maturity of the surrounding township. The station's architecture reflects the utilitarian design common to the original STAR network, characterized by white, industrial aesthetics and open-sided platforms to maximize natural ventilation in the tropical climate.\n\nIn terms of nearby landmarks, the station is inextricably linked to the International Medical University (IMU), which is located directly adjacent to the station premises, making it a primary daily commute route for hundreds of medical students and staff. The station also serves the Vista Komanwel condominiums, which were originally constructed as the athletes' village for the 1998 Commonwealth Games. While the Bukit Jalil LRT station is the primary stop for the National Stadium, the Sri Petaling station offers alternative access to the southern entrance of the National Sports Complex and serves as a gateway to the vibrant commercial center of Bandar Baru Sri Petaling, which is famous locally for its extensive variety of dining options and bustling night market."
+    },
+    {
+      "stopId": "SP17",
+      "stopName": "Bukit Jalil",
+      "stopLat": 3.058196,
+      "stopLon": 101.692125,
+      "routeId": "PH",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.692125,
+          3.058196
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "BagelO",
+          "tenant": "NFL Bagel0 Enterprise",
+          "category": "F&B"
+        },
+        {
+          "name": "NF Convenience Store",
+          "tenant": "NF Convenience Store",
+          "category": "Convenience Store"
+        },
+        {
+          "name": "Vretail",
+          "tenant": "VRetail Solutions Sdn Bhd",
+          "category": "Vending Machine"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "OKU Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "76232f",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Putra Heights to Sentul Timur",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 13
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Putra Heights",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 17
+        }
+      ],
+      "isActive": true,
+      "description": "Bukit Jalil LRT station (SP17) is a significant elevated transit stop on the Sri Petaling Line, located in the southern suburbs of Kuala Lumpur, Malaysia. Situated strategically within the KL Sports City precinct (formerly known as the National Sports Complex), the station serves as the primary public transport gateway for major sporting events, concerts, and exhibitions held in the area. Unlike standard stations on the line, Bukit Jalil was designed with crowd management in mind, featuring significantly wider platforms, a larger concourse area, and different architectural styling to accommodate the massive surges of passengers that occur before and after events at the nearby stadiums. The station is fully accessible to persons with disabilities, equipped with lifts, escalators, and tactile paving, ensuring it meets the needs of a diverse commuter base that includes students, residents, and sports fans. \n\nThe name \"Bukit Jalil\" is derived from the Malay language, where \"Bukit\" means \"hill.\" The area was historically known as the Bukit Jalil Estate, a rubber plantation, before it was selected by the government in the 1990s as the focal point for the 1998 Commonwealth Games. The station itself was opened on July 11, 1998, as part of the second phase of the STAR LRT system (Sistem Transit Aliran Ringan), specifically timed to support the logistics of the Commonwealth Games. This historical context transformed the locale from a quiet plantation area into a bustling sports and residential hub, with the station acting as a catalyst for the rapid urbanization that followed.\n\nA notable piece of trivia regarding the Bukit Jalil station is its role in international cinema. The station was a filming location for the 1999 Hollywood blockbuster *Entrapment*, starring Sean Connery and Catherine Zeta-Jones. In the film, the station was used for a dramatic chase sequence; however, the signage was altered to read \"Pudu\" for the movie's narrative, leading to some amusement among locals who recognized the distinct architecture of Bukit Jalil. The station's roof structure is also unique compared to its neighbors, utilizing a tensile fabric membrane that mimics the design language of the nearby stadiums, rather than the standard metal roofing found elsewhere on the line.\n\nThe station is surrounded by several high-profile landmarks, most notably the National Stadium Bukit Jalil, which is the largest stadium in Southeast Asia. Other key venues within walking distance include the Axiata Arena, the National Aquatic Centre, and the National Hockey Stadium. Beyond sports, the station is a crucial daily commute point for students and staff of the International Medical University (IMU), located directly adjacent to the station. It also serves the nearby Technology Park Malaysia (TPM), a major hub for research and development, and the rapidly developing commercial and residential zones that have sprung up around the sports complex."
+    },
+    {
+      "stopId": "SP16",
+      "stopName": "Sungai Besi",
+      "stopLat": 3.063842,
+      "stopLon": 101.708062,
+      "routeId": "PH",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.708062,
+          3.063842
+        ]
+      },
+      "kiosks": [],
+      "facilities": [
+        {
+          "name": "OKU Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "76232f",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Putra Heights to Sentul Timur",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 14
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Putra Heights",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 16
+        }
+      ],
+      "isActive": true,
+      "description": "The Sungai Besi LRT station serves as a pivotal transportation hub within the Klang Valley's integrated transit network, situated in the historic town of Sungai Besi, Kuala Lumpur. Identified by the code SP16, it operates primarily on the RapidKL LRT Sri Petaling Line. A significant evolution in the station's strategic importance occurred with the integration of the MRT Putrajaya Line, transforming Sungai Besi into a key cross-platform interchange station (connecting to station PY29). This integration allows commuters to transfer seamlessly between the LRT and MRT systems without exiting the paid area, significantly enhancing connectivity between the southern suburbs like Serdang and Putrajaya to the city center. The station is elevated, featuring a design that accommodates both lines with modern concourses, ensuring smooth passenger flow during peak transit hours. It is fully equipped with universal access facilities, including tactile paving for the visually impaired, elevators for wheelchair users (OKU lifts), and escalators, ensuring inclusivity for all passengers and adherence to modern transit standards.\n\nThe name \"Sungai Besi\" translates literally from Malay to \"Iron River,\" with \"Sungai\" meaning river and \"Besi\" meaning iron. The etymology is deeply rooted in the area's geological and industrial history, specifically its legacy as a major mining district. Historically, Sungai Besi was one of the richest tin-mining areas in Malaya. The name likely references the reddish, iron-rich soil or the heavy mineral deposits found in the local riverbeds during the height of the mining boom. The town grew significantly around these massive operations, most notably the Sungai Besi Mine, which was historically recognized as one of the deepest and largest open-cast tin mines in the world, shaping the topography and economic identity of the region.\n\nFrom an operational standpoint, the station is unique due to its specific interchange configuration. While many interchanges in Kuala Lumpur are underground or require long pedestrian bridges, Sungai Besi facilitates transfer in an elevated, open-air environment. The station sits adjacent to the Besraya Expressway, making it a highly visible landmark for motorists entering Kuala Lumpur from the south. The station is also notable for its proximity to significant military history; it is located near the edge of the historic Sungai Besi Airport (Simpang Airport), which was the first airport to serve Kuala Lumpur and currently serves as an air force base. The surrounding area maintains a balance between this restricted military land and civilian commercial zones.\n\nThe immediate vicinity of the station offers a blend of old-world town atmosphere and modern commercial development. It is directly adjacent to the bustling commercial precinct known as The Trillium (also known as Lake Fields), a modern business hub comprising shop offices, banks, and retail outlets that serves as the primary commercial center for the neighborhood. This area provides a variety of dining and service options for commuters and residents. Furthermore, the station is situated near the Royal Military Police Corps (Pusat Latihan Kor Polis Tentera DiRaja) and the wider Kem Perdana Sungai Besi complex, reflecting the area's enduring military heritage. While large-scale developments continue to reshape the district, the Sungai Besi station remains the essential gateway for the existing residential communities and the flourishing business zones in this southern pocket of Kuala Lumpur."
+    },
+    {
+      "stopId": "SP15",
+      "stopName": "Bandar Tasik Selatan",
+      "stopLat": 3.076058,
+      "stopLon": 101.711107,
+      "routeId": "PH",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.711107,
+          3.076058
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "Pos Laju Kiosk",
+          "tenant": "Pos Malaysia Berhad",
+          "category": "Postal Kiosk"
+        },
+        {
+          "name": "Rotiboy",
+          "tenant": "Rotiboy Bakeshoppe S/B",
+          "category": "F&B (Bakery)"
+        },
+        {
+          "name": "Vretail",
+          "tenant": "VRetail Solutions Sdn Bhd",
+          "category": "Vending Machine"
+        },
+        {
+          "name": "Baker's Cottage",
+          "tenant": "Leong Hup Agrobusiness Sdn Bhd",
+          "category": "F&B (Bakery)"
+        },
+        {
+          "name": "Gloria Jean's Coffee",
+          "tenant": "Fair Grow Sdn Bhd",
+          "category": "F&B (Bakery)"
+        },
+        {
+          "name": "Euronet ATM",
+          "tenant": "Euronet Services Malaysia Sdn Bhd",
+          "category": "ATM"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "76232f",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Putra Heights to Sentul Timur",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 15
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Putra Heights",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 15
+        }
+      ],
+      "isActive": true,
+      "description": "Bandar Tasik Selatan station is a pivotal interchange hub located in the southern part of Kuala Lumpur, serving as a critical node in the Klang Valley's integrated transit network. Designated as station SP15 on the LRT Sri Petaling Line, it distinguishes itself not merely as a stop for daily commuters but as a comprehensive multi-modal gateway. The station acts as a convergence point for three different rail networks: the RapidKL LRT Sri Petaling Line, the KTM Komuter Seremban Line, and the ERL KLIA Transit. This unique configuration allows for seamless connectivity between the city center, the Kuala Lumpur International Airport, and suburban towns to the south. The station is physically and operationally integrated with the Terminal Bersepadu Selatan (TBS), Malaysia’s state-of-the-art Integrated Transport Terminal for southbound express buses. This connection transforms the precinct into a bustling hive of activity, catering to a diverse mix of office workers, students, and long-distance travelers carrying luggage. The station facilities are designed to handle this high flux, offering full accessibility for wheelchair users and those with heavy bags via lifts and wide fare gates.\n\nThe name \"Bandar Tasik Selatan\" translates directly from Malay to \"South Lake Town,\" derived from the three words: \"Bandar\" (Town), \"Tasik\" (Lake), and \"Selatan\" (South). The moniker refers to the township development that surrounds the station, which was established in the early 1990s. The area was originally part of the extensive tin mining lands of Sungai Besi, and the \"Tasik\" in the name likely references the mining pools or lakes that were characteristic of the landscape prior to land reclamation and urban development. Over the years, the area has transitioned from a mining district into a densely populated residential suburb, with the station serving as its commercial and logistical anchor.\n\nOne of the most notable features of the Bandar Tasik Selatan station is its strategic role in alleviating traffic congestion for the city center. Before the construction of the integrated TBS complex in 2011, long-distance buses crowded the older Pudu Sentral terminal. The station's expansion and integration with TBS shifted this heavy traffic out of the central business district, modernizing the travel experience with airport-style amenities such as centralized ticketing and departure halls. The station architecture is functional and robust, designed to handle high volumes of pedestrian flow, featuring extensive overhead bridges that link the separate rail platforms to the main terminal building. It is one of the few places in Malaysia where one can view three different types of electric train technologies operating side-by-side.\n\nThe immediate vicinity of the station is dominated by the massive Terminal Bersepadu Selatan complex, which serves as the primary landmark and commercial center for the area, housing numerous restaurants, convenience stores, and retail outlets. Surrounding the transport hub are various residential developments, including the Desa Tasik apartments and the Bandar Tasik Selatan low-cost flats, which rely heavily on the station for connectivity. To the east of the station lies the major thoroughfare of the Middle Ring Road 2 (MRR2) and the Besraya Expressway, underscoring the location's status as a transport nexus. Additionally, the station is geographically close to the Kem Perdana Sungai Besi, a significant military installation, and serves as a key access point for the wider Sungai Besi township."
+    },
+    {
+      "stopId": "SP14",
+      "stopName": "Bandar Tun Razak",
+      "stopLat": 3.089576,
+      "stopLon": 101.712466,
+      "routeId": "PH",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.712466,
+          3.089576
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "myNEWS.com",
+          "tenant": "MyNews Retail Sdn Bhd",
+          "category": "Convenience Store"
+        },
+        {
+          "name": "Atlas VM",
+          "tenant": "Atlas Vending (M) Sdn Bhd",
+          "category": "Vending Machine"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "OKU Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "76232f",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Putra Heights to Sentul Timur",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 16
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Putra Heights",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 14
+        }
+      ],
+      "isActive": true,
+      "description": "The Bandar Tun Razak LRT station (SP14) is an elevated rapid transit facility located within the established township of Bandar Tun Razak in Cheras, Kuala Lumpur. Functioning as a key stop on the RapidKL Sri Petaling Line, the station sits between the Salak Selatan and Bandar Tasik Selatan stations. It is designed to serve the high-density residential neighborhoods that characterize the area, providing a crucial link for commuters traveling to the city center or towards Putra Heights. The station features the functional, open-air architectural style typical of the original STAR LRT network, utilizing side platforms and distinct white roof canopies. It is fully equipped with universal access facilities, including lifts and tactile paving, ensuring connectivity for passengers with disabilities."
+    },
+    {
+      "stopId": "SP13",
+      "stopName": "Salak Selatan",
+      "stopLat": 3.102201,
+      "stopLon": 101.706179,
+      "routeId": "PH",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.706179,
+          3.102201
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "Atlas VM",
+          "tenant": "Atlas Vending (M) Sdn Bhd",
+          "category": "Vending Machine"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "OKU Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "76232f",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Putra Heights to Sentul Timur",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 17
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Putra Heights",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 13
+        }
+      ],
+      "isActive": true,
+      "description": "Salak Selatan LRT station is a surface-level transit stop situated in the southern reaches of Kuala Lumpur, serving the Sri Petaling Line. Identified by the station code SP13, it functions as a critical transport node for the densely populated residential suburb of Salak South (Salak Selatan). Unlike many other stations on the Sri Petaling Line which are elevated, Salak Selatan is built at grade, allowing for relatively easy access from the street level without the need for extensive vertical travel. The station facilitates daily commutes for residents of the surrounding neighborhoods, sitting adjacent to the Besraya Expressway which runs parallel to the tracks. It is equipped with essential modern amenities and accessibility features, including elevators (lifts) for the elderly and disabled (OKU), tactile paving for the visually impaired, and designated drop-off areas, ensuring it meets the standards of the wider RapidKL network.\n\nThe name 'Salak Selatan' is derived from the Malay language, reflecting both the local flora and geography. 'Salak' refers to the Snake Fruit (Salacca zalacca), a species of palm tree native to the region known for its reddish-brown scaly skin. 'Selatan' translates to 'South'. The area was historically known as Salak South, distinguished from Salak North (Salak Utara), and is home to one of the older settlements in Kuala Lumpur. The district encompasses the Salak South New Village, which was established during the Malayan Emergency in the mid-20th century to resettle rural populations. The station adopts the name of this historic suburb, anchoring it within the cultural and historical context of the Klang Valley's development.\n\nA notable characteristic of the Salak Selatan LRT station is its distinct relationship with the nearby Salak Selatan Komuter station, which serves the KTM Seremban Line. Despite sharing the exact same name and being located in close proximity, the two stations are not physically integrated, a remnant of the era when the rail lines were developed by separate operators. There is no seamless, paid-area transfer between the LRT and KTM services here. Instead, commuters wishing to switch lines must exit the station and walk approximately 400 meters outside to reach the other transit hub. This 'missing link' makes it a unique point in the transit map, as unsuspecting passengers often assume a direct interchange exists. Furthermore, the station's architecture is typical of the Phase 2 STAR LRT stations opened in the late 1990s, featuring a simple, functional roof structure designed to provide shelter while maximizing airflow in the tropical climate.\n\nThe immediate vicinity of the station is characterized by a blend of established residential zones and light industrial areas. It primarily serves the community of Kampung Baru Salak Selatan and various apartment complexes such as Pangsapuri Sri Laut. While the area is not known for massive shopping malls or high-profile tourist attractions compared to the city center, it serves as a vital lifeline for local commerce and education. Nearby landmarks include local Chinese vernacular schools such as SJK (C) Tai Thung, reflecting the demographic history of the area. The station effectively connects these residential pockets to major employment hubs in the city center and provides a link to the major transportation hub at Bandar Tasik Selatan, located just one stop away."
+    },
+    {
+      "stopId": "SP12",
+      "stopName": "Cheras",
+      "stopLat": 3.112609,
+      "stopLon": 101.714178,
+      "routeId": "PH",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.714178,
+          3.112609
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "Atlas VM",
+          "tenant": "Atlas Vending (M) Sdn Bhd",
+          "category": "Vending Machine"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "OKU Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "76232f",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Putra Heights to Sentul Timur",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 18
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Putra Heights",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 12
+        }
+      ],
+      "isActive": true,
+      "description": "The Cheras LRT station, identified by the station code SP12, serves as a vital transit node on the Sri Petaling Line in Kuala Lumpur's rapid transit network. Located in the northern vicinity of the sprawling Cheras district, the station sits strategically near the interchange of Jalan Cheras and the Kuala Lumpur Middle Ring Road 1. As an elevated station, it follows the architectural styling typical of the original STAR LRT network, featuring side platforms and a functional, open-air design that caters to the tropical climate. The station plays a crucial role in connecting the densely populated residential suburbs of Cheras with the city center and southern Klang Valley areas, facilitating daily commutes for thousands of residents. It is fully accessible, equipped with facilities to assist passengers with disabilities, including tactile paving and lifts to ensure ease of movement between the street level and the concourse.\n\nThe station derives its name from the surrounding district of Cheras, a massive suburban township stretching from Kuala Lumpur to the Kajang municipality in Selangor. The etymology of the name \"Cheras\" has been the subject of various local legends and linguistic theories. One popular theory suggests the name may have evolved from the Malay word \"teras,\" meaning heartwood or core, potentially referring to the resilience of the early settlers or the specific type of timber originally found in the heavily forested area. Another narrative points to a possible derivation from a mispronunciation of similar-sounding words in local dialects. Regardless of the exact linguistic root, the name is now synonymous with one of the most populous and vibrant districts in the Klang Valley.\n\nHistorically, the Cheras LRT station was part of the System Transit Aliran Ringan (STAR), which began operations in the mid-1990s as Malaysia's first light rail transit system. Opening its doors on July 11, 1996, as part of Phase 1, the station has served the community for decades. While the Sri Petaling line has since expanded significantly towards Putra Heights, this station remains a steadfast entry point for the older neighborhoods of Cheras. A notable characteristic of this station is its proximity to established residential blocks, providing a critical link for the working-class communities in the area, contrasting with the newer, gleaming developments found near the Maluri and Cochrane interchanges further up the line.\n\nIn terms of nearby landmarks and connectivity, the station primarily serves the immediate residential zones such as Taman Ikan Emas and the surrounding flat complexes like Flat Sri Johor and Flat Sri Pulau Pinang. While it lacks the direct connection to mega-malls found at neighboring stations, it is situated conveniently close to the Amber Business Plaza and various shop lots along Jalan Jelawat. The station is also a short distance from the distinctive residential area of Bandar Sri Permaisuri. Pedestrian bridges link the station across the busy arterial roads, allowing safe passage for commuters heading towards the commercial shop houses that line the main road, offering a mix of traditional eateries and local services that characterize this mature suburb."
+    },
+    {
+      "stopId": "SP11",
+      "stopName": "Chan Sow Lin",
+      "stopLat": 3.128105,
+      "stopLon": 101.715637,
+      "routeId": "PH",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.715637,
+          3.128105
+        ]
+      },
+      "kiosks": [],
+      "facilities": [
+        {
+          "name": "Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "76232f",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Putra Heights to Sentul Timur",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 19
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Putra Heights",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 11
+        }
+      ],
+      "isActive": true,
+      "description": "Chan Sow Lin is a key transit hub located in the Pudu district of Kuala Lumpur, serving as a critical interchange station within the RapidKL network. While officially designated as station SP11 on the LRT Sri Petaling Line, it shares its infrastructure with the LRT Ampang Line and, more recently, connects to the MRT Putrajaya Line via an underground integration. This strategic convergence makes it one of the busiest transfer points outside the Golden Triangle, facilitating seamless travel for commuters moving between the southern suburbs, the eastern suburbs of Ampang, and the heart of Kuala Lumpur. The station is situated along the busy Sungai Besi Highway and serves the historic industrial zone of Chan Sow Lin, as well as the adjacent Fraser Business Park. Designed with functionality in mind, the station features elevated platforms for the LRT services and has been modernized to accommodate the high volume of daily transfers, significantly enhancing its role in the city's connectivity grid.\n\nThe station derives its name from one of Kuala Lumpur’s most influential historical figures, Chan Sow Lin (1845–1927). A Cantonese immigrant who arrived in Malaya during the mid-19th century, Chan rose from humble beginnings to become a wealthy tin miner, philanthropist, and industrialist. He is historically significant for being one of the first local miners to import and utilize modern European dredging machinery, revolutionizing the local tin mining industry. Beyond mining, he established a successful engineering ironworks, which led to the surrounding area becoming a hub for foundries and mechanical workshops. The area, and subsequently the station, preserves the legacy of this pioneer often referred to as the \"Iron Man of Malaya,\" acknowledging his contributions to the modernization of Kuala Lumpur's infrastructure and economy.\n\nFrom an operational standpoint, Chan Sow Lin station is particularly noted for its convenient cross-platform interchange layout for the LRT lines. This design allows passengers traveling from the city center (Sentul Timur direction) to easily transfer between the Sri Petaling-bound and Ampang-bound trains by simply walking across the platform, without needing to change levels. This efficient transfer mechanism is a hallmark of the original STAR LRT network design. The station is fully equipped with facilities to assist persons with disabilities, including lifts, escalators, and tactile paving for the visually impaired, ensuring it meets modern standards of public transit accessibility. The integration with the MRT Putrajaya Line has further expanded its concourse, adding modern architectural elements to the original structure.\n\nThe immediate surroundings of the station offer a unique blend of Kuala Lumpur's industrial past and its commercial future. For decades, the Jalan Chan Sow Lin area was synonymous with automotive workshops, metal fabrication, and printing factories. One of the most prominent government institutions located nearby is Percetakan Nasional Malaysia Berhad (the National Printing Department). However, the landscape is rapidly evolving. The station now serves the Fraser Business Park, a modern commercial development that hosts various educational institutions and corporate offices, including the HELP College of Arts and Technology. As gentrification spreads from the city center, the old industrial lots are increasingly being redeveloped into high-rise residential suites and mixed-use complexes, cementing Chan Sow Lin station's role as a gateway to a revitalized urban district."
+    },
+    {
+      "stopId": "SP10",
+      "stopName": "Pudu",
+      "stopLat": 3.134879,
+      "stopLon": 101.711957,
+      "routeId": "PH",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.711957,
+          3.134879
+        ]
+      },
+      "kiosks": [],
+      "facilities": [
+        {
+          "name": "Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "76232f",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Putra Heights to Sentul Timur",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 20
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Putra Heights",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 10
+        }
+      ],
+      "isActive": true,
+      "description": "Pudu LRT station is a rapid transit station situated in the heart of Kuala Lumpur, serving the historic and bustling Pudu district. It operates as part of the RapidKL Ampang and Sri Petaling Lines, situated on the shared track sector that connects Sentul Timur to Chan Sow Lin. Located specifically along Jalan Sarawak just behind the major arterial road of Jalan Pudu, the station provides vital connectivity to one of the city's oldest commercial and residential precincts. The station features two side platforms at ground level with an elevated concourse above, a design layout characteristic of the original System Transit Aliran Ringan (STAR) network. The architecture utilizes a functional, open-sided roof structure designed to maximize natural ventilation in the tropical climate. While it serves a high-density urban area, the station remains user-friendly with essential accessibility features including lifts and tactile paving.\n\nThe name \"Pudu\" is deeply rooted in local botany and history. It is derived from the Pudu tree (*Artocarpus kemando*), a species related to the jackfruit and breadfruit trees that was once abundant in the area when it was a dense jungle. Historically, Pudu began as a village settlement involved in agriculture and tin mining before expanding into a significant district of Kuala Lumpur. The station itself commenced operations on December 16, 1996, as part of Phase 1 of the STAR LRT system, representing one of the earliest modern rail transit infrastructures in the Klang Valley.\n\nA notable historical aspect of the Pudu LRT station was its location immediately adjacent to the former Pudu Prison, a colonial-era penitentiary built in 1891 on the site of a former Chinese burial ground. For many years, commuters on the train had a direct view of the prison's imposing walls and its famous mural, which once held the Guinness World Record for the longest mural in the world. The rail alignment here actually follows the corridor of the former Federated Malay States Railways, preserving a transport legacy that dates back to the colonial era.\n\nToday, the station serves as a gateway to a mix of traditional heritage and modern development. The former prison site has been redeveloped into the Bukit Bintang City Centre (BBCC), anchored by the LaLaport shopping mall, which is easily accessible from the station. Despite this modernization, the immediate surroundings retain their old-world charm, characterized by rows of pre-war shophouses, traditional Chinese print shops, and long-standing eateries along Jalan Pudu and Jalan Pasar. The station is also located near several educational institutions, including SJK (C) Kung Min and SMK (P) Pudu. It serves as a quieter alternative entry point to the Golden Triangle, being within walking distance of Berjaya Times Square and the electronic goods hub at Plaza Low Yat."
+    },
+    {
+      "stopId": "SP9",
+      "stopName": "Hang Tuah",
+      "stopLat": 3.140012,
+      "stopLon": 101.705984,
+      "routeId": "PH",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.705984,
+          3.140012
+        ]
+      },
+      "kiosks": [],
+      "facilities": [
+        {
+          "name": "Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "76232f",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Putra Heights to Sentul Timur",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 21
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Putra Heights",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 9
+        }
+      ],
+      "isActive": true,
+      "description": "Hang Tuah station is a pivotal interchange hub within Kuala Lumpur's RapidKL rail network, strategically located in the bustling Pudu district. It serves as a critical connection point between the LRT Sri Petaling and Ampang Lines and the KL Monorail Line, allowing for seamless passenger transfers between these disparate systems without leaving the paid area. The station is elevated, with the LRT and Monorail platforms situated adjacent to each other and connected by a pedestrian bridge. Geographically, it sits along the busy Jalan Hang Tuah, acting as a gateway between the older, energetic commercial areas of Pudu and the modern retail precincts of the Golden Triangle. The station is designed with accessibility in mind, featuring lifts, escalators, and tactile paving to accommodate persons with disabilities, ensuring that the heavy flow of daily commuters can navigate the interchange efficiently.\n\nThe station derives its name from the adjacent road, Jalan Hang Tuah, which honors one of the most legendary figures in Malay history and folklore. Hang Tuah was a celebrated Laksamana (admiral) of the Malacca Sultanate during the 15th century, renowned for his mastery of silat martial arts and his absolute loyalty to the Sultan. He is a cultural icon in Malaysia, famously associated with the quote \"Takkan Melayu Hilang di Dunia\" (Malays will never vanish from the earth). By bearing this name, the station serves as a modern geographic marker that pays homage to the region's deep historical roots and the enduring legacy of the Malacca Sultanate's most famous warrior.\n\nHistorically, the site of the station is inextricably linked to the Pudu Prison, a colonial-era penal facility that stood directly adjacent to the station tracks for over a century. For decades, the high walls and murals of the prison were a defining visual characteristic for passengers looking out from the station platforms. The LRT portion of the station originally opened in 1996 as part of the STAR LRT network, while the Monorail platforms were added later in 2003. This phased integration transformed Hang Tuah into one of the earliest and most important integration points in the city's transit history, bridging the gap between the heavy rail capacity of the LRT and the inner-city distribution provided by the Monorail.\n\nToday, the area surrounding Hang Tuah station has undergone massive redevelopment. The former prison site has been transformed into the Bukit Bintang City Centre (BBCC), anchored by the Mitsui Shopping Park LaLaport, a major Japanese lifestyle mall that is directly accessible via a transit hub connection. In addition to this modern retail destination, the station serves several long-standing institutions. It is the primary stop for the Victoria Institution, one of the oldest and most prestigious secondary schools in Malaysia, distinguished by its colonial architecture. The station is also located near the Kuala Lumpur Contingent Police Headquarters (IPK KL) and provides access to the Kenanga Wholesale City (KWC), a high-volume fashion wholesale mall located a short distance away. This blend of new commercial developments and historical landmarks ensures the station remains a vibrant center of activity throughout the day."
+    },
+    {
+      "stopId": "SP8",
+      "stopName": "Plaza Rakyat",
+      "stopLat": 3.144049,
+      "stopLon": 101.702105,
+      "routeId": "PH",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.702105,
+          3.144049
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "myNEWS.com",
+          "tenant": "MyNews Retail Sdn Bhd",
+          "category": "Convenience Store"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "76232f",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Putra Heights to Sentul Timur",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 22
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Putra Heights",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 8
+        }
+      ],
+      "isActive": true,
+      "description": "Plaza Rakyat is an elevated station on the Ampang and Sri Petaling Lines of the RapidKL light rail transit network, situated in the heart of Kuala Lumpur. Located near Jalan Pudu, the station serves as a vital connector for commuters traveling through the city center, acting as a gateway to the historic Pudu district and the bustling Chinatown area. A significant feature of this station is its integration as a paid-to-paid interchange with the underground Merdeka MRT station on the Kajang Line. Passengers can seamlessly transfer between lines via a 180-meter air-conditioned pedestrian walkway, linking the older LRT network with the modern MRT infrastructure without leaving the ticketed area. The station's name, Plaza Rakyat, translates to 'People's Plaza' in Malay and originates from the large-scale mixed-use development project of the same name initiated in the 1990s. The project was intended to replace the former Sultan Abdul Rahman Park with a transport and commercial hub, but construction famously stalled due to the 1997 Asian Financial Crisis. As a result, the station operated for decades within the concrete shell of the unfinished development, a visible reminder of the economic challenges of that era. Despite the suspended surroundings, the station remains a busy transit point, historically significant for its proximity to Pudu Sentral (formerly Puduraya Terminal). For many years, Pudu Sentral was the main express bus hub for Kuala Lumpur, and Plaza Rakyat served as the primary rail connection for travelers arriving from other states. Although most express bus operations have relocated to Terminal Bersepadu Selatan (TBS), the station continues to serve the Urban Transformation Centre (UTC) located within the Pudu Sentral building. The surrounding area is rich in heritage and landmarks. A short walk from the station leads to the vibrant Petaling Street, famous for its night market and cultural significance. The station also serves major institutions such as the Tung Shin Hospital, the Chinese Maternity Hospital, and the historic Methodist Boys' School. Furthermore, the nearby Stadium Negara and the towering Merdeka 118, the second-tallest building in the world, are easily accessible, marking the area as a convergence of Kuala Lumpur's colonial past and its modern future."
+    },
+    {
+      "stopId": "SP7",
+      "stopName": "Masjid Jamek",
+      "stopLat": 3.14927,
+      "stopLon": 101.696377,
+      "routeId": "PH",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.696377,
+          3.14927
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "myNEWS.com",
+          "tenant": "MyNews Retail Sdn Bhd",
+          "category": "Convenience Store"
+        },
+        {
+          "name": "Ah Cheng Kopitiam",
+          "tenant": "Ah Cheng Kopitiam",
+          "category": "F&B"
+        },
+        {
+          "name": "Atlas VM",
+          "tenant": "Atlas Vending (M) Sdn Bhd",
+          "category": "Vending Machine"
+        },
+        {
+          "name": "Euronet ATM",
+          "tenant": "Euronet Services Malaysia Sdn Bhd",
+          "category": "ATM"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "76232f",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Putra Heights to Sentul Timur",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 23
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Putra Heights",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 7
+        }
+      ],
+      "isActive": true,
+      "description": "Masjid Jamek is one of the most pivotal and busiest interchange stations within Kuala Lumpur's rapid transit network, serving as a critical junction for the LRT Sri Petaling Line, the LRT Ampang Line, and the LRT Kelana Jaya Line. Located at the historic heart of the city where the Klang and Gombak rivers meet, the station effectively bridges two distinct eras of rail infrastructure: the elevated platforms originally built for the STAR LRT and the underground platforms constructed for the PUTRA LRT. This integration allows for seamless transfers between the lines without requiring passengers to exit the paid area, a feature established after significant upgrades to the station's plaza. Its strategic position places it squarely in the middle of Kuala Lumpur's financial and legal districts, making it an essential hub for office workers, while simultaneously serving as a primary gateway for tourists visiting the city's colonial core. The station is fully equipped with accessibility features, including lifts and tactile guidance, catering to a diverse range of commuters.\n\nThe station takes its name directly from the Masjid Jamek Sultan Abdul Samad, commonly referred to simply as Masjid Jamek, which sits on the promontory immediately adjacent to the station. The term \"Jamek\" is derived from the Arabic word for \"congregation\" or \"gathering,\" designating it as a principal mosque for Friday prayers. The mosque itself, completed in 1909 and designed by Arthur Benison Hubback, is one of the oldest and most architecturally significant mosques in Kuala Lumpur, featuring Mughal-eclectic design. The location is historically profound as it marks the exact point of the \"muddy confluence\" (Kuala Lumpur) where early tin miners settled, effectively representing the birthplace of the capital city.\n\nA notable historical fact regarding this station is that its underground section, which opened in June 1999 as part of the Kelana Jaya Line (formerly PUTRA), was the very first underground railway station to operate in Malaysia. In recent years, the station's surroundings have undergone a dramatic transformation under the government's \"River of Life\" project. The project revitalized the confluence of the two rivers with clean water initiatives, scenic pedestrian bridges, and an atmospheric \"Blue Pool\" with mist generators and lighting, turning the station's immediate vicinity into a scenic waterfront attraction that draws crowds particularly in the evenings.\n\nThe station serves as the perfect starting point for exploring Malaysia's colonial heritage. Within a short walking distance, visitors can reach Dataran Merdeka (Independence Square), the historic Sultan Abdul Samad Building, and the Royal Selangor Club. To the north of the station lies the bustling commercial area of Jalan Masjid India and Jalan Tuanku Abdul Rahman, renowned for their vibrant textile markets, goldsmiths, and street food, popularly known as Little India. Additionally, the station provides easy access to the majestic St. Mary's Cathedral and the Telekom Museum, offering a rich blend of cultural, historical, and commercial experiences within a 500-meter radius."
+    },
+    {
+      "stopId": "SP6",
+      "stopName": "Bandaraya - UOB",
+      "stopLat": 3.155567,
+      "stopLon": 101.694485,
+      "routeId": "PH",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.694485,
+          3.155567
+        ]
+      },
+      "kiosks": [],
+      "facilities": [
+        {
+          "name": "OKU Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "76232f",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Putra Heights to Sentul Timur",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 24
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Putra Heights",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 6
+        }
+      ],
+      "isActive": true,
+      "description": "Bandaraya - UOB is an elevated rapid transit station situated in the historic commercial center of Kuala Lumpur, Malaysia. Serving as a key stop on the LRT Ampang and Sri Petaling Lines, this station acts as a vital conduit for commuters traveling into the city's bustling downtown district. The station is strategically located along Jalan Raja Laut and close to the confluence of the Gombak and Klang rivers. While primarily serving the LRT network, it functions as a connecting point to the broader Klang Valley rail system through an integrated pedestrian footbridge that links it to the Bank Negara KTM Komuter station. This physical connection, although requiring a short walk, effectively creates a transit hub that links the northern and southern suburbs to the city center, facilitating seamless transfers between the light rail and commuter rail services. The station design follows the standard elevated layout of the original System Transit Aliran Ringan (STAR) network, featuring side platforms and distinct architectural elements common to the line's Phase 1 stations.\n\nThe name \"Bandaraya\" translates literally to \"City\" or \"Municipality\" in Malay, a fitting designation given its proximity to the administrative and commercial heart of the capital. Specifically, the name references the nearby Dewan Bandaraya Kuala Lumpur (Kuala Lumpur City Hall) building. The suffix \"- UOB\" was added to the station's name following the acquisition of naming rights by United Overseas Bank (Malaysia), whose corporate headquarters is situated in the immediate vicinity. This branding partnership is part of a broader initiative within the Malaysian public transport network to monetize station naming rights while aiding navigation by associating stations with prominent local landmarks. Before the rebranding, the station was simply known as Bandaraya, a name that has been in use since the station began operations in December 1996 as part of the pioneering phase of the STAR LRT system.\n\nA notable aspect of the Bandaraya station is its role in the vibrant retail culture of the area. It serves as the primary gateway to the Jalan Tuanku Abdul Rahman (Jalan TAR) shopping precinct, one of the oldest and most famous shopping streets in Kuala Lumpur. During weekends and the weeks leading up to the Hari Raya Aidilfitri festival, the area transforms into a bustling hub of activity, with the station experiencing significantly higher footfall as shoppers flock to the textile and clothing bazaars. The station is also historically significant as one of the first transit points designed to alleviate traffic congestion in the city center during the late 1990s, marking a shift towards rail-based urban mobility in the capital.\n\nSurrounding the station are several iconic landmarks and institutions that define Kuala Lumpur's landscape. Directly adjacent to the station is the SOGO Kuala Lumpur department store, a major landmark and a popular meeting point for locals connected to the station via a dedicated walkway. Just a short walk away lies the Pertama Complex, one of the city's earliest shopping malls known for leather goods and sporting equipment, and the MARA Digital Mall, a hub for IT and electronics. The historic Coliseum Theatre and Café, a relic of the colonial era, is also located nearby along Jalan Tuanku Abdul Rahman. Furthermore, the station provides convenient access to significant financial and government buildings, including the Bank Negara Malaysia (Central Bank of Malaysia) and the aforementioned Kuala Lumpur City Hall."
+    },
+    {
+      "stopId": "SP5",
+      "stopName": "Sultan Ismail",
+      "stopLat": 3.161245,
+      "stopLon": 101.694109,
+      "routeId": "PH",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.694109,
+          3.161245
+        ]
+      },
+      "kiosks": [],
+      "facilities": [
+        {
+          "name": "OKU Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "76232f",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Putra Heights to Sentul Timur",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 25
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Putra Heights",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 5
+        }
+      ],
+      "isActive": true,
+      "description": "Sultan Ismail is an elevated rapid transit station situated in Kuala Lumpur, Malaysia, serving as a key stop on the LRT Sri Petaling and LRT Ampang Lines. Located directly above the busy thoroughfare of Jalan Sultan Ismail, the station functions as a vital transport hub within the city center, specifically bridging the commercial district near Chow Kit and the fringes of the Golden Triangle. While primarily serving the LRT network, the station is notable for its proximity to the KL Monorail line. An elevated pedestrian walkway connects Sultan Ismail station to the Medan Tuanku Monorail station approximately 580 meters away, allowing commuters to transfer between the two lines, although this is currently an out-of-station interchange that requires exiting the paid area. The station is fully accessible, featuring lifts, escalators, and tactile paving for the visually impaired, ensuring inclusivity for all passengers navigating the elevated platforms.\n\nThe station derives its name from the major road it overlooks, Jalan Sultan Ismail. This road, formerly known as Treacher Road during the British colonial era, was renamed to honor a Malaysian ruler. It is widely accepted to be named after Sultan Ismail Nasiruddin Shah of Terengganu, who served as the fourth Yang di-Pertuan Agong of Malaysia, although the name is common among Malay royalty. As part of the System Transit Aliran Ringan (STAR) network, the station officially opened its doors on December 16, 1996, marking it as one of the original stations in Kuala Lumpur's modern rail history. This initial phase connected Sultan Ismail to the Ampang station, representing a significant milestone in revolutionizing public transport connectivity in the Klang Valley during the mid-1990s.\n\nOne of the defining characteristics of the Sultan Ismail station is its strategic integration with the surrounding urban development. It features a direct link to Quill City Mall, providing convenient sheltered access for shoppers and office workers. The architectural design reflects the utilitarian yet functional aesthetic of the mid-90s STAR LRT stations, characterized by its side platforms and open-air concourse level which allows for natural ventilation. The station sees significant foot traffic not just from daily commuters but also from students and tourists, given the proximity to several educational institutions and hotels.\n\nIn terms of nearby landmarks, the station is surrounded by a dynamic mix of educational, commercial, and hospitality establishments. Apart from the adjacent Quill City Mall, it is situated near the University Kuala Lumpur (UniKL) City Campus, making it a primary stop for university students. The Sheraton Imperial Kuala Lumpur Hotel is located nearby, serving international visitors. Additionally, the station provides access to the historic Chow Kit market area and Maju Junction, blending the old-world charm of traditional trade with modern commercial developments. The presence of nearby schools, such as SJK (C) Chung Kwok and SK Lelaki Jalan Batu, further cements the station's role as a crucial community node serving diverse demographics."
+    },
+    {
+      "stopId": "SP4",
+      "stopName": "PWTC",
+      "stopLat": 3.166333,
+      "stopLon": 101.693586,
+      "routeId": "PH",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.693586,
+          3.166333
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "myNEWS.com",
+          "tenant": "MyNews Retail Sdn Bhd",
+          "category": "Convenience Store"
+        },
+        {
+          "name": "CIMB ATM",
+          "tenant": "CIMB Bank Berhad",
+          "category": "ATM"
+        },
+        {
+          "name": "Vretail",
+          "tenant": "VRetail Solutions Sdn Bhd",
+          "category": "Vending Machine"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "OKU Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "76232f",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Putra Heights to Sentul Timur",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 26
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Putra Heights",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 4
+        }
+      ],
+      "isActive": true,
+      "description": "The PWTC LRT station is a prominent elevated rapid transit station located in Kuala Lumpur, Malaysia, serving as a key stop on the Sri Petaling Line and sharing tracks with the Ampang Line. Situated strategically along the banks of the Gombak River, the station serves the bustling Chow Kit and Putra districts, acting as a vital transportation node for business travelers, tourists, and local residents. The station features a standard elevated side-platform design, which is characteristic of the original System Transit Aliran Ringan (STAR) network. While it functions primarily as a transit point for the LRT, it offers significant connectivity benefits, including a pedestrian interchange to the nearby Putra KTM Komuter station. This proximity allows for convenient transfers between the light rail and suburban commuter rail networks, effectively linking the city center with the broader Klang Valley region. The station is equipped with essential accessibility features, including lifts and tactile paving, ensuring it caters to the needs of all passengers. The name of the station is an acronym derived from the Putra World Trade Centre, the historic convention and exhibition venue that the station was built to serve. The center itself was named in honor of Tunku Abdul Rahman Putra Al-Haj, Malaysia's first Prime Minister, with the word \"Putra\" meaning \"Prince\" in Malay to denote his royal status. Although the convention center has since been rebranded as the World Trade Centre Kuala Lumpur (WTCKL) to align with international trade standards, the station retains the \"PWTC\" designation. This preservation of the name serves as a nod to the area's historical identity and ensures continuity for commuters who have long associated the acronym with this specific locality. Opened to the public in 1998, the station played a crucial role in the infrastructure expansion leading up to the 1998 Commonwealth Games, facilitating the movement of spectators and officials to key venues. A defining architectural and functional feature of the PWTC station is its seamless physical integration with the surrounding commercial developments. A dedicated pedestrian bridge connects the station directly to the Sunway Putra Mall and the trade center, providing commuters with a safe, weather-protected pathway. This direct link makes it one of the most pedestrian-friendly stations on the line. Furthermore, the station sits in a politically significant area, located adjacent to Menara Dato' Onn, which houses the headquarters of the United Malays National Organisation (UMNO), a major Malaysian political party. The station is surrounded by several major landmarks that drive its high footfall. The most notable is Sunway Putra Mall, a large retail complex formerly known as \"The Mall,\" which offers a wide array of shopping and dining options. Hospitality needs are well-served by the adjacent Sunway Putra Hotel and the Seri Pacific Hotel, both of which are popular among business travelers attending events at the World Trade Centre. Additionally, the station provides convenient access to educational institutions such as the Open University Malaysia (OUM) main campus. Just a short walk away lies the vibrant Chow Kit area, known for its wet market and local commerce, offering a striking contrast to the modern corporate infrastructure surrounding the station."
+    },
+    {
+      "stopId": "SP3",
+      "stopName": "Titiwangsa",
+      "stopLat": 3.173497,
+      "stopLon": 101.695367,
+      "routeId": "PH",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.695367,
+          3.173497
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "Atlas VM",
+          "tenant": "Atlas Vending (M) Sdn Bhd",
+          "category": "Vending Machine"
+        },
+        {
+          "name": "Tao Bin",
+          "tenant": "Tao Bin Sdn Bhd",
+          "category": "Vending Machine"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "76232f",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Putra Heights to Sentul Timur",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 27
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Putra Heights",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 3
+        }
+      ],
+      "isActive": true,
+      "description": "Titiwangsa station stands as one of the most critical and complex multimodal transport hubs in Kuala Lumpur's public transportation network. Located strategically on the northern fringe of the city center along Jalan Tun Razak, near the confluence of the Gombak River, the station serves as a major interchange point. While identified here as part of the LRT Sri Petaling Line, Titiwangsa is a pivotal convergence zone that seamlessly integrates the LRT Ampang Line, the KL Monorail, and the modern MRT Putrajaya Line. Its strategic location makes it a primary gateway for commuters traveling from the northern suburbs of Sentul and Gombak into the Golden Triangle and other commercial districts. The station features a multi-level layout, with elevated platforms serving the LRT and Monorail lines, and a deep underground structure housing the MRT platforms. This integration allows for fluid passenger movement between different rail systems, reducing travel times significantly for cross-city journeys. The station is fully accessible, equipped with essential facilities to support high passenger volumes, including elevators and tactile guidance for the visually impaired, reinforcing its role as an inclusive transit node.\n\nThe name \"Titiwangsa\" is derived from the surrounding parliamentary constituency and the famous recreational park nearby. Etymologically, the name refers to the Titiwangsa Mountains (Banjaran Titiwangsa), the massive mountain range that forms the granite backbone of the Malay Peninsula, stretching from southern Thailand to Negeri Sembilan. The term combines Sanskrit-influenced Malay words, often interpreted to symbolize the \"Bridge of the Lineage\" or simply referring to the grand geographical spine of the nation. Although the station itself is situated in the flat Klang Valley rather than on the mountain range, the name lends a sense of geographical significance and grandeur to the area, reflecting its importance as a connector within the federal territory.\n\nA notable feature of the Titiwangsa station is its proximity to the Pekeliling Bus Terminal, historically a major hub for buses heading to the East Coast of Peninsular Malaysia, though many operations have since moved to the Terminal Bersepadu Selatan (TBS). Nevertheless, the area remains a bustling transit interface where local buses and rapid transit rails meet. The station's evolution from a simple LRT stop to a quad-line interchange (LRT Ampang, LRT Sri Petaling, Monorail, and MRT) highlights the rapid expansion of Kuala Lumpur's infrastructure. The visual contrast between the older elevated LRT structures and the futuristic design of the new MRT entrance points provides a tangible timeline of the city's modernization efforts over the past three decades.\n\nBeyond its function as a transit hub, Titiwangsa serves as the primary access point for several of Kuala Lumpur's most significant cultural and medical landmarks. Just a short distance away lies the expansive Titiwangsa Lake Gardens (Taman Tasik Titiwangsa), a popular recreational park offering jogging tracks, boating activities, and one of the most photographed views of the city skyline. The station is also crucial for access to the National Art Gallery (Balai Seni Negara) and the majestic Istana Budaya (Palace of Culture), which is Malaysia's National Theatre for performing arts. Furthermore, the station is heavily utilized by staff and visitors of Hospital Kuala Lumpur (HKL), the largest public hospital in the country, and several surrounding medical institutions, making it an essential lifeline for the healthcare sector in the capital."
+    },
+    {
+      "stopId": "SP2",
+      "stopName": "Sentul",
+      "stopLat": 3.178484,
+      "stopLon": 101.695542,
+      "routeId": "PH",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.695542,
+          3.178484
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "Vretail",
+          "tenant": "VRetail Solutions Sdn Bhd",
+          "category": "Vending Machine"
+        },
+        {
+          "name": "Train S Mart",
+          "tenant": "Train S Mart",
+          "category": "Convenient Store"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "76232f",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Putra Heights to Sentul Timur",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 28
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Putra Heights",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 2
+        }
+      ],
+      "isActive": true,
+      "description": "The Sentul LRT station serves as a vital transportation node within the Sri Petaling Line, designated with the station code SP2. Located in the historic suburb of Sentul in northern Kuala Lumpur, this elevated station serves as the penultimate stop before the line's terminus at Sentul Timur, sitting just north of the Titiwangsa interchange. The station primarily caters to the dense residential communities of Sentul, an area that uniquely blends pre-war history with modern urban redevelopment. As part of the RapidKL network, the station is fully equipped with essential accessibility features, including lifts, escalators, and tactile paving to assist visually impaired passengers, ensuring connectivity for a diverse range of commuters traveling towards the city center or the suburbs of Puchong and Putra Heights.\n\nThe name \"Sentul\" is deeply rooted in the botanical heritage of the region. It is derived from the Sentul tree (Sandoricum koetjape), a tropical fruit-bearing tree native to maritime Southeast Asia, often referred to as the santol or cotton fruit. Historically, this area was known for the abundance of these trees before becoming synonymous with the railway industry. Sentul played a pivotal role in the development of Kuala Lumpur's infrastructure, serving as the central workshop and depot for the Federated Malay States Railways (FMSR) since the early 20th century. This industrial legacy shaped the demographic and architectural landscape of the neighborhood, creating a unique community of railway workers whose influence persists in the area's cultural memory to this day.\n\nOne distinctive aspect of the Sentul LRT station is its proximity to, yet separation from, the Sentul KTM Komuter station. Although both stations share the same name and serve the same general locality, they are not physically integrated into a single transit complex. Commuters wishing to transfer between the LRT and the KTM Komuter lines must exit the station and navigate a short walking distance through the neighborhood, a quirk of the area's transit planning history. The station originally opened as part of Phase 2 of the STAR LRT system in 1998, marking it as part of the pioneering wave of modern urban transit in the Klang Valley. The station's architecture reflects the functional, utilitarian style typical of the late 1990s transit infrastructure in Malaysia, featuring open-sided platforms that prioritize ventilation in the tropical climate.\n\nThe vicinity of the station is rich with local landmarks and essential amenities that serve the daily needs of the local population. A significant destination nearby is the Urban Transformation Centre (UTC) Sentul, which provides a centralized location for various government services and has become a community focal point. The area is also surrounded by several long-standing educational institutions, including the Methodist Boys' School Sentul and the Wesley Methodist School, which date back to the British colonial era. Furthermore, the station provides convenient access to the eclectic mix of religious sites that define Sentul's multicultural fabric, including several prominent Hindu temples and historic churches. As the district undergoes significant gentrification, particularly with high-rise developments in Sentul West and Sentul East, the Sentul LRT station remains a crucial gateway connecting the traditional charm of the old railway town with the bustling commercial heart of Kuala Lumpur."
+    },
+    {
+      "stopId": "SP1",
+      "stopName": "Sentul Timur",
+      "stopLat": 3.185897,
+      "stopLon": 101.695217,
+      "routeId": "PH",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.695217,
+          3.185897
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "myNEWS.com",
+          "tenant": "MyNews Retail Sdn Bhd",
+          "category": "Convenience Store"
+        },
+        {
+          "name": "Cool Station",
+          "tenant": "AAJ Delights",
+          "category": "F&B (Beverage)"
+        },
+        {
+          "name": "VRetail",
+          "tenant": "VRetail Solutions Sdn Bhd",
+          "category": "Vending Machine"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "76232f",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Putra Heights to Sentul Timur",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 29
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Putra Heights",
+          "routeColor": "76232f",
+          "routeDesc": "Putra Height - Sentul Timur",
+          "routeLongName": "LRT Sri Petaling Line",
+          "stopSequence": 1
+        }
+      ],
+      "isActive": true,
+      "description": "Sentul Timur is a prominent light rapid transit station that serves as the northern terminus for the LRT Sri Petaling Line in Kuala Lumpur, Malaysia. Designated with the station code SP1, it plays a critical role in the connectivity of the northern suburbs, specifically catering to the residents of Sentul and its surrounding neighborhoods. The station is elevated and features an island platform design, a common characteristic of the original STAR LRT network infrastructure. Situated along Jalan 2/48a, the station acts as a vital transport hub for the high-density residential areas comprising both traditional low-cost flats and modern high-rise condominiums that have sprung up due to urban regeneration efforts in the area. While it currently serves as the end of the line, the tracks extend slightly beyond the station, facilitating the reversal of trains for their return journey southward towards Putra Heights.\n\nThe name \"Sentul Timur\" is derived from the Malay language, reflecting both local botany and geography. \"Sentul\" refers to the Sandoricum koetjape tree, commonly known as the Santol or cotton fruit tree, which was once abundant in the area and gave the district its name. \"Timur\" translates to \"East,\" distinguishing this station geographically within the Sentul district, particularly in relation to the nearby Sentul KTM Komuter station and the historical railway workshops located to the west. The station opened to the public in 1998 as part of the Phase 2 expansion of the Sistem Transit Aliran Ringan (STAR) network, intended to facilitate transport during the 1998 Commonwealth Games. Historically, Sentul was a major railway hub and workshop center for the Malayan Railways, giving the area a rich industrial heritage that is slowly transforming into a modern residential enclave.\n\nOne of the most notable features of the Sentul Timur station is its proximity to the Urban Transformation Centre (UTC) Sentul. This government initiative provides a one-stop center for various government agencies and services, making the station a frequent destination for citizens renewing passports, identification cards, or handling other official matters. The station's architecture reflects the utilitarian yet distinct style of the late 1990s transit projects in Kuala Lumpur, featuring open-air platforms covered by a high, peaked roof designed to shelter passengers from tropical rain while allowing natural ventilation. As a terminus, the station often sees a high volume of commuters during morning peak hours as residents start their journey into the city center and beyond.\n\nThe immediate vicinity of Sentul Timur offers a blend of commercial and residential landmarks. Aside from the adjacent UTC Sentul, the station serves the commercial precinct known as Sentul Boulevard, which houses numerous banks, offices, and eateries. It is also within walking distance of several places of worship and older residential blocks such as the Melur, Mawar, and Melati flats, which contribute to the steady footfall at the station. In recent years, the skyline around Sentul Timur has changed dramatically with the completion of luxury developments like The Capers and The Fennel, part of the extensive Sentul Masterplan, contrasting sharply with the older pre-war shops and railway quarters that previously defined the landscape."
+    }
+  ],
+  "metadata": {
+    "syncRunId": "3de427db-efe7-4920-b7eb-f214c1a68861",
+    "generatedAt": "2025-12-28T13:32:50.828Z",
+    "stationCount": 29
+  }
+}

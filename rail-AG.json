@@ -1,0 +1,1605 @@
+{
+  "route": {
+    "routeId": "AG",
+    "routeShortName": "AGL",
+    "routeLongName": "LRT Ampang Line",
+    "routeType": "LRT",
+    "routeColor": "e57200",
+    "isActive": true,
+    "description": "The LRT Ampang Line (AGL), designated by its distinct orange color on transit maps, serves as a vital light rail artery within the Greater Kuala Lumpur and Klang Valley region. Connecting the mature residential suburbs of Ampang in Selangor with the bustling Kuala Lumpur city center and the northern district of Sentul, the line is essential for daily commuters and local residents. It shares a high-frequency central trunk with the Sri Petaling Line between Sentul Timur and Chan Sow Lin, traversing key commercial and administrative hubs before diverging eastwards. Major interchanges such as Masjid Jamek, Hang Tuah, and Maluri allow seamless transfer to the Kelana Jaya Line, KL Monorail, and MRT Kajang Line respectively, making it a pivotal component of the integrated RapidKL network. Historically, the Ampang Line holds the distinction of being part of Malaysia's first light rail transit system, originally known as STAR LRT (Sistem Transit Aliran Ringan). Opened in phases starting in late 1996, it pioneered modern urban rail in the capital. The specific alignment from Chan Sow Lin to Ampang is particularly significant as it repurposed a corridor formerly used by the Federated Malay States Railways, effectively revitalizing a historical transportation route for modern usage. While the network has been rebranded and integrated under Prasarana Malaysia, the Ampang Line remains a testament to the early development of the city's public infrastructure. Distinguishing features of the line include its hybrid elevation profile; unlike newer, exclusively elevated lines, the Ampang Line features substantial ground-level sections owing to its use of historical railway easements. The system recently underwent a significant modernization program, retiring its original fleet in favor of the newer six-car rolling stock manufactured by CSR Zhuzhou, known as the \"Amy\" series, which offers enhanced capacity and comfort. Furthermore, the operational split at Chan Sow Lin remains a unique network feature, functioning as a critical junction where the line separates from the Sri Petaling branch, emphasizing the \"Y-shaped\" configuration of the legacy STAR network."
+  },
+  "stations": [
+    {
+      "stopId": "AG18",
+      "stopName": "Ampang",
+      "stopLat": 3.150318,
+      "stopLon": 101.760049,
+      "routeId": "AG",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.760049,
+          3.150318
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "myNEWS.com",
+          "tenant": "MyNews Retail Sdn Bhd",
+          "category": "Convenience Store"
+        },
+        {
+          "name": "Pos Laju Kiosk",
+          "tenant": "Pos Malaysia Berhad",
+          "category": "Postal Kiosk"
+        },
+        {
+          "name": "CIMB ATM",
+          "tenant": "CIMB Bank Berhad",
+          "category": "ATM"
+        },
+        {
+          "name": "Tearush by Tealive",
+          "tenant": "Histro GA Enterprise",
+          "category": "F&B (Beverage)"
+        },
+        {
+          "name": "Atlas VM",
+          "tenant": "Atlas Vending (M) Sdn Bhd",
+          "category": "Vending Machine"
+        },
+        {
+          "name": "Keramat Mobile",
+          "tenant": "Keramat Mobile",
+          "category": "Vending Machine"
+        },
+        {
+          "name": "Tao Bin",
+          "tenant": "Tao Bin Sdn Bhd",
+          "category": "Vending Machine"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "e57200",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Ampang to Sentul Timur",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 1
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Ampang",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 18
+        }
+      ],
+      "isActive": true,
+      "description": "The Ampang LRT station serves as a critical transportation hub within the Ampang Jaya municipality in Selangor, Malaysia. Designated as station AG18, it functions as the eastern terminus for the Ampang branch of the RapidKL LRT Ampang Line. Situated strategically along the historic Jalan Ampang, the station caters to a high density of residential neighborhoods and commercial districts that characterize this mature suburb. As a terminus, it is a primary ingress and egress point for commuters traveling between the eastern suburbs and the Kuala Lumpur city center. The station is fully equipped with essential amenities to facilitate smooth transit, including wheelchair-accessible facilities, lifts, and tactile guidance for the visually impaired, ensuring inclusivity for all passengers.\n\nThe name \"Ampang\" is deeply rooted in the historical and geographical significance of the area. In Malay, the word *ampang* translates to \"dam.\" This nomenclature dates back to the mid-19th century during the tin mining boom in the Klang Valley. Chinese miners, who settled in the area to exploit the rich tin deposits, constructed dams to impound water for their hydraulic mining operations. These dams became the defining feature of the landscape, eventually bestowing the name upon the settlement. The station itself sits on a historical alignment; the route mirrors the path of the former Federated Malay States Railways (FMSR) line, which once transported tin ore from Ampang to Kuala Lumpur and onto the ports.\n\nA notable characteristic of the Ampang LRT station is its operational history as part of Malaysia's first light rail transit system. Opened on December 16, 1996, as part of Phase 1 of the STAR LRT (Sistem Transit Aliran Ringan), it represents a significant milestone in the modernization of Kuala Lumpur's public infrastructure. Unlike many modern stations that are elevated high above street level, the Ampang station utilizes an at-grade track alignment similar to the original railway tracks it replaced, although the concourse level is elevated. Being the terminus, the station also features a crossover track for trains to reverse direction, and it is situated relatively close to the Ampang LRT Depot, where maintenance and storage of the rolling stock take place.\n\nThe immediate vicinity of the Ampang LRT station is a bustling mix of old-world charm and modern commerce. Just a short walking distance from the station lies the Spectrum Shopping Mall, a local retail complex that serves the daily needs of the community with a supermarket and various retail outlets. The area is also famous for its diverse culinary offerings, ranging from traditional Yong Tau Foo restaurants—a dish synonymous with Ampang—to modern cafes. Additionally, the station provides access to major financial institutions and commercial shop lots along Jalan Ampang. Educational institutions such as SJK (C) On Pong are also located nearby, making the station a vital link for students and families in the district."
+    },
+    {
+      "stopId": "AG17",
+      "stopName": "Cahaya",
+      "stopLat": 3.140575,
+      "stopLon": 101.756677,
+      "routeId": "AG",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.756677,
+          3.140575
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "Atlas VM",
+          "tenant": "Atlas Vending (M) Sdn Bhd",
+          "category": "Vending Machine"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "e57200",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Ampang to Sentul Timur",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 2
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Ampang",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 17
+        }
+      ],
+      "isActive": true,
+      "description": "The Cahaya LRT station acts as a vital transportation node within the Ampang Line network, situated in the Ampang Jaya municipality of Selangor, Malaysia. Designated with the station code AG17, it serves as a key access point for the dense residential neighborhoods surrounding the area, specifically catering to the commuters of Taman Cahaya, Taman Dagang, and the wider Ampang region. As an elevated station, it follows the architectural template standard to the original System Transit Aliran Ringan (STAR) network, featuring side platforms and a concourse level equipped with essential amenities. The station is designed to be fully accessible, incorporating facilities such as lifts, tactile paving for the visually impaired, and other universally designed features to ensure ease of travel for all passengers. Its location provides a critical link for suburban residents commuting to the Kuala Lumpur city center, offering a reliable alternative to the often congested roads of the Klang Valley.\n\nThe station derives its name, \"Cahaya,\" directly from the residential area it serves, Taman Cahaya. In the Malay language, the word *cahaya* translates to \"light,\" reflecting a common practice in Malaysian urban planning of naming neighborhoods with positive, uplifting nouns to inspire a sense of community and brightness. The area was developed to accommodate the growing population of the Greater Kuala Lumpur area, and the station's integration into this locality has been instrumental in its connectivity. Historically, the station was part of the Phase 2 expansion of the STAR LRT system, which extended the line from Sultan Ismail to Ampang, opening to the public in December 1996. This marked a significant milestone in the public transport infrastructure of the region, utilizing the corridor to connect eastern suburbs with the central business district.\n\nArchitecturally, Cahaya station is characterized by its functional, no-frills design typical of the late 1990s rail infrastructure in Malaysia. While it does not boast the futuristic aesthetics of newer lines, its reliability and strategic location make it a busy stop during peak hours. The station layout is straightforward, with the ticketing gates and customer service office located on the concourse level, leading up to the platforms via stairs and lifts. One interesting aspect of the Ampang Line stations in this sector, including Cahaya, is their alignment along the former Federated Malay States Railways (FMSR) corridor. The modern LRT line utilizes the historical path that once served heavy rail trains, effectively repurposing heritage land use for modern rapid transit, keeping the transport heritage of the route alive.\n\nIn terms of surroundings and landmarks, Cahaya LRT station is predominantly surrounded by residential developments rather than large commercial complexes, reinforcing its role as a commuter station. It is situated within walking distance of various housing estates, including the flat complexes of Taman Cahaya and Taman Dagang, which provide high-density living in the area. While it lacks immediate adjacency to major shopping malls compared to its neighbors, it serves as a crucial feeder point for local residents. Nearby amenities include local eateries, small convenience stores, and educational institutions such as SJK (C) On Pong 2, a prominent Chinese primary school located a short distance away. The station also places residents within reach of the commercial blocks near Galaxy Ampang Mall, although this is often accessed via neighboring stations or short feeder trips. Consequently, Cahaya remains a community-focused station, essential for the daily commute of the local workforce heading into the Golden Triangle of Kuala Lumpur."
+    },
+    {
+      "stopId": "AG16",
+      "stopName": "Cempaka",
+      "stopLat": 3.138324,
+      "stopLon": 101.752979,
+      "routeId": "AG",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.752979,
+          3.138324
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "myNEWS.com",
+          "tenant": "MyNews Retail Sdn Bhd",
+          "category": "Convenience Store"
+        },
+        {
+          "name": "Atlas VM",
+          "tenant": "Atlas Vending (M) Sdn Bhd",
+          "category": "Vending Machine"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "e57200",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Ampang to Sentul Timur",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 3
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Ampang",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 16
+        }
+      ],
+      "isActive": true,
+      "description": "Cempaka LRT station is a rapid transit station situated on the Ampang Branch of the RapidKL Ampang Line in Selangor, Malaysia. Located centrally within the Ampang Jaya municipality, the station primarily serves the dense residential neighborhoods of Taman Cempaka, Pandan Indah South, and parts of Pandan Jaya. Positioned between the Cahaya and Pandan Indah stations, Cempaka operates on the historical rail corridor that once served the Federated Malay States Railways, connecting Kuala Lumpur to the tin mining districts of the east. Unlike the elevated guideways found in the city center, Cempaka features an at-grade platform design where the tracks run at ground level, utilizing an overhead concourse and pedestrian bridge to facilitate passenger movement between the street, the ticket gates, and the platforms. The station is a critical commuter node for the eastern suburbs, offering a direct rail link to the Golden Triangle and commercial hubs of Kuala Lumpur.\n\nThe station derives its name from the adjacent residential estate, Taman Cempaka. The word \"Cempaka\" is deeply rooted in Malay culture and botany, referring to the *Magnolia champaca* (or Chempaka), a tree renowned for its fragrant yellow or orange flowers often used in traditional ceremonies and perfumes. This naming convention follows the common Malaysian practice of naming neighborhoods and their corresponding transit stops after local flora. Cempaka station officially opened its doors to the public on July 11, 1998, as part of the Phase 2 expansion of the STAR LRT system (Sistem Transit Aliran Ringan). This expansion extended the line from the Sultan Ismail station to the terminus in Ampang, marking a significant milestone in the development of the Klang Valley's integrated public transportation network.\n\nArchitecturally, the station reflects the utilitarian design philosophy of the late 1990s infrastructure projects in Malaysia. While functional, it is designed to handle high volumes of foot traffic from the surrounding terrace houses and flats. A notable feature of the station's location is its proximity to the Sungai Besi Expressway, which runs parallel to the tracks in certain sections, highlighting the transport corridor's dual reliance on rail and road. The station is fully equipped with universal access facilities, including ramps, lifts, and tactile paving for the visually impaired, ensuring inclusivity for all passengers. It also serves as a bustling interchange for local feeder buses, bridging the gap between the rail line and the deeper residential precincts of Ampang.\n\nIn terms of nearby landmarks and amenities, Cempaka station is strategically located near several community and commercial focal points. It is within walking distance of the Pandan Indah commercial area, a vibrant district known for its wide array of automotive workshops, banks, and eateries. Notable destinations in the vicinity include the Mid Point Shopping Centre and The Store Pandan Indah, which serve as primary retail hubs for the local population. Additionally, the station provides convenient access to the Dewan MPAJ (Ampang Jaya Municipal Council Hall) and the nearby Pantai Hospital Ampang, making it a vital stop for both daily commuters and those seeking medical or government services."
+    },
+    {
+      "stopId": "AG15",
+      "stopName": "Pandan Indah",
+      "stopLat": 3.134581,
+      "stopLon": 101.746509,
+      "routeId": "AG",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.746509,
+          3.134581
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "7-Eleven",
+          "tenant": "7-Eleven Malaysia Sdn Bhd",
+          "category": "Convenience Store"
+        },
+        {
+          "name": "Atlas VM",
+          "tenant": "Atlas Vending (M) Sdn Bhd",
+          "category": "Vending Machine"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "e57200",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Ampang to Sentul Timur",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 4
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Ampang",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 15
+        }
+      ],
+      "isActive": true,
+      "description": "Pandan Indah LRT station is an elevated rapid transit station situated in Ampang Jaya, Selangor, serving as a key stop on the Ampang Line (formerly known as the STAR LRT). Located strategically along the eastern edge of the Greater Kuala Lumpur area, the station primarily caters to the dense residential and commercial precincts of Pandan Indah and Taman Bakti. The station follows the standard architectural design of the original System Transit Aliran Ringan (STAR) network, featuring side platforms and a distinct corrugated metal roof structure intended to provide ventilation in the tropical climate. It is built along the corridor of the former Federated Malay States Railways (FMSR) route, which previously connected Sultan Street in Kuala Lumpur to the tin mining areas of Ampang. The station provides essential connectivity for commuters in this bustling suburban district, offering a vital link to the city center while helping to alleviate traffic congestion on the busy Jalan Pandan Indah.\n\nThe name \"Pandan Indah\" is derived directly from the township it serves. The word \"Pandan\" refers to the Pandanus plant, commonly known as screwpine, which is widely used in Southeast Asian cooking for its fragrance and was historically abundant in the swampy areas of the Klang Valley before urbanization. The suffix \"Indah\" translates to \"beautiful\" in Malay, a common naming convention for Malaysian housing developments to project a pleasant, aspirational image for residents. Opened on December 16, 1996, as part of the first phase of the STAR LRT system, the station was instrumental in the modernization of the Ampang area, transforming it from a quieter residential zone into a highly accessible commuter hub.\n\nA notable geographical feature of the station is its location adjacent to the Kerayong River (Sungai Kerayong), which physically separates the station structure from the main commercial hub of Pandan Indah. To bridge this natural barrier, a dedicated pedestrian bridge spans the river, allowing commuters safe and direct access between the station and the township. The station is also situated immediately next to the Pandan Indah Police Station, adding an element of security to the immediate vicinity.\n\nIn terms of local landmarks and amenities, the station is heavily utilized by residents visiting the nearby Axis Atrium (also known as Axis Fiesta Mall), a mixed-use development that includes a shopping mall and residential units situated within walking distance. This proximity makes the station a convenient stop for grocery shopping and dining. The station also serves the surrounding residential blocks, including the Pandan Indah apartments and terrace housing estates. While the major Pantai Hospital Ampang is located within the wider Pandan Indah township, it serves as a broader reference point for the area, often reached via feeder buses or taxis from the station."
+    },
+    {
+      "stopId": "AG14",
+      "stopName": "Pandan Jaya",
+      "stopLat": 3.130141,
+      "stopLon": 101.739122,
+      "routeId": "AG",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.739122,
+          3.130141
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "Atlas VM",
+          "tenant": "Atlas Vending (M) Sdn Bhd",
+          "category": "Vending Machine"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "e57200",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Ampang to Sentul Timur",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 5
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Ampang",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 14
+        }
+      ],
+      "isActive": true,
+      "description": "The Pandan Jaya LRT station, designated as station AG14, serves as a vital transportation node on the Ampang Line in the Klang Valley. Located strategically within the mature residential and commercial district of Pandan Jaya, the station sits near the border of Kuala Lumpur and Selangor. It plays a crucial role in connecting the dense suburban population of the Ampang area with the city center. As part of the original System Transit Aliran Ringan (STAR) network, the station features the functional, utilitarian aesthetic characteristic of the 1990s infrastructure, utilizing a side-platform configuration where the tracks are situated at-grade. To ensure inclusivity, the station serves as a community hub with essential accessibility features, including lifts, tactile paving for the visually impaired, and designated drop-off areas, making it convenient for the diverse demographic of residents, including students and the elderly who frequent the area.\n\nThe name \"Pandan Jaya\" is directly derived from the housing estate it serves, Taman Pandan Jaya. The word \"Pandan\" refers to the Pandanus plant (screwpine), a tropical plant with fragrant leaves widely used in Southeast Asian culinary traditions, which was likely abundant in the marshy or undeveloped lands of the area before urbanization. The suffix \"Jaya\" is a common Malay place-name descriptor meaning \"success\" or \"victory,\" symbolizing the aspirational nature of the development. The station officially commenced operations on December 16, 1996, as part of Phase 1 of the STAR LRT system, which ran between Sultan Ismail and Ampang. This historical context marks it as one of the pioneer rapid transit stations in Malaysia, helping to alleviate traffic congestion along the busy Jalan Pandan Indah corridor for nearly three decades.\n\nA notable characteristic of the Pandan Jaya station is its distinct demographic rhythm, heavily influenced by the nearby educational institutions. Unlike stations in the central business district that see peak traffic aligned strictly with office hours, Pandan Jaya experiences a consistent flow of students throughout the day. The station's architecture is typical of the Ampang Line's surface-level stations, featuring a concourse level above the tracks that connects to the street via pedestrian bridges. This design facilitates safe crossing over the railway tracks and the adjacent drainage system, integrating the station physically into the neighborhood's layout. It serves as a critical interchange point for \"last mile\" connectivity, linking commuters to local feeder buses that service the deeper pockets of the Cheras and Ampang residential neighborhoods.\n\nThe station is the primary public transport access point for several key educational and commercial landmarks. Most notably, it is situated within walking distance of Kolej Poly-Tech MARA (KPTM) Kuala Lumpur, making it a daily destination for thousands of students. This proximity has fostered a vibrant, youthful atmosphere in the immediate vicinity, which is lined with affordable eateries, cafes, and convenience stores catering to the student population. Additionally, the Universiti Kuala Lumpur Institute of Product Design and Manufacturing (UniKL IPROM) is located nearby, further cementing the area's status as a localized educational hub. The surrounding Pandan Jaya commercial centre also hosts various banks, clinics, and traditional shop lots, ensuring the station remains a focal point for the daily economic activities of the local community."
+    },
+    {
+      "stopId": "AG13",
+      "stopName": "Maluri",
+      "stopLat": 3.12329,
+      "stopLon": 101.727283,
+      "routeId": "AG",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.727283,
+          3.12329
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "7-Eleven",
+          "tenant": "7-Eleven Malaysia Sdn Bhd",
+          "category": "Convenience Store"
+        },
+        {
+          "name": "Atlas VM",
+          "tenant": "Atlas Vending (M) Sdn Bhd",
+          "category": "Vending Machine"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "Lifts",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalators",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilets",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "e57200",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Ampang to Sentul Timur",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 6
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Ampang",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 13
+        }
+      ],
+      "isActive": true,
+      "description": "Maluri station serves as a pivotal transport hub within the RapidKL rail network, strategically situated in the bustling suburb of Cheras, Kuala Lumpur. Originally established as an elevated station on the LRT Ampang Line, it has since evolved into a critical interchange node following its integration with the MRT Kajang Line. The station sits adjacent to the busy Jalan Cheras and Jalan Jejaka, catering to the high-density residential neighborhoods of Taman Maluri and Taman Miharja, as well as the surrounding commercial districts. The facility effectively bridges the older elevated light rail infrastructure with the modern underground mass rapid transit system via a paid-to-paid pedestrian linkway, allowing commuters to transfer lines seamlessly without exiting the paid area. Designed with inclusivity in mind, the station is fully equipped with accessibility features, including elevators, ramps, and tactile guiding blocks to support passengers with disabilities.\n\nThe station derives its name from Taman Maluri, the prominent housing and commercial estate it serves. Developed extensively in the 1960s and 1970s, Taman Maluri was one of the earliest major housing schemes in Kuala Lumpur, marking a significant era of urban expansion from the city center into the Cheras district. The name has become deeply ingrained in the local geography, representing the modernization of the area from former tin mining lands and rubber plantations into a vibrant mixed-use community. While the name functions primarily as a toponym for the development, it has become synonymous with the commercial vitality of eastern Kuala Lumpur.\n\nA significant milestone in the station's history was its transformation from a standalone LRT stop, which opened in December 1996 under the STAR LRT system, into a comprehensive integrated transport hub in July 2017 with the launch of the MRT line. This integration breathed new life into the station, significantly increasing daily ridership and connectivity. A notable operational feature of the Maluri interchange is its massive Park n' Ride facility, which is one of the largest in the city center fringe, providing hundreds of parking bays to encourage public transport usage among residents of Cheras and Ampang. The station's architecture offers a visual timeline of Malaysia's transit development, juxtaposing the functional, industrial design of the 1990s elevated tracks with the spacious, contemporary aesthetics of the underground MRT concourse.\n\nThe immediate vicinity of Maluri station is a powerhouse of retail and commerce, making it a destination in its own right. It is directly connected via pedestrian walkways to Sunway Velocity Mall, a major integrated development comprising a shopping center, hotel, and medical center that draws significant crowds. Adjacent to the station lies the AEON Taman Maluri Shopping Centre; opening in 1989, it is historically significant as the very first JUSCO store in Malaysia, remaining a beloved retail landmark for decades. Furthermore, the station serves key institutions such as the Menara PGRM (Parti Gerakan Rakyat Malaysia) and the Cheras District Police Headquarters (IPD Cheras), ensuring a steady flow of commuters visiting for business, government, and leisure purposes throughout the day."
+    },
+    {
+      "stopId": "AG12",
+      "stopName": "Miharja",
+      "stopLat": 3.120973,
+      "stopLon": 101.717922,
+      "routeId": "AG",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.717922,
+          3.120973
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "Atlas VM",
+          "tenant": "Atlas Vending (M) Sdn Bhd",
+          "category": "Vending Machine"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "e57200",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Ampang to Sentul Timur",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 7
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Ampang",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 12
+        }
+      ],
+      "isActive": true,
+      "description": "Miharja LRT station is an elevated rapid transit station situated on the Ampang Line in Kuala Lumpur, Malaysia. Designated with the station code AG12, it is strategically located within the Taman Miharja residential area, just off the major arterial road of Jalan Loke Yew in the Cheras district. The station serves as a vital commuter node for the high-density residential precincts nearby, connecting the suburban population to the Kuala Lumpur city center and other key destinations along the line. As part of the Ampang Line, trains from here run between Sentul Timur and Ampang, providing seamless connectivity for daily commuters. The station structure is elevated above ground, featuring side platforms and a concourse level equipped with ticketing gates and customer service offices. To ensure inclusivity, the station has been upgraded with essential accessibility features, including lifts, escalators, and tactile paving to assist passengers with disabilities and the visually impaired.\n\nThe station derives its name directly from the surrounding housing estate, Taman Miharja. The development of this area was a significant step in the expansion of Kuala Lumpur's residential zones during the late 20th century, characterized by clusters of flats and condominiums designed to accommodate the growing urban population. The station itself is a legacy of the System Transit Aliran Ringan (STAR) network, having commenced operations in December 1996 as part of Phase 1 of the STAR LRT system (now the Ampang Line). Its establishment was a key component in alleviating traffic congestion along the notoriously busy Jalan Loke Yew corridor, offering a reliable rail alternative for residents who previously relied heavily on road transport. The name \"Miharja\" has since become synonymous with this specific pocket of Cheras, anchoring the identity of the neighborhood around the transit hub.\n\nIn terms of local geography and commercial landmarks, the Miharja station is most notably associated with the Viva Home Shopping Mall. Originally known as UE3 (Uncang Emas 3), this complex was redeveloped into a lifestyle center focused heavily on home furnishing and entertainment. The mall is located within walking distance of the station, accessible via a pedestrian bridge that traverses the busy roads below, allowing for safe passage across the heavy traffic of Jalan Loke Yew. This connection makes the station a popular disembarkation point for visitors attending events or shopping at the mall. Furthermore, the station is situated in relatively close proximity to the Maluri LRT/MRT interchange station, although they are distinct stops serving different immediate catchments. The area surrounding Miharja remains largely residential, dominated by the Miharja Flats and Miharja Condominiums, which generate a steady flow of passengers during morning and evening peak hours."
+    },
+    {
+      "stopId": "AG11",
+      "stopName": "Chan Sow Lin",
+      "stopLat": 3.128105,
+      "stopLon": 101.715637,
+      "routeId": "AG",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.715637,
+          3.128105
+        ]
+      },
+      "kiosks": [],
+      "facilities": [
+        {
+          "name": "Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "e57200",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Ampang to Sentul Timur",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 8
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Ampang",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 11
+        }
+      ],
+      "isActive": true,
+      "description": "Chan Sow Lin station is a major interchange station located on the southern edge of Pudu, Kuala Lumpur, serving as a critical junction within the RapidKL rail network. Geographically situated between Jalan Chan Sow Lin and the Sungai Besi Highway (Besraya), the station functions as a convergence point for both the LRT Ampang Line and the LRT Sri Petaling Line. For passengers traveling south from the city center, this is the final common station where the two lines run on shared tracks before diverging towards their respective termini in Ampang and Putra Heights. Furthermore, the station's strategic importance was significantly elevated with the opening of the MRT Putrajaya Line, transforming Chan Sow Lin into a fully integrated interchange that connects the older elevated LRT systems with the modern underground MRT network, facilitating seamless transfers for commuters traveling across the Klang Valley.\n\nThe station derives its name from Chan Sow Lin (1845–1927), a prominent historical figure in the development of Kuala Lumpur. Chan was a wealthy tin miner, philanthropist, and industrialist who is often regarded as one of the founding fathers of modern Kuala Lumpur alongside figures like Yap Ah Loy. He was particularly known for establishing the first modern Chinese ironworks in the area, which led to the surrounding district becoming the hub for the city's engineering, automotive, and metalworking industries. The legacy of his ironworks defined the character of the neighborhood for decades as an industrial zone, although recent years have seen a shift towards commercial and mixed-use developments.\n\nArchitecturally, the station presents a juxtaposition of eras. The original LRT portion features the standard elevated design typical of the 1990s STAR LRT construction, while the newer MRT component serves as an underground station equipped with modern amenities and a direct pedestrian linkway. The station is fully accessible, featuring lifts, escalators, and tactile paving for the visually impaired, ensuring inclusivity for all passengers. The integration of the station allows for a convenient concourse-to-concourse transfer without requiring passengers to exit the paid area, a vital feature for such a busy transit node.\n\nSurrounding the station, the landscape is a mix of historical industrial workshops and modern educational and commercial institutions. One of the most notable landmarks in the immediate vicinity is the HELP College of Arts and Technology, which is directly accessible via a pedestrian overhead bridge, making the station a primary commute point for students. Other nearby destinations include the Southgate Commercial Centre, a business park located across the highway, and the One Metro Pudu mixed development. While the area retains some of its gritty, industrial charm with numerous printing presses and car workshops, the enhanced connectivity provided by the Chan Sow Lin station is rapidly catalyzing urban regeneration in this historic sector of Kuala Lumpur."
+    },
+    {
+      "stopId": "AG10",
+      "stopName": "Pudu",
+      "stopLat": 3.134879,
+      "stopLon": 101.711957,
+      "routeId": "AG",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.711957,
+          3.134879
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "7-Eleven",
+          "tenant": "7-Eleven Malaysia Sdn Bhd",
+          "category": "Convenience Store"
+        },
+        {
+          "name": "Atlas VM",
+          "tenant": "Atlas Vending (M) Sdn Bhd",
+          "category": "Vending Machine"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "e57200",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Ampang to Sentul Timur",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 9
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Ampang",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 10
+        }
+      ],
+      "isActive": true,
+      "description": "The Pudu LRT station is an elevated rapid transit station situated in and named after the historic suburb of Pudu in Kuala Lumpur, Malaysia. Part of the RapidKL network, it serves the Ampang Line and the Sri Petaling Line, acting as a vital transport node for the older commercial districts of the city center. Located along Jalan Pudu, the station provides essential connectivity to a neighborhood known for its chaotic energy, heritage shophouses, and bustling wet markets. The station architecture follows the standard functional design of the original STAR LRT network, featuring side platforms and elevated concourses. To ensure inclusivity, the station is equipped with essential accessibility features, including lifts, escalators, and tactile paving for the visually impaired, making it usable for passengers with disabilities and the elderly who frequent the nearby markets.\n\nThe name \"Pudu\" is deeply rooted in local botany and history. It is widely believed to be derived from the Pudu tree (*Artocarpus rigidus*), a species related to the jackfruit (known locally as the monkey jackfruit), which was historically abundant in the area before urbanization took hold in the late 19th century. The district itself grew from a small village into a major settlement due to tin mining and brick-making industries. As one of the earliest stations in the Klang Valley's rail network, opening as part of Phase 1 of the STAR LRT system in December 1996, the Pudu station has witnessed the transformation of the area from a gritty working-class enclave to a zone currently undergoing significant modernization and gentrification.\n\nOne of the most defining, albeit historical, features associated with the station's location was the infamous Pudu Prison. While the main complex has been demolished to make way for the Bukit Bintang City Centre (BBCC) development, the station historically served visitors and staff of the prison complex, and the imposing walls were visible from the station platform for decades. Today, a notable aspect of the station is its proximity to one of Kuala Lumpur's most celebrated culinary destinations. Just a short walk away lies the ICC Pudu (Integrated Commercial Complex), which houses many legendary hawker stalls relocated from the former Imbi Market. This makes the Pudu LRT station a specific target for food enthusiasts and tourists seeking authentic local cuisine, particularly on weekends.\n\nThe station's strategic location places it within walking distance of several key landmarks and commercial hubs. Directly adjacent to the station are older establishments such as Pudu Plaza and the surrounding localized retail shops that sell electronics and textiles. Education is also represented nearby by Sekolah Jenis Kebangsaan (C) Kung Min and SMK (P) Pudu. Furthermore, the station serves as a convenient access point for the Kenanga Wholesale City (KWC), a massive fashion wholesale mall located approximately 15 minutes away by foot, as well as the bustling electronics markets along Jalan Pasar. As the Pudu district continues to evolve with high-rise developments rising alongside pre-war structures, the Pudu LRT station remains a crucial link bridging the heritage of old Kuala Lumpur with its modern aspirations."
+    },
+    {
+      "stopId": "AG9",
+      "stopName": "Hang Tuah",
+      "stopLat": 3.140012,
+      "stopLon": 101.705984,
+      "routeId": "AG",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.705984,
+          3.140012
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "Atlas VM",
+          "tenant": "Atlas Vending (M) Sdn Bhd",
+          "category": "Vending Machine"
+        },
+        {
+          "name": "Tao Bin",
+          "tenant": "Tao Bin Sdn Bhd",
+          "category": "Vending Machine"
+        },
+        {
+          "name": "FamilyMart Mini",
+          "tenant": "QL Maxincome Sdn Bhd",
+          "category": "Vending Machine"
+        },
+        {
+          "name": "Euronet ATM",
+          "tenant": "Euronet Services Malaysia Sdn Bhd",
+          "category": "ATM"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "e57200",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Ampang to Sentul Timur",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 10
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Ampang",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 9
+        }
+      ],
+      "isActive": true,
+      "description": "Hang Tuah is a significant interchange station located in the Pudu district of Kuala Lumpur, serving as a critical junction within the RapidKL rail network. The station facilitates seamless transfers between the LRT Ampang and Sri Petaling Lines, where it is designated as station AG9/SP9, and the KL Monorail Line. Situated strategically along Jalan Hang Tuah, the station acts as a bridge between the bustling commercial energy of the Golden Triangle and the historic, residential neighborhoods of Pudu. The station structure is elevated, featuring separate platforms for the LRT and Monorail components which are integrated via a pedestrian walkway, allowing commuters to switch lines without exiting the paid area. Designed with functionality in mind, the station caters to high volumes of daily commuters, including students, office workers, and tourists, and is fully equipped with accessibility features such as lifts and tactile paving to assist persons with disabilities.\n\nThe station derives its name from the adjacent thoroughfare, Jalan Hang Tuah, which honors one of the most legendary figures in Malay history. Hang Tuah was a distinguished Laksamana (admiral) and warrior during the zenith of the Malacca Sultanate in the 15th century. Revered for his mastery of silat martial arts and his unwavering loyalty to the Sultan, he is a cultural icon in Malaysia, symbolizing bravery and allegiance. The station's name serves as a permanent tribute to this historical hero, grounding the modern infrastructure in the nation's rich heritage. The LRT section of the station was originally opened in 1996 as part of the STAR LRT network, while the Monorail component began operations later in 2003, marking a significant evolution in the city's integrated transport planning.\n\nFor many years, the Hang Tuah station was synonymous with the Pudu Prison, a prominent colonial-era penal facility that stood directly adjacent to the station. The prison's imposing walls, famous for holding the record for the world's longest mural, were a defining visual characteristic for passengers looking out from the platforms. Following the prison's closure and demolition, the site has undergone a massive transformation into the Bukit Bintang City Centre (BBCC). This urban regeneration has significantly altered the station's context, shifting it from a transit point near a solemn historical site to a gateway for a vibrant modern lifestyle hub. The station is also architecturally interesting as it sits at a point where the Monorail track curves and passes over the LRT tracks, offering a dynamic view of Kuala Lumpur's multi-layered public transport system in action.\n\nToday, Hang Tuah station is the primary access point for the LaLaport Bukit Bintang City Centre, a major Japanese lifestyle mall that anchors the redevelopment of the former prison site. Beyond the mall, the station serves several enduring institutions. It is located within walking distance of the Victoria Institution, one of Malaysia's oldest and most prestigious secondary schools, known for its striking colonial architecture. The station is also convenient for reaching the Kuala Lumpur Police Contingent Headquarters and the chaotic yet colorful Kenanga Wholesale City, a destination famous for affordable textiles and fashion. Additionally, the proximity to the historic Stadium Merdeka and Stadium Negara ensures the station remains busy during concerts and national events."
+    },
+    {
+      "stopId": "AG8",
+      "stopName": "Plaza Rakyat",
+      "stopLat": 3.144049,
+      "stopLon": 101.702105,
+      "routeId": "AG",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.702105,
+          3.144049
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "myNEWS.com",
+          "tenant": "MyNews Retail Sdn Bhd",
+          "category": "Convenience Store"
+        },
+        {
+          "name": "CoffeeBot",
+          "tenant": "CoffeeBot Holdings Sdn Bhd",
+          "category": "Vending Machine"
+        },
+        {
+          "name": "Tao Bin",
+          "tenant": "Tao Bin Sdn Bhd",
+          "category": "Vending Machine"
+        },
+        {
+          "name": "Zero Power Station",
+          "tenant": "Zero Healthcare Sdn Bhd",
+          "category": "Massage Chair"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "e57200",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Ampang to Sentul Timur",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 11
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Ampang",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 8
+        }
+      ],
+      "isActive": true,
+      "description": "Plaza Rakyat is an elevated rapid transit station situated in the heart of Kuala Lumpur, serving both the LRT Ampang Line and the LRT Sri Petaling Line. Located in the bustling Pudu district, the station sits directly adjacent to Pudu Sentral (formerly known as Puduraya Terminal), which was once the city's primary hub for long-distance buses. Today, Plaza Rakyat serves as a critical interchange node within the Klang Valley's integrated transit network. It connects seamlessly to the underground Merdeka station on the MRT Kajang Line via a 180-meter paid-to-paid pedestrian walkway, allowing passengers to transfer between the LRT and MRT systems without exiting the fare gates. The station features an elevated side-platform design typical of the original STAR LRT network, with a concourse level that provides direct access to the surrounding urban infrastructure.\n\nThe station derives its name from the Plaza Rakyat mixed-development project, a massive construction initiative intended to be a landmark complex located right next to the station. The name translates literally to \"People's Plaza\" in Malay, reflecting the original ambitious vision for the site to serve as a major civic and commercial hub. However, the development became historically significant for different reasons; it was stalled following the 1997 Asian Financial Crisis and remained abandoned for decades. Consequently, the station has long borne the name of this unfinished project, operating alongside the visible remnants of the construction site. Despite the stalled development, the station opened on December 16, 1996, as part of the first phase of the STAR LRT system, establishing itself as a vital link for commuters long before the adjacent land issues were resolved.\n\nA notable characteristic of the Plaza Rakyat station is its long-standing role as a gateway for travelers. Before the opening of Terminal Bersepadu Selatan (TBS), this station was the primary rail connection for passengers arriving in Kuala Lumpur by bus from other states via Puduraya. While Pudu Sentral has since been repurposed into an Urban Transformation Centre (UTC) housing various government agencies and immigration counters, the station continues to experience high footfall from citizens accessing these public services. The pedestrian link to the Merdeka MRT station is also architecturally significant, featuring historical murals and travelators that guide commuters toward the historic stadium precinct, effectively bridging the gap between one of the city's oldest transit lines and its newer, modern infrastructure.\n\nThe station's location places it within walking distance of several cultural and historical landmarks. It serves as a convenient entry point to Kuala Lumpur's vibrant Chinatown, with the famous Petaling Street market located just a short walk away. The area is also an educational and medical hub, home to the historic Tung Shin Hospital and prestigious schools such as the Methodist Boys' School and Confucian Private Secondary School. Furthermore, Plaza Rakyat provides access to two of Malaysia's most important heritage sites: Stadium Negara and Stadium Merdeka, the latter being the hallowed ground where the country's independence was declared in 1957. This convergence of history, commerce, and government services makes the station a unique focal point in the city center."
+    },
+    {
+      "stopId": "AG7",
+      "stopName": "Masjid Jamek",
+      "stopLat": 3.14927,
+      "stopLon": 101.696377,
+      "routeId": "AG",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.696377,
+          3.14927
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "myNEWS.com",
+          "tenant": "MyNews Retail Sdn Bhd",
+          "category": "Convenience Store"
+        },
+        {
+          "name": "Atlas VM",
+          "tenant": "Atlas Vending (M) Sdn Bhd",
+          "category": "Vending Machine"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "e57200",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Ampang to Sentul Timur",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 12
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Ampang",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 7
+        }
+      ],
+      "isActive": true,
+      "description": "Masjid Jamek is a critical interchange station within the RapidKL rail network, serving as a primary convergence point for the LRT Ampang Line, the LRT Sri Petaling Line, and the underground LRT Kelana Jaya Line. Located in the historic heart of Kuala Lumpur, the station sits precisely at the confluence of the Klang and Gombak rivers, the geographic origin point of the city. The station features a unique hybrid architecture where the Ampang and Sri Petaling Line platforms are elevated, offering open-air views of the city's colonial district, while the Kelana Jaya Line platforms are situated underground. This integration makes it one of the busiest transit hubs in the city, facilitating seamless passenger transfers between lines through a unified paid area. The station is equipped with essential accessibility features, including lifts and tactile guidance, catering to the high volume of commuters and tourists who pass through daily. The station derives its name from the adjacent Masjid Jamek Sultan Abdul Samad, commonly known simply as the Jamek Mosque. Completed in 1909, this mosque is one of the oldest in Kuala Lumpur and features distinctive Moorish architecture designed by Arthur Benison Hubback. The term \"Jamek\" comes from the Arabic word for \"congregation\" or \"gathering place,\" signifying its role as a Friday mosque. Because the station is located right next to the mosque, the elevated platforms offer commuters a unique vantage point of the mosque's domes and minarets, creating a striking contrast against the modern skyscrapers in the background. The location is historically significant as the site where early settlers landed to mine tin, leading to the establishment of the \"muddy confluence\" or Kuala Lumpur. A notable aspect of the Masjid Jamek station is its integration into the River of Life project, a major urban regeneration initiative that transformed the station's surroundings into a scenic waterfront plaza with blue pedestrian bridges and mist fountains. When the underground section (formerly PUTRA LRT) opened in the late 1990s, it was part of Malaysia's first underground rail system. For many years, transferring between the elevated and underground lines required exiting the station and crossing the street, but a significant renovation later physically integrated the two stations, creating the seamless plaza seen today. The station is the primary gateway to Kuala Lumpur's Colonial District. Within immediate walking distance is Dataran Merdeka (Independence Square), the historic field where Malaysian independence was declared in 1957. Adjacent to the square stands the iconic Sultan Abdul Samad Building with its clock tower, formerly the British colonial administration center. The station also serves the bustling commercial area of Jalan Masjid India, a vibrant district known for its textile shops, jewelry stores, and street bazaars often referred to as Little India. Additionally, the nearby St. Mary's Cathedral and the Panggung Bandaraya DBKL contribute to the area's rich heritage atmosphere."
+    },
+    {
+      "stopId": "AG6",
+      "stopName": "Bandaraya - UOB",
+      "stopLat": 3.155567,
+      "stopLon": 101.694485,
+      "routeId": "AG",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.694485,
+          3.155567
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "Atlas VM",
+          "tenant": "Atlas Vending (M) Sdn Bhd",
+          "category": "Vending Machine"
+        },
+        {
+          "name": "VRetail",
+          "tenant": "VRetail Solutions Sdn Bhd",
+          "category": "Vending Machine"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "OKU Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "e57200",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Ampang to Sentul Timur",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 13
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Ampang",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 6
+        }
+      ],
+      "isActive": true,
+      "description": "Bandaraya - UOB is an elevated light rapid transit station situated in the bustling heart of Kuala Lumpur, serving both the Ampang and Sri Petaling Lines. Located specifically along Jalan Raja Laut near the confluence of the Gombak River, the station acts as a critical entry point to one of the city's oldest and most vibrant commercial districts. While it functions primarily as an LRT stop, it holds strategic importance due to its pedestrian connectivity; a dedicated footbridge links the station to the nearby Bank Negara KTM Komuter station approximately 140 meters away. This connection effectively creates a transit hub that allows commuters to seamlessly transfer between the LRT network and the heavy rail commuter lines connecting the greater Klang Valley, although the transfer requires a brief walk outside the paid area. The station structure follows the standard elevated design of the original STAR LRT network, featuring side platforms and facilities designed to accommodate high passenger footfall during peak retail hours.\n\nThe name \"Bandaraya\" translates directly to \"City\" or \"Municipality\" in Malay. The moniker is derived from the Dewan Bandaraya Kuala Lumpur (Kuala Lumpur City Hall) headquarters, which is situated directly opposite the station across Jalan Raja Laut. This naming underscores the station's location within the administrative and civic core of the federal capital. The suffix \"UOB\" reflects a corporate branding partnership with United Overseas Bank, which maintains a significant presence in the vicinity, although long-time residents simply refer to the stop as Bandaraya. Historically, this station was part of the very first phase of the System Transit Aliran Ringan (STAR), which opened in 1996, marking a pivotal moment in the development of Kuala Lumpur's modern urban rail infrastructure. Its establishment transformed the accessibility of the Jalan Tuanku Abdul Rahman district, which was previously heavily reliant on bus transport and private vehicles.\n\nOne of the station's most defining characteristics is its proximity to the historic textile and shopping district of Jalan Tuanku Abdul Rahman (Jalan TAR). The area is renowned for its pre-war shophouses and vibrant street commerce. The station is particularly busy during festive seasons, such as the weeks leading up to Hari Raya Aidilfitri, when the surrounding streets transform into bustling bazaars offering textiles, food, and traditional clothing. The elevated walkway network connected to the station is a vital feature, as it allows passengers direct access to adjacent retail outlets without descending to the often congested street level. This connectivity significantly enhances pedestrian safety and convenience in an area known for heavy vehicular traffic and dense crowds.\n\nIn terms of local landmarks, Bandaraya - UOB serves as the primary gateway to several major destinations. Most notably, it provides direct access to Sogo KL, one of the most popular and enduring departmental stores in the country, and the Pertama Complex, one of the city's oldest shopping malls known for leather goods, sportswear, and photographic equipment. The station is also adjacent to the Menara MARA and the majestic Dewan Bandaraya Kuala Lumpur building. Furthermore, the station is within walking distance of the historic Coliseum Theatre and Cafe, as well as the dense commercial activity of Jalan Masjid India, making it a vital node for both daily commuters, civil servants, and tourists exploring the traditional commercial heart of Kuala Lumpur."
+    },
+    {
+      "stopId": "AG5",
+      "stopName": "Sultan Ismail",
+      "stopLat": 3.161245,
+      "stopLon": 101.694109,
+      "routeId": "AG",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.694109,
+          3.161245
+        ]
+      },
+      "kiosks": [],
+      "facilities": [
+        {
+          "name": "OKU Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "e57200",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Ampang to Sentul Timur",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 14
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Ampang",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 5
+        }
+      ],
+      "isActive": true,
+      "description": "The Sultan Ismail LRT station is a key rapid transit stop within the RapidKL network, serving both the Ampang and Sri Petaling Lines in Kuala Lumpur. Strategically positioned along Jalan Sultan Ismail, one of the city's major arterial roads, the station acts as a vital transport node for the northern sector of Kuala Lumpur's central business district. As an elevated station, it features a standard design with side platforms, elevated high above the road traffic to facilitate the smooth movement of commuters between the city center and the suburbs. The station is equipped with essential accessibility features, including lifts for the disabled (OKU lifts), tactile paving for the visually impaired, and escalators, ensuring it meets the needs of a diverse range of passengers. While it is primarily an LRT station, it plays a crucial role in the wider public transport ecosystem by facilitating movement near the Chow Kit and Kampung Baru areas.\n\nThe station takes its name from the thoroughfare it serves, Jalan Sultan Ismail. This road was formerly known as Treacher Road during the British colonial era before being renamed to honor Malay royalty, a common practice in the post-independence naming of Kuala Lumpur's geography. Sultan Ismail station holds historical significance as part of the original System Transit Aliran Ringan (STAR) network. It opened its doors on December 16, 1996, as the western terminus of the initial Phase 1 operations, which connected Sultan Ismail to the Ampang station. For a brief period before the line was extended southwards to Sentul Timur, this station served as a critical end-point for the city's first light rail service, marking a pivotal moment in the modernization of the Klang Valley's public transportation infrastructure.\n\nA distinctive feature of the Sultan Ismail station is its connectivity to the KL Monorail network, specifically the Medan Tuanku Monorail station. Although they are not integrated into a single complex like the Hang Tuah or Titiwangsa interchanges, the two stations are linked by a dedicated, sheltered pedestrian skybridge. This elevated walkway spans approximately 580 meters, allowing commuters to transfer between the high-capacity LRT line and the inner-city Monorail loop without having to navigate the busy traffic at street level. This connection creates a seamless transit corridor for passengers traveling from the suburbs to the Golden Triangle.\n\nThe immediate vicinity of the station is a bustling mix of commerce, education, and hospitality. One of the most prominent landmarks served by the station is Quill City Mall, a modern shopping complex located directly adjacent to the station and accessible via a pedestrian bridge. The area is also an educational hub, dominated by the high-rise campus of Universiti Kuala Lumpur (UniKL), which ensures a steady flow of students using the station daily. Furthermore, the station is within walking distance of the Sheraton Imperial Kuala Lumpur Hotel and Wisma Sime Darby. Just a short walk to the west lies the Chow Kit district, a famous historical commercial area known for its wet market and wholesale businesses, offering a vibrant contrast to the modern skyscrapers located near the station."
+    },
+    {
+      "stopId": "AG4",
+      "stopName": "PWTC",
+      "stopLat": 3.166333,
+      "stopLon": 101.693586,
+      "routeId": "AG",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.693586,
+          3.166333
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "myNEWS.com",
+          "tenant": "MyNews Retail Sdn Bhd",
+          "category": "Convenience Store"
+        },
+        {
+          "name": "CIMB ATM",
+          "tenant": "CIMB Bank Berhad",
+          "category": "ATM"
+        },
+        {
+          "name": "Vretail",
+          "tenant": "VRetail Solutions Sdn Bhd",
+          "category": "Vending Machine"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "OKU Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "e57200",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Ampang to Sentul Timur",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 15
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Ampang",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 4
+        }
+      ],
+      "isActive": true,
+      "description": "The PWTC LRT station is an elevated rapid transit station situated in Kuala Lumpur, serving both the Ampang Line and the Sri Petaling Line. Located along the banks of the Gombak River within the Chow Kit district, it functions as a critical transportation hub for visitors attending large-scale events, conventions, and exhibitions in the city center. The station is architecturally integrated into the surrounding commercial ecosystem, featuring a direct pedestrian bridge that connects the concourse level to the adjacent Sunway Putra Mall and the World Trade Centre Kuala Lumpur. As a legacy station from the original STAR LRT network, it features the standard elevated side-platform design common to the Phase 1 stations, with accessibility features including lifts and escalators to accommodate the high volume of tourists and business travelers frequenting the area.\n\nThe station derives its name, \"PWTC,\" from the acronym for the Putra World Trade Centre, which was the premier convention center in Malaysia at the time of the station's opening in 1998. Although the venue itself has since been rebranded as the World Trade Centre Kuala Lumpur (WTCKL) to reflect a more international identity, the station retains the original acronym, serving as a historical marker of the area's development. The name \"Putra\" itself is a reference to Tunku Abdul Rahman Putra Al-Haj, Malaysia's first Prime Minister, honoring his legacy in the nation's history. The station's identity is inextricably linked to the convention center, which serves as the headquarters for the United Malays National Organisation (UMNO) and hosts significant political gatherings and international trade shows.\n\nOne of the most notable characteristics of the PWTC station is its fluctuation in passenger volume, which is heavily dictated by the events calendar of the adjacent trade center. During the annual Kuala Lumpur International Book Fair or major political general assemblies, the station experiences some of the highest foot traffic in the network, often requiring specific crowd control measures. Additionally, while not an official interchange station, it is geographically significant for its proximity to other rail lines; it is located within walking distance of the Putra station on the KTM Komuter line and is relatively close to the Chow Kit Monorail station, allowing for multi-modal transit options for savvy commuters willing to navigate the street-level connections.\n\nThe immediate vicinity of the station is a bustling commercial and hospitality district. The primary landmark is undoubtedly the World Trade Centre Kuala Lumpur (WTCKL) and its iconic Menara Dato' Onn. Directly connected to the station is Sunway Putra Mall, a major retail complex that was formerly known as \"The Mall\" before undergoing extensive renovation. The area is also served by high-end hospitality establishments such as the Sunway Putra Hotel and the Seri Pacific Hotel, both of which rely on the station for guest connectivity. Furthermore, the station sits near the confluence of the Batu and Gombak rivers, a historically significant geographic point in the founding of Kuala Lumpur."
+    },
+    {
+      "stopId": "AG3",
+      "stopName": "Titiwangsa",
+      "stopLat": 3.173497,
+      "stopLon": 101.695367,
+      "routeId": "AG",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.695367,
+          3.173497
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "Atlas VM",
+          "tenant": "Atlas Vending (M) Sdn Bhd",
+          "category": "Vending Machine"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "e57200",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Ampang to Sentul Timur",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 16
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Ampang",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 3
+        }
+      ],
+      "isActive": true,
+      "description": "Titiwangsa station is a pivotal rapid transit interchange located in the Titiwangsa district of Kuala Lumpur, Malaysia. Situated strategically on the northern edge of the city center along Jalan Tun Razak and Jalan Pangkor, it serves as a crucial connectivity hub integrating the LRT Ampang Line, the LRT Sri Petaling Line, and the KL Monorail. As a major transfer point, the station facilitates seamless movement for commuters traveling between the northern suburbs, such as Sentul, and the central business district. The station complex is composed of elevated platforms for both the LRT and Monorail components, connected by a pedestrian walkway that allows passengers to transfer between lines without exiting the paid area. The architecture reflects the functional design of the late 1990s and early 2000s transit infrastructure, focusing on high passenger throughput. The station is fully equipped with essential accessibility features, including lifts, escalators, and tactile paving for the visually impaired, ensuring it serves the needs of all passengers in this high-density area.\n\nThe name \"Titiwangsa\" is deeply rooted in Malaysian geography, derived from the Titiwangsa Mountains (Banjaran Titiwangsa), the massive granite mountain range that forms the backbone of the Malay Peninsula. The word itself is a compound, potentially of Sanskrit origin, where \"Wangsa\" generally refers to lineage, family, or race, though in this geographical context, it signifies the grandeur and permanence of the mountain range. The district and station were named after this range, symbolizing a strong foundation. The area surrounding the station has a rich history as a residential zone for government officers and is historically significant for its tin mining heritage, which created the lakes that now form the nearby recreational parks.\n\nAs a transit node, Titiwangsa holds several notable distinctions within the RapidKL network. It serves as the northern terminus for the KL Monorail line, marking the start or end of the route that traverses the commercial heart of Kuala Lumpur, including the Golden Triangle and Bukit Bintang. The station is also historically significant as a primary interchange point before the development of the MRT lines, often serving as a critical alternative to KL Sentral for passengers bypassing the city center to reach northern destinations. Furthermore, the station acts as a major intermodal hub due to its proximity to the Pekeliling Bus Terminal, a key station for local buses and coaches heading to the East Coast of Peninsular Malaysia, creating a vital link between urban rail and regional road transport.\n\nThe station is surrounded by several prominent landmarks and institutions that drive its daily ridership. Just a short distance away lies the expansive Titiwangsa Lake Gardens (Taman Tasik Titiwangsa), a popular destination for jogging, boating, and recreational activities, offering a panoramic view of the city skyline including the PETRONAS Twin Towers and KL Tower. Culturally, the area is significant as it houses the Istana Budaya (Palace of Culture), Malaysia's main venue for theatre, opera, and classical concerts, distinguished by its unique turquoise architecture inspired by a traditional Malay kite. Nearby, the National Art Gallery (Balai Seni Negara) showcases Malaysian contemporary art. Furthermore, the station provides critical access to the healthcare sector, being located near the General Hospital of Kuala Lumpur (Hospital Kuala Lumpur), one of the largest public medical facilities in the region."
+    },
+    {
+      "stopId": "AG2",
+      "stopName": "Sentul",
+      "stopLat": 3.178484,
+      "stopLon": 101.695542,
+      "routeId": "AG",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.695542,
+          3.178484
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "VRetail",
+          "tenant": "VRetail Solutions Sdn Bhd",
+          "category": "Vending Machine"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "e57200",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Ampang to Sentul Timur",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 17
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Ampang",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 2
+        }
+      ],
+      "isActive": true,
+      "description": "The Sentul LRT station serves as a significant transit node on the Ampang Line of the RapidKL rail network in Kuala Lumpur. Designated with the station code AG2, it acts as the penultimate stop on the northern stretch of the line before the terminus at Sentul Timur. The station is situated within the historic and densely populated township of Sentul, an area that blends traditional community living with rapid modern gentrification. As an elevated station, it features the distinct architectural styling of the original System Transit Aliran Ringan (STAR) network, characterized by its functional layout and side platforms. To accommodate a diverse range of commuters, the station is equipped with essential accessibility features, including lifts, escalators, and tactile paving for the visually impaired, ensuring connection between the street level and the train platforms.\n\nThe name \"Sentul\" is derived from the Sentul tree (Sandoricum koetjape), a tropical fruit-bearing tree native to maritime Southeast Asia, known elsewhere as the santol or cottonfruit. This botanical origin is common among place names in Malaysia, reflecting the local landscape prior to urbanization. Historically, the district of Sentul holds a prestigious place in Malaysian transportation history as the former heart of the Federated Malay States Railways (FMSR). For decades, it housed one of the largest railway workshops in the region, employing thousands of workers. While the LRT station is a modern addition opened in 1998 as part of the STAR LRT Phase 2 expansion, it continues the area's long-standing legacy as a transportation hub. It is important to note that while the Sentul LRT station shares a name with the Sentul KTM Komuter station, they are separate entities located a short distance apart, though they collectively serve the same catchment area.\n\nThe station is strategically positioned to serve several key local landmarks and institutions. The immediate vicinity features Sentul Boulevard, a busy commercial hub comprising banks, offices, and restaurants housed in modern shop-offices. The area is also known for its cluster of historic educational institutions, including the Wesley Methodist School and the Convent Sentul, which have served the community for generations. Religious landmarks are also prominent nearby, such as the Sri Ath Eeswaran Temple and St. Joseph's Church, reflecting the multicultural fabric of the neighborhood. Additionally, the Urban Transformation Centre (UTC) Sentul is located nearby, providing a centralized location for government and utility services, making the station a vital link for residents accessing these facilities."
+    },
+    {
+      "stopId": "AG1",
+      "stopName": "Sentul Timur",
+      "stopLat": 3.185897,
+      "stopLon": 101.695217,
+      "routeId": "AG",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.695217,
+          3.185897
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "myNEWS.com",
+          "tenant": "MyNews Retail Sdn Bhd",
+          "category": "Convenience Store"
+        },
+        {
+          "name": "Cool Station",
+          "tenant": "AAJ Delights",
+          "category": "F&B (Beverage)"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "Lift",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Escalator",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Toilet",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Blind Tactile",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "accessibility"
+        },
+        {
+          "name": "Surau",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Drop Off",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        }
+      ],
+      "routeColor": "e57200",
+      "routeType": "LRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Ampang to Sentul Timur",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 18
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Sentul Timur to Ampang",
+          "routeColor": "e57200",
+          "routeDesc": "Ampang - Chan Sow Lin",
+          "routeLongName": "LRT Ampang Line",
+          "stopSequence": 1
+        }
+      ],
+      "isActive": true,
+      "description": "Sentul Timur is a major elevated light rail transit station located in the densely populated district of Sentul, just north of Kuala Lumpur's city center. Serving as the northern terminus for the LRT Ampang Line, and operationally utilized by the LRT Sri Petaling Line trains as well, the station functions as a critical transportation hub for the Bandar Baru Sentul township. The station is situated within a high-density urban environment characterized by a mix of government housing flats, modern condominiums, and established commercial centers. Designed with a standard elevated island platform configuration, the station allows trains to terminate and switch tracks for the return journey towards the city center and southern suburbs. It is fully equipped with accessibility features, ensuring that the elderly and persons with disabilities can navigate the facility comfortably using lifts and tactile paving, reflecting the network's commitment to inclusive public transport.\n\nThe name \"Sentul Timur\" is derived from the Malay language, reflecting both local ecology and geography. \"Sentul\" refers to the *Sandoricum koetjape* tree, a tropical fruit-bearing tree that was once abundant in the area, while \"Timur\" translates to \"East.\" This designation distinguishes the station as the eastern node of the Sentul rail network, complementing the nearby Sentul KTM Komuter station and the newer Sentul Barat (West Sentul) MRT station. Historically, Sentul was a railway town developed during the British colonial era, famous for housing one of the largest railway workshops in the region. Sentul Timur opened its doors to the public in 1998 as part of the Phase 2 expansion of the STAR LRT system (Sistem Transit Aliran Ringan), a project intended to alleviate traffic congestion in the northern corridors of Kuala Lumpur.\n\nA notable architectural feature of Sentul Timur is the presence of track spurs extending northwards beyond the station building, ending abruptly in mid-air. These \"stumps\" are a well-known local curiosity and a remnant of original infrastructure plans that intended to extend the LRT line further north towards Batu Caves. However, urban planning priorities shifted, and the Batu Caves route was eventually assigned to the KTM Komuter network instead, leaving Sentul Timur as the permanent terminus. Due to its location amidst high-rise residential blocks, the station experiences heavy commuter traffic during peak hours. It serves as a vital interchange point for feeder buses connecting passengers to areas such as Jalan Ipoh and parts of Pahang road, acting as a gateway for the northern urban sprawl.\n\nThe station is surrounded by several significant landmarks and community facilities that drive its daily ridership. The most prominent neighbor is the Urban Transformation Centre (UTC) Sentul, a government complex located directly adjacent to the station that provides essential public services, including immigration and road transport processing. The station also serves the dense residential communities of Pangsapuri Melur and Pangsapuri Mawar, ensuring a steady stream of local commuters. Other nearby destinations include the Masjid Al-Hidayah and the Sentul Boulevard business area. In recent years, the skyline around the station has been modernized by high-end developments such as The Capers and The Fennel, creating a striking contrast between the area's historical railway roots and its contemporary gentrification."
+    }
+  ],
+  "metadata": {
+    "syncRunId": "3de427db-efe7-4920-b7eb-f214c1a68861",
+    "generatedAt": "2025-12-28T13:32:50.828Z",
+    "stationCount": 18
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "route": {
+    "routeId": "BRT",
+    "routeShortName": "BRT",
+    "routeLongName": "BRT Sunway Line",
+    "routeType": "BRT",
+    "routeColor": "115740",
+    "isActive": true,
+    "description": "The BRT Sunway Line is a distinct component of the Klang Valley Integrated Transit System, serving as Malaysia's first dedicated Bus Rapid Transit (BRT) service. Located primarily within the bustling townships of Bandar Sunway and Subang Jaya, this line is characterized by its fully elevated guideway, which completely segregates transit vehicles from mixed traffic to ensure high frequency and reliability. Spanning approximately 5.4 kilometers, the route acts as a crucial \"last-mile\" connector, linking the heavy rail networks at both ends of its alignment. Commuters can transfer to the KTM Komuter Port Klang Line at the Sunway-Setia Jaya station and the LRT Kelana Jaya Line at the USJ 7 station. Due to its strategic alignment through a high-density commercial and educational hub, the line is heavily utilized by students attending Monash University and Sunway University, as well as visitors to major landmarks such as the Sunway Pyramid shopping mall, Sunway Lagoon theme park, and the Sunway Medical Centre. Inaugurated in June 2015, the BRT Sunway Line marked a significant milestone in Malaysian public transportation history as a pioneering Public-Private Partnership (PPP) project between Prasarana Malaysia Berhad and the Sunway Group. The project was conceived to alleviate the severe traffic congestion notorious in the Bandar Sunway area by providing a reliable alternative to private vehicle usage. Upon its launch, it was recognized globally for its commitment to sustainability, holding the distinction of being the first all-electric BRT system in Southeast Asia. This historical development demonstrated the feasibility of implementing distinct, dedicated bus corridors within established urban environments to complement existing rail infrastructure. One of the most notable features of the BRT Sunway Line is its fleet of battery-electric buses, which contribute to a cleaner urban environment by eliminating tailpipe emissions along the corridor. The architectural design of the system features a dedicated elevated track that navigates through the complex urban fabric, offering riders a congestion-free journey with predictable travel times unlike traditional bus services. Furthermore, the system includes seven stations that are equipped with universal access facilities, ensuring seamless integration for pedestrians and connectivity to adjacent developments via elevated walkways. This integration of eco-friendly technology with dedicated infrastructure sets the Sunway Line apart as a model for modern, sustainable urban transit in the region."
+  },
+  "stations": [
+    {
+      "stopId": "BRT1",
+      "stopName": "Sunway-Setia Jaya",
+      "stopLat": 3.0828,
+      "stopLon": 101.6123,
+      "routeId": "BRT",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.6123,
+          3.0828
+        ]
+      },
+      "kiosks": [],
+      "facilities": [],
+      "routeColor": "115740",
+      "routeType": "BRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Sunway-Setia Jaya to USJ 7",
+          "routeColor": "115740",
+          "routeDesc": "Sunway-Setia Jaya - USJ 7",
+          "routeLongName": "BRT Sunway Line",
+          "stopSequence": 1
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From USJ 7 to Sunway-Setia Jaya",
+          "routeColor": "115740",
+          "routeDesc": "Sunway-Setia Jaya - USJ 7",
+          "routeLongName": "BRT Sunway Line",
+          "stopSequence": 7
+        }
+      ],
+      "isActive": true,
+      "description": "Sunway-Setia Jaya serves as the northern terminus and a critical interchange hub for the BRT Sunway Line in Petaling Jaya, Selangor. Designated with the station code SB1, it functions as the primary gateway connecting the national KTM Komuter network's Port Klang Line to the Bandar Sunway township. The station is physically integrated with the Setia Jaya KTM station, allowing seamless transfers for commuters traveling from Kuala Lumpur, Klang, and Shah Alam into the commercial and educational heart of Sunway and Subang Jaya. Situated directly alongside the Federal Highway near the intersection with the Damansara-Puchong Expressway (LDP), the station's elevated structure is a visible landmark for thousands of motorists passing through one of the Klang Valley's busiest transport corridors. As part of Malaysia's first dedicated Bus Rapid Transit system, the station was designed to alleviate the severe traffic congestion that historically plagued the area, providing a reliable public transport option on a dedicated elevated guideway.\n\nThe hyphenated name \"Sunway-Setia Jaya\" reflects the station's dual geographic and functional identity. \"Setia Jaya\" refers to the existing locality and the pre-existing KTM Komuter station that has served the neighborhood for decades. \"Sunway\" was added to the BRT station's nomenclature to explicitly signal its role as the entry point to the Bandar Sunway development, a massive integrated township created by the Sunway Group. This naming convention effectively communicates the station's purpose as a bridge between the federal rail infrastructure and the specific transit needs of the Sunway district.\n\nArchitecturally, the station adheres to the modern, functional design language of the BRT Sunway Line, featuring an elevated platform that accommodates the line's distinct electric buses. The facility is fully accessible, equipped with lifts and tactical paving to support persons with disabilities, reflecting modern public transport standards. A notable characteristic of this station is its pedestrian connectivity; an extensive network of elevated walkways links the platform to nearby buildings and crosses over the Federal Highway. This connectivity is vital for the safety of pedestrians who would otherwise struggle to navigate the high-speed traffic arteries surrounding the location.\n\nThe station serves a high-density commercial area, with several key landmarks in the immediate vicinity. Directly adjacent to the station is Leisure Commerce Square (Pusat Dagang Setia Jaya), a well-known office complex characterized by its distinctive tiered architecture. Across the pedestrian bridge spanning the Federal Highway lies the Sunway Mentari business park, a vibrant commercial grid famous for its high concentration of affordable restaurants, budget hotels, and entertainment outlets. While the major attractions like Sunway Pyramid and Sunway Lagoon are located further down the line, Sunway-Setia Jaya remains the crucial logistical funnel for the workforce and student population commuting into the area."
+    },
+    {
+      "stopId": "BRT2",
+      "stopName": "Mentari",
+      "stopLat": 3.0761,
+      "stopLon": 101.6101,
+      "routeId": "BRT",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.6101,
+          3.0761
+        ]
+      },
+      "kiosks": [],
+      "facilities": [],
+      "routeColor": "115740",
+      "routeType": "BRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Sunway-Setia Jaya to USJ 7",
+          "routeColor": "115740",
+          "routeDesc": "Sunway-Setia Jaya - USJ 7",
+          "routeLongName": "BRT Sunway Line",
+          "stopSequence": 2
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From USJ 7 to Sunway-Setia Jaya",
+          "routeColor": "115740",
+          "routeDesc": "Sunway-Setia Jaya - USJ 7",
+          "routeLongName": "BRT Sunway Line",
+          "stopSequence": 6
+        }
+      ],
+      "isActive": true,
+      "description": "Mentari station serves as a critical component of the BRT Sunway Line, Malaysia's first elevated Bus Rapid Transit system. Located within the bustling township of Bandar Sunway in Petaling Jaya, the station is strategically positioned to serve the dense commercial and residential precincts of PJS 8. As the second station on the line, situated between Setia Jaya and Sunway Lagoon, it acts as a primary gateway for commuters entering the Sunway area from the Federal Highway direction. The station features a modern, elevated island platform design, specifically built to accommodate the electric buses that traverse the dedicated guideway. Like other stations on this network, Mentari is designed with universal accessibility in mind, featuring elevators, tactile flooring for the visually impaired, and ramp access to ensure ease of movement for all passengers.\n\nThe name \"Mentari\" is derived from the Malay word for \"sun,\" a poetic variation of *matahari*. This nomenclature is consistent with the branding of the surrounding development by the Sunway Group, which frequently incorporates solar and light-themed names to reflect the vibrancy of the township. Specifically, the station takes its name from the adjacent Sunway Mentari precinct and the prominent Mentari Court residential complex. Opened to the public on June 2, 2015, alongside the rest of the BRT Sunway Line, the station was established to alleviate the notorious traffic congestion in the Bandar Sunway and Subang Jaya areas by providing a reliable public transport alternative that bypasses surface traffic on the Damansara-Puchong Expressway (LDP).\n\nA notable characteristic of the Mentari station is its role in serving one of the highest-density residential clusters in the area. It is directly connected via a pedestrian link bridge to Mentari Court, a large high-rise apartment complex that houses a significant population of students and local workforce members. This direct connection makes Mentari one of the essential stations for daily commutes, particularly for residents traveling towards the USJ area or connecting to the KTM Komuter network at Setia Jaya. The station also benefits from the eco-friendly nature of the BRT system, which utilizes a fleet of battery-electric buses, contributing to a reduction in carbon emissions and noise pollution compared to traditional diesel bus services within the dense urban canyon of Sunway.\n\nThe area surrounding Mentari station is a vibrant commercial hub known as Dataran Mentari. This business district is famous for its wide array of culinary options, ranging from local eateries and 24-hour mamak stalls to trendy cafes and international restaurants, making it a popular dining destination for locals and students alike. Additionally, the station provides convenient access to various office blocks and service centers located within the shop-office rows of PJS 8. While the massive Sunway Pyramid shopping mall is more directly served by the neighboring Sunway Lagoon station, Mentari station remains a viable entry point for the northern section of the Sunway commercial area, offering pedestrians a safe and sheltered route across the busy thoroughfares that characterize this intersection of the LDP and the Federal Highway."
+    },
+    {
+      "stopId": "BRT3",
+      "stopName": "Sunway Lagoon",
+      "stopLat": 3.0706,
+      "stopLon": 101.6107,
+      "routeId": "BRT",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.6107,
+          3.0706
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "Atlas VM",
+          "tenant": "Atlas Vending (M) Sdn Bhd",
+          "category": "Vending Machine"
+        }
+      ],
+      "facilities": [],
+      "routeColor": "115740",
+      "routeType": "BRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Sunway-Setia Jaya to USJ 7",
+          "routeColor": "115740",
+          "routeDesc": "Sunway-Setia Jaya - USJ 7",
+          "routeLongName": "BRT Sunway Line",
+          "stopSequence": 3
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From USJ 7 to Sunway-Setia Jaya",
+          "routeColor": "115740",
+          "routeDesc": "Sunway-Setia Jaya - USJ 7",
+          "routeLongName": "BRT Sunway Line",
+          "stopSequence": 5
+        }
+      ],
+      "isActive": true,
+      "description": "The Sunway Lagoon station, designated as station BRT3, is a central stop on the BRT Sunway Line located in the vibrant township of Bandar Sunway, Subang Jaya. Situated on an elevated track, the station serves as a primary gateway to the area's renowned leisure and commercial precincts. As part of Malaysia's first bus rapid transit system, the station is designed to accommodate the line's eco-friendly electric buses, featuring a modern, accessible platform that facilitates seamless travel for both daily commuters and tourists. The station is strategically positioned to connect pedestrians directly to major attractions via secure walkways, making it one of the busiest and most significant nodes in the network.\n\nThe station derives its name from the adjacent Sunway Lagoon Theme Park, a multi-award-winning amusement park that stands as one of Malaysia's top tourist destinations. The name \"Sunway\" refers to the Sunway Group, the developer responsible for transforming the site—formerly a derelict tin mining wasteland—into a thriving integrated resort city. The \"Lagoon\" specifically references the large man-made lakes within the theme park, which were rehabilitated from the original mining pools. Since the BRT line began operations in June 2015, the station has served as a testament to the area's successful urban regeneration and its status as a tourism hub.\n\nA defining feature of the Sunway Lagoon station is its direct integration with the elevated Canopy Walk, a shaded and secure pedestrian bridge that links the station to Sunway Pyramid, Sunway University, and Monash University Malaysia. This connectivity encourages walking and reduces traffic congestion in the dense commercial area. The station operates within an all-electric bus system, highlighting a commitment to sustainable public transport. Due to its location, the station experiences heavy footfall during weekends and holidays, serving as the main drop-off point for families visiting the theme park and shoppers heading to the mall.\n\nThe station's immediate vicinity is dominated by the sprawling Sunway Pyramid Shopping Mall, famous for its distinctive Egyptian-inspired pyramid architecture and lion sphinx statue. Directly next to it lies the Sunway Lagoon Theme Park entrance and the luxurious Sunway Resort Hotel. The station also provides easy access to the Pinnacle Sunway, a Grade-A office tower, and the Sunway Medical Centre nearby. This cluster of retail, hospitality, healthcare, and corporate facilities establishes the station as a vital pulse point in the Sunway City ecosystem."
+    },
+    {
+      "stopId": "BRT4",
+      "stopName": "SunMed",
+      "stopLat": 3.0656,
+      "stopLon": 101.6087,
+      "routeId": "BRT",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.6087,
+          3.0656
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "Atlas VM",
+          "tenant": "Atlas Vending (M) Sdn Bhd",
+          "category": "Vending Machine"
+        }
+      ],
+      "facilities": [],
+      "routeColor": "115740",
+      "routeType": "BRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Sunway-Setia Jaya to USJ 7",
+          "routeColor": "115740",
+          "routeDesc": "Sunway-Setia Jaya - USJ 7",
+          "routeLongName": "BRT Sunway Line",
+          "stopSequence": 4
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From USJ 7 to Sunway-Setia Jaya",
+          "routeColor": "115740",
+          "routeDesc": "Sunway-Setia Jaya - USJ 7",
+          "routeLongName": "BRT Sunway Line",
+          "stopSequence": 4
+        }
+      ],
+      "isActive": true,
+      "description": "The SunMed BRT station is a pivotal stop on the BRT Sunway Line, situated within the bustling integrated township of Bandar Sunway in Subang Jaya, Selangor. Designated as station BRT4, it is strategically positioned between the Sunway Lagoon and SunU-Monash stations on the dedicated elevated guideway that characterizes Malaysia's first Bus Rapid Transit system. The station serves as a critical infrastructure node intended to support the healthcare precinct of Sunway City, as well as the surrounding residential and commercial developments. Designed with functionality and user experience in mind, the station features modern architectural elements common to the line, including high roofs for natural ventilation and shelter from tropical weather. Crucially, given its primary function of serving a hospital, the station is fully equipped with universal access features, including elevators, ramps, and tactile flooring, ensuring ease of movement for patients, the elderly, and persons with disabilities.\n\nThe name \"SunMed\" is a syllabic abbreviation and portmanteau derived directly from the Sunway Medical Centre, the major tertiary private hospital located immediately adjacent to the station. This naming convention is consistent with the broader branding strategy of Sunway City, where infrastructure and districts are clearly identified by their primary amenities. The station commenced operations on June 2, 2015, alongside the inauguration of the entire BRT Sunway Line. Its establishment was part of a larger master plan to alleviate the severe traffic congestion notorious in the Bandar Sunway area by offering a reliable, grade-separated public transport alternative that connects key residential, commercial, and institutional zones.\n\nA defining feature of the SunMed station is its seamless physical integration with the destination it is named after. A dedicated, covered pedestrian skybridge connects the station's concourse directly to the Sunway Medical Centre, allowing staff, patients, and visitors to travel between the transit system and the hospital safely and comfortably without navigating street-level traffic or weather elements. This connectivity exemplifies Transit-Oriented Development (TOD) principles, prioritizing pedestrian accessibility. Furthermore, as a stop on the all-electric BRT Sunway Line, the station contributes to a quieter and cleaner environment around the hospital zone, as the electric buses produce zero emissions and significantly less noise compared to traditional diesel buses.\n\nBeyond the medical facility, the SunMed station serves as a convenient gateway to several other notable landmarks within a 500-meter radius. Directly across from the hospital is Sunway Geo Avenue, a vibrant integrated development housing retail outlets, offices, and residences, which attracts a steady flow of commuters to the station. The station also services the residential precincts of Sunway South Quay, offering residents easy access to the wider rapid transit network, including connections to the kelana Jaya LRT line and the KTM Komuter network via the interchange stations at USJ 7 and Sunway-Setia Jaya respectively. While primarily a healthcare hub, the station's proximity to these commercial and residential areas makes it a busy node within the Sunway City ecosystem."
+    },
+    {
+      "stopId": "BRT5",
+      "stopName": "SunU-Monash",
+      "stopLat": 3.0654,
+      "stopLon": 101.6016,
+      "routeId": "BRT",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.6016,
+          3.0654
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "Atlas VM",
+          "tenant": "Atlas Vending (M) Sdn Bhd",
+          "category": "Vending Machine"
+        }
+      ],
+      "facilities": [],
+      "routeColor": "115740",
+      "routeType": "BRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Sunway-Setia Jaya to USJ 7",
+          "routeColor": "115740",
+          "routeDesc": "Sunway-Setia Jaya - USJ 7",
+          "routeLongName": "BRT Sunway Line",
+          "stopSequence": 5
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From USJ 7 to Sunway-Setia Jaya",
+          "routeColor": "115740",
+          "routeDesc": "Sunway-Setia Jaya - USJ 7",
+          "routeLongName": "BRT Sunway Line",
+          "stopSequence": 3
+        }
+      ],
+      "isActive": true,
+      "description": "SunU-Monash is a pivotal station on the BRT Sunway Line, serving the vibrant educational and residential township of Bandar Sunway within the Subang Jaya municipality. Designated as station BRT5, it is strategically positioned on the dedicated elevated guideway that characterizes Malaysia's first Bus Rapid Transit system. The station acts as a central hub for the academic precinct of Sunway City, sandwiched between the SunMed station to the north and the South Quay-USJ1 station to the south. As an elevated station, it features universal access facilities, including elevators and tactile flooring, ensuring seamless mobility for all passengers. The architecture is functional and modern, designed to facilitate the rapid movement of the electric buses that ply the route, offering a sustainable and traffic-free alternative to private vehicle transport in one of the Klang Valley's busiest districts.\n\nThe name SunU-Monash is a compound designation derived directly from the two major tertiary institutions situated in its immediate vicinity: Sunway University (colloquially abbreviated as SunU) and Monash University Malaysia. This straightforward naming convention reflects the station's primary role as the main transit gateway for thousands of students, faculty, and staff associated with these campuses. Monash University Malaysia holds historical significance as the first foreign university branch campus established in the country, while Sunway University is a leading local private institution. The station opened its doors on June 2, 2015, coinciding with the launch of the BRT Sunway Line, which was developed through a public-private partnership to alleviate the severe traffic congestion notorious in the Bandar Sunway and USJ areas.\n\nA notable feature of the SunU-Monash station is its seamless integration with the Sunway City extensive pedestrian network. The station connects directly to an elevated, secure, and covered walkway known as the Canopy Walk. This pedestrian path allows commuters to walk comfortably from the station to the universities, and it extends continuously towards Sunway Pyramid and Sunway Lagoon, protecting pedestrians from Malaysia's tropical heat and rainfall. Additionally, the station serves a massive Park n' Ride facility located within the Sunway Monash BRT Complex, which provides ample parking spaces to encourage commuters to switch from private cars to public transit for the final leg of their journey. The use of eco-friendly electric buses on this line further underscores the station's contribution to a greener urban environment.\n\nSurrounding the station, the landscape is dominated by educational and commercial landmarks. The most prominent destinations are, naturally, the sprawling campuses of Monash University Malaysia and Sunway University, both located just a short walk from the platform. Adjacent to the station is Sunway Geo Avenue, a modern integrated development featuring retail outlets, offices, and residences that serves as a lifestyle hub for the local student population. While the neighboring SunMed station primarily serves the medical center, the Sunway Medical Centre's expanding facilities are also accessible from SunU-Monash via the pedestrian links. The area serves as a bustling nexus of academic and commercial activity, making it one of the most heavily utilized stations on the BRT line during university semesters."
+    },
+    {
+      "stopId": "BRT6",
+      "stopName": "South Quay-USJ 1",
+      "stopLat": 3.0617,
+      "stopLon": 101.5969,
+      "routeId": "BRT",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.5969,
+          3.0617
+        ]
+      },
+      "kiosks": [],
+      "facilities": [],
+      "routeColor": "115740",
+      "routeType": "BRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Sunway-Setia Jaya to USJ 7",
+          "routeColor": "115740",
+          "routeDesc": "Sunway-Setia Jaya - USJ 7",
+          "routeLongName": "BRT Sunway Line",
+          "stopSequence": 6
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From USJ 7 to Sunway-Setia Jaya",
+          "routeColor": "115740",
+          "routeDesc": "Sunway-Setia Jaya - USJ 7",
+          "routeLongName": "BRT Sunway Line",
+          "stopSequence": 2
+        }
+      ],
+      "isActive": true,
+      "description": "South Quay-USJ 1 is an elevated Bus Rapid Transit (BRT) station operating on the BRT Sunway Line in Subang Jaya, Selangor. Located specifically in the commercial and residential precinct of USJ 1, the station serves as a critical connectivity point for the high-density mixed-use developments in the area. It is situated on the dedicated elevated guideway that characterizes the BRT Sunway Line, distinguishing it from traditional mixed-traffic bus stops. The station sits geographically between the SunU-Monash station and the line's terminus at USJ 7, facilitating easy movement between the educational hubs of Bandar Sunway and the broader heavy rail network of the LRT Kelana Jaya Line. The station architecture follows the standard modern, functional design of the BRT system, featuring an elevated platform accessible via elevators and staircases, ensuring full accessibility for individuals with disabilities in compliance with universal design standards.\n\nThe station's compound name, \"South Quay-USJ 1,\" reflects its dual service catchment area, bridging two distinct development phases of Subang Jaya. \"South Quay\" refers to Sunway South Quay, an upscale lakeside metropolis development by the Sunway Group located nearby, characterized by luxury condominiums and scenic views. \"USJ 1\" denotes its location within Section 1 of UEP Subang Jaya (USJ). The acronym USJ stands for \"United Estate Projects Subang Jaya,\" tracing the township's origins to the 1980s development by Sime UEP. The station began operations on June 2, 2015, alongside the inauguration of the entire BRT Sunway Line, which holds the distinction of being Malaysia's first elevated BRT system and the world's first all-electric bus rapid transit service. This launch marked a significant milestone in integrating the previously fragmented public transport options in the Bandar Sunway and Subang Jaya enclave.\n\nA notable characteristic of the South Quay-USJ 1 station is its strategic positioning amidst a cluster of major hypermarkets and older commercial high-rises, an area that was historically notorious for heavy traffic congestion. By providing a grade-separated transit option, the station offers a reliable alternative to private vehicle travel in this often gridlocked sector. The line utilizes battery-run electric buses, contributing to a lower carbon footprint for the transit corridor. While the station does not serve as an interchange itself, its proximity to the USJ 7 interchange—just one stop away—allows for rapid transfers to the LRT network, effectively linking the residents of the dense USJ 1 apartments to the greater Klang Valley Integrated Transit System.\n\nIn terms of local landmarks and immediate surroundings, the station is heavily utilized by shoppers and residents visiting the major retail outlets adjacent to the guideway. The most prominent landmark is Mydin Wholesale Hypermarket USJ 1, a massive retail complex located directly next to the station, making it a primary destination for commuters doing their daily shopping. Additionally, the station serves the Giant Hypermarket USJ 1 and the Summit USJ shopping mall, which includes the Summit Hotel, although the latter is also accessible from the USJ 7 station. The station also caters to the residents of nearby high-rise residential buildings such as Casa Subang, Impian Meridian, and the newer developments within the South Quay precinct, providing essential last-mile connectivity for this bustling district."
+    },
+    {
+      "stopId": "BRT7",
+      "stopName": "USJ7",
+      "stopLat": 3.0553,
+      "stopLon": 101.5919,
+      "routeId": "BRT",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.5919,
+          3.0553
+        ]
+      },
+      "kiosks": [],
+      "facilities": [],
+      "routeColor": "115740",
+      "routeType": "BRT",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From Sunway-Setia Jaya to USJ 7",
+          "routeColor": "115740",
+          "routeDesc": "Sunway-Setia Jaya - USJ 7",
+          "routeLongName": "BRT Sunway Line",
+          "stopSequence": 7
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From USJ 7 to Sunway-Setia Jaya",
+          "routeColor": "115740",
+          "routeDesc": "Sunway-Setia Jaya - USJ 7",
+          "routeLongName": "BRT Sunway Line",
+          "stopSequence": 1
+        }
+      ],
+      "isActive": true,
+      "description": "USJ7 station sits at a pivotal junction in the Subang Jaya district of Selangor, serving as a vital interchange between two major transit systems: the LRT Kelana Jaya Line and the BRT Sunway Line. Located specifically within the UEP Subang Jaya (USJ) township, the station is elevated and strategically positioned to serve the dense residential neighborhoods of USJ 2, USJ 6, and USJ 7, as well as the bustling commercial areas nearby. As an integrated station, it allows commuters to seamlessly transfer between the Light Rail Transit network, which connects to downtown Kuala Lumpur and Gombak, and the Bus Rapid Transit system, which services the entertainment and education hub of Bandar Sunway. The station is fully accessible, featuring elevators, escalators, and tactile paving to assist passengers with disabilities, ensuring inclusive mobility for the local community.\n\nThe station's name, USJ7, is directly derived from its geographical location within the UEP Subang Jaya township. The acronym \"USJ\" stands for \"United Estates Projects Subang Jaya,\" reflecting the name of the developer responsible for creating this massive residential enclave in the late 1980s and 1990s. The number \"7\" refers to the specific precinct or section where the station is situated. Historically, the station opened in two phases. The BRT platform commenced operations first on June 2, 2015, as part of Malaysia's first elevated Bus Rapid Transit system. A year later, on June 30, 2016, the LRT platform was opened to the public as part of the significant Kelana Jaya Line Extension Project, transforming USJ7 into a key connectivity node.\n\nOne of the most notable features of USJ7 is its role as the sole interchange point between the BRT Sunway Line and the LRT Kelana Jaya Line. This integration effectively bridges the connectivity gap for residents and students in Sunway City, providing them with rapid access to the broader Klang Valley rail network without needing to rely on mixed-traffic buses or private vehicles. The station structure is unique as it accommodates both the rubber-tired electric buses of the BRT and the steel-wheeled trains of the LRT on separate elevated levels, connected by a common concourse that allows for seamless paid-to-paid transfers. This design highlights modern urban planning efforts to integrate different modes of public transport efficiently.\n\nSurrounding the station are several prominent landmarks that drive commuter footfall. Just a short walking distance away lies the Da Men Mall, a popular shopping destination known for its diverse culinary offerings and retail outlets. Adjacent to it is The Summit USJ, one of the older shopping complexes in the area which also houses the Summit Hotel, providing accommodation for travelers. The station also serves the nearby Giant Hypermarket and Mydin USJ 1, which are major retail hubs for locals. Furthermore, the station provides convenient access to educational institutions such as SEGi College Subang Jaya, making it a frequent stop for students and ensuring the station remains a busy and vibrant hub throughout the day."
+    }
+  ],
+  "metadata": {
+    "syncRunId": "3de427db-efe7-4920-b7eb-f214c1a68861",
+    "generatedAt": "2025-12-28T13:32:50.828Z",
+    "stationCount": 7
+  }
+}

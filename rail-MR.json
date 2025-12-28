@@ -1,0 +1,742 @@
+{
+  "route": {
+    "routeId": "MR",
+    "routeShortName": "MRL",
+    "routeLongName": "KL Monorail Line",
+    "routeType": "MRL",
+    "routeColor": "84bd00",
+    "isActive": true,
+    "description": "The KL Monorail Line functions as an essential intra-city connector within Kuala Lumpur's integrated public transportation network, serving the heart of the city's central business and shopping districts. Designated as Line 8 and identified by its light green color on transit maps, the 8.6-kilometer elevated straddle-beam system runs between the KL Sentral transport hub in Brickfields and the Titiwangsa terminal. The route is strategically aligned to traverse the high-density Golden Triangle, providing critical access to major commercial areas such as Bukit Bintang, Imbi, and Raja Chulan. Consequently, the line sees heavy ridership from a diverse mix of office workers, tourists visiting shopping malls, and local shoppers. It serves as a key feeder service, offering seamless physical integration with other rail lines at interchange stations like Hang Tuah and Titiwangsa for the LRT Ampang and Sri Petaling Lines, and Bukit Bintang for the MRT Kajang Line, as well as a connecting walk to the Kelana Jaya Line via Bukit Nanas.\n\nThe operational history of the KL Monorail dates back to its opening on August 31, 2003, coinciding with Malaysia's National Day. The project faced significant challenges during its inception, particularly due to the 1997 Asian Financial Crisis, which stalled construction before the government intervened to ensure its completion. Originally operated by a private concessionaire, it was later acquired by the state-owned Prasarana Malaysia Berhad and integrated into the RapidKL network to ensure unified ticketing and operations. A major historical milestone for the line was the fleet expansion program, which involved upgrading from the original two-car trains to higher-capacity four-car train sets to alleviate chronic overcrowding during peak hours.\n\nWhat distinguishes the KL Monorail from other heavy rail options in the city is its ability to navigate the narrow urban corridors of downtown Kuala Lumpur. The tracks are built on single columns above existing road medians, allowing the trains to weave through the \"concrete canyons\" of the city, often passing within close proximity of skyscrapers and hotels. This provides passengers with a unique, scenic view of the city center's bustle from above. The system is particularly notable for its station at Bukit Bintang, which is situated directly amidst the city's busiest retail intersection, making it one of the most convenient transport options for accessing the capital's premier entertainment hub."
+  },
+  "stations": [
+    {
+      "stopId": "MR1",
+      "stopName": "KL Sentral",
+      "stopLat": 3.132852,
+      "stopLon": 101.687817,
+      "routeId": "MR",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.687817,
+          3.132852
+        ]
+      },
+      "kiosks": [],
+      "facilities": [
+        {
+          "name": "Toilet Facilities",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Escalators",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "First Aid Room (For Operation)",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "safety"
+        }
+      ],
+      "routeColor": "84bd00",
+      "routeType": "MR",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From KL Sentral to Titiwangsa",
+          "routeColor": "84bd00",
+          "routeDesc": "Titiwangsa - KL Sentral",
+          "routeLongName": "KL Monorail Line",
+          "stopSequence": 1
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Titiwangsa to KL Sentral",
+          "routeColor": "84bd00",
+          "routeDesc": "Titiwangsa - KL Sentral",
+          "routeLongName": "KL Monorail Line",
+          "stopSequence": 11
+        }
+      ],
+      "isActive": true,
+      "description": "The KL Sentral Monorail station (MR1) stands as the southern terminus of the KL Monorail Line, playing a pivotal role in the connectivity of Kuala Lumpur's primary transportation hub. While it shares the name with the massive Stesen Sentral Kuala Lumpur integration hub, the monorail station is physically located slightly apart on Jalan Tun Sambanthan within the Brickfields district. Despite this physical separation, it functions as a critical transfer point, allowing passengers to access the broader Klang Valley Integrated Transit System. Through an elevated walkway connected to the Nu Sentral shopping mall, commuters can seamlessly transfer to the Kelana Jaya LRT, MRT Kajang Line, KTM Komuter, and the Express Rail Link (ERL) services located within the main station building. The station is designed to handle significant foot traffic, featuring side platforms and essential accessibility facilities such as lifts and escalators to accommodate the high volume of daily commuters and tourists moving between the city center and the transportation hub.\n\nThe name \"KL Sentral\" is derived from the larger Kuala Lumpur Sentral development project, a purpose-built transit-oriented development designed to replace the historic Kuala Lumpur Railway Station as the city's main intercity railway hub. The term \"Sentral\" is the Malay spelling for \"Central,\" reflecting its status as the nucleus of the nation's rail network. The monorail station opened on August 31, 2003, alongside the rest of the KL Monorail line. Historically, the station was somewhat infamous for being a disconnected component of the transit hub; for over a decade, passengers transferring between the monorail and the main rail terminal had to exit the station and walk roughly 400 meters along the street or through a temporary path. This \"missing link\" was finally resolved with the completion of the Nu Sentral mall and its integrated overhead pedestrian bridge, which effectively unified the monorail with the rest of the transit ecosystem.\n\nAs a terminus station, KL Sentral Monorail serves as the primary gateway to the \"Golden Triangle\" of Bukit Bintang for travelers arriving from the airport or suburbs via heavy rail. It sits in a unique position where modern corporate infrastructure meets traditional culture. One notable characteristic of the station is its location in the heart of Brickfields, often referred to as Kuala Lumpur's Little India. Unlike the sterile environment of some modern transit stops, passengers disembarking here are immediately greeted by the sights and sounds of one of the city's most vibrant cultural enclaves. The station operates with a high frequency to manage the turnaround of trains heading back toward Titiwangsa, serving as a crucial release valve for the dense commuter traffic entering the city.\n\nThe immediate vicinity is dominated by the Nu Sentral shopping mall, which acts as the physical connector between the monorail and the main transport hub. Surrounding the station are several high-profile hospitality establishments, including the Hilton Kuala Lumpur and Le Méridien, making it a convenient base for international business travelers. Beyond the commercial towers housing corporate giants like Shell and CIMB, the station offers direct access to the colorful streets of Brickfields. Here, visitors can explore a dense array of Indian textile shops, jewelry stores, and famous banana leaf rice restaurants. The station also serves as a convenient access point for the nearby Methodist College Kuala Lumpur and the various government and corporate offices scattered throughout the KL Sentral development zone."
+    },
+    {
+      "stopId": "MR2",
+      "stopName": "Tun Sambanthan",
+      "stopLat": 3.13132,
+      "stopLon": 101.69085,
+      "routeId": "MR",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.69085,
+          3.13132
+        ]
+      },
+      "kiosks": [],
+      "facilities": [
+        {
+          "name": "Toilet Facilities",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Escalators",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "First Aid Room (For Operation)",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "safety"
+        }
+      ],
+      "routeColor": "84bd00",
+      "routeType": "MR",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From KL Sentral to Titiwangsa",
+          "routeColor": "84bd00",
+          "routeDesc": "Titiwangsa - KL Sentral",
+          "routeLongName": "KL Monorail Line",
+          "stopSequence": 2
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Titiwangsa to KL Sentral",
+          "routeColor": "84bd00",
+          "routeDesc": "Titiwangsa - KL Sentral",
+          "routeLongName": "KL Monorail Line",
+          "stopSequence": 10
+        }
+      ],
+      "isActive": true,
+      "description": "The Tun Sambanthan station, identified by the station code MR2, serves as a key stop on the KL Monorail Line within the bustling Brickfields district of Kuala Lumpur. Situated just south of the city center, this elevated station acts as the immediate successor to the KL Sentral transport hub for passengers traveling towards the Golden Triangle and Titiwangsa. Geographically, the station is uniquely positioned, straddling the banks of the Klang River and hovering above the busy Jalan Syed Putra highway. This strategic location allows it to serve the northern section of Brickfields, a neighborhood historically rich in culture and commerce. While it is often overshadowed by the colossal KL Sentral terminal nearby, Tun Sambanthan station provides a critical, less congested access point for the local community, students, and those visiting the specific landmarks on this side of the river. The station features the standard dual-side platform layout typical of the KL Monorail, with accessibility features such as elevators and escalators ensuring ease of movement for all passengers, a particularly important feature given the station's proximity to facilities for the visually impaired.\n\nThe station's name pays homage to one of Malaysia's most revered founding fathers, Tun V. T. Sambanthan (Veerasamy Thirunyanasambanthan). As the fifth President of the Malaysian Indian Congress (MIC) and a key cabinet minister in the country's first government, Tun Sambanthan was instrumental in the nation's struggle for independence and was a signatory to the 1957 Merdeka Agreement. The station shares its name with the main arterial road of Brickfields, Jalan Tun Sambanthan (formerly known as Jalan Brickfields), reflecting the deep historical ties between the area and the Malaysian Indian community. This naming convention honors his legacy and leadership, anchoring the station within the cultural heart of Kuala Lumpur's \"Little India.\"\n\nIn terms of local landmarks and urban context, Tun Sambanthan station is deeply integrated into an area known for education and social services. The station is situated directly adjacent to the Methodist College Kuala Lumpur (MCKL), making it a daily transit point for hundreds of students and faculty members. Furthermore, the station is a vital transport link for the Malaysian Association for the Blind (MAB), located just a short walk away. This proximity necessitates a high standard of accessibility, and the surrounding infrastructure often includes tactile paving to assist visually impaired pedestrians navigating between the station and the association. Although the prestigious Kuen Cheng High School is visible across the river and highway, the station primarily serves the Brickfields side, offering easy access to the colorful rows of textile shops, flower stalls, and restaurants that define the Little India enclave. The Monorail line here offers a scenic, albeit brief, view of the river and the city skyline, transitioning from the heritage-rich Brickfields to the modern business districts as the train moves northward."
+    },
+    {
+      "stopId": "MR3",
+      "stopName": "Maharajalela",
+      "stopLat": 3.138743,
+      "stopLon": 101.699268,
+      "routeId": "MR",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.699268,
+          3.138743
+        ]
+      },
+      "kiosks": [],
+      "facilities": [
+        {
+          "name": "Toilet Facilities",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Escalators",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "First Aid Room (For Operation)",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "safety"
+        }
+      ],
+      "routeColor": "84bd00",
+      "routeType": "MR",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From KL Sentral to Titiwangsa",
+          "routeColor": "84bd00",
+          "routeDesc": "Titiwangsa - KL Sentral",
+          "routeLongName": "KL Monorail Line",
+          "stopSequence": 3
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Titiwangsa to KL Sentral",
+          "routeColor": "84bd00",
+          "routeDesc": "Titiwangsa - KL Sentral",
+          "routeLongName": "KL Monorail Line",
+          "stopSequence": 9
+        }
+      ],
+      "isActive": true,
+      "description": "Maharajalela Monorail station, identified by the code MR3, serves as a key elevated stop on the KL Monorail Line in Kuala Lumpur, Malaysia. Situated just south of the city's bustling central business district, the station is constructed directly above Jalan Maharajalela, acting as a transportation node for the Kampung Attap area and the southern perimeters of Chinatown. The station features the standard elevated design found across the monorail network, utilizing side platforms to manage passenger flow. It is fully integrated into the RapidKL public transit system, offering wheelchair accessibility and essential amenities to ensure a comfortable journey for daily commuters and tourists alike. The station plays a subtle but critical role in connecting the older, historical quarters of Kuala Lumpur with the modern commercial hubs like Bukit Bintang and KL Sentral.\n\nThe station takes its name from the major thoroughfare it services, Jalan Maharajalela. The etymology of the name is deeply rooted in Malaysian history and anti-colonial sentiment. The road was originally known as Birch Road during the British administration, named after J.W.W. Birch, the first British Resident of Perak. In a symbolic act of reclaiming national identity following independence, the street was renamed to honor Dato' Maharaja Lela, a Malay territorial chieftain and nationalist from Perak. Dato' Maharaja Lela is historically celebrated for leading the resistance against British intervention in Malay customs and administration, a conflict that famously culminated in the assassination of J.W.W. Birch in 1875 along the Perak River. Thus, the station's name stands as a tribute to a prominent figure in the struggle for Malay sovereignty.\n\nGeographically, Maharajalela station is situated in an area rich with heritage and rapid modernization. It is one of the closest rail transit points to the historic Stadium Merdeka, the site where Malaysia's independence was famously declared by Tunku Abdul Rahman on August 31, 1957. Adjacent to this is Stadium Negara, the country's first indoor stadium. While the newer Merdeka MRT station provides direct underground access to these sites, the Maharajalela Monorail station offers a unique elevated perspective of the area's transformation. From the platforms, passengers have a commanding view of the contrasting architecture, ranging from colonial-era shophouses to the looming presence of the Merdeka 118 tower, the second-tallest building in the world, which has reshaped the skyline of this formerly quiet precinct.\n\nBeyond the stadium complex, the station serves several other significant landmarks within a short walking distance. Notable among them is the Kuala Lumpur and Selangor Chinese Assembly Hall (KLSCAH), a heritage building recognized for its neoclassical architecture and historical importance to the local Chinese community. The station also provides convenient access to the Dewan Bahasa dan Pustaka, the government body responsible for coordinating the use of the Malay language, which features a distinctive mural visible from the main road. Furthermore, the station acts as a southern gateway to Petaling Street and the broader Chinatown district, allowing visitors to access famous religious sites such as the Chan She Shu Yuen Clan Ancestral Hall and the Kuan Yin Temple without navigating the heavier congestion found at the central interchanges."
+    },
+    {
+      "stopId": "MR4",
+      "stopName": "Hang Tuah",
+      "stopLat": 3.140511,
+      "stopLon": 101.706029,
+      "routeId": "MR",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.706029,
+          3.140511
+        ]
+      },
+      "kiosks": [],
+      "facilities": [
+        {
+          "name": "Toilet Facilities",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Escalators",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "First Aid Room (for Operation)",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "safety"
+        }
+      ],
+      "routeColor": "84bd00",
+      "routeType": "MR",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From KL Sentral to Titiwangsa",
+          "routeColor": "84bd00",
+          "routeDesc": "Titiwangsa - KL Sentral",
+          "routeLongName": "KL Monorail Line",
+          "stopSequence": 4
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Titiwangsa to KL Sentral",
+          "routeColor": "84bd00",
+          "routeDesc": "Titiwangsa - KL Sentral",
+          "routeLongName": "KL Monorail Line",
+          "stopSequence": 8
+        }
+      ],
+      "isActive": true,
+      "description": "Hang Tuah station serves as a pivotal interchange hub within Kuala Lumpur's integrated public transportation network, seamlessly connecting the KL Monorail Line with the LRT Ampang and Sri Petaling Lines. Located at the busy intersection of Jalan Hang Tuah and Jalan Imbi, the station physically bridges the commercial vibrancy of the Golden Triangle with the historical depth of the Pudu district. While the Monorail component (MR4) is elevated above the road, offering passengers views of the evolving city skyline, the LRT platforms (AG9/SP9) are situated at grade level behind the main concourse. As a fully integrated station, it allows commuters to transfer between lines without exiting the paid area, making it a critical node for cross-city travel. The station is equipped with essential modern amenities, including toilet facilities, escalators, and full wheelchair accessibility, catering to the diverse needs of daily commuters and tourists alike.\n\nThe station derives its name from the adjacent Jalan Hang Tuah, a major thoroughfare honoring one of the most legendary figures in the Malay Annals (Sejarah Melayu). Hang Tuah was a celebrated Laksamana (Admiral) during the golden age of the Malacca Sultanate in the 15th century. Renowned for his absolute loyalty to the Sultan, Silat martial arts prowess, and diplomatic skills, he is a cultural icon in Malaysia, often associated with the famous quote, \"Takkan Melayu Hilang di Dunia\" (Malays will never vanish from the earth). The naming of the station pays tribute to this historical warrior, grounding the modern transit infrastructure in the country's rich cultural heritage.\n\nHistorically, the location has witnessed significant transformation. The LRT portion of the station commenced operations in 1996 as part of the original STAR LRT network, while the Monorail station opened later in 2003. For many years, the two stations were separate entities until they were physically integrated to facilitate smoother passenger flow. A notable historical fact about the station's vicinity is its proximity to the site of the former Pudu Prison, a distinctive colonial-era landmark with its famous X-shaped design and long mural wall. Although the prison has been demolished, the site has been redeveloped into a modern lifestyle hub, marking a drastic shift in the area's landscape from a correctional facility to a commercial center.\n\nSurrounding Hang Tuah station are several key landmarks that define the area's character. It is located directly adjacent to the Kuala Lumpur Police Contingent Headquarters (IPK KL), a major government security installation. Just a short walk away stands the prestigious Victoria Institution, one of the oldest and most historic secondary schools in Kuala Lumpur, known for its stunning colonial architecture and heritage. Furthermore, the station provides direct access to the Bukit Bintang City Centre (BBCC), a massive integrated development housing the Japanese lifestyle mall LaLaport. It also serves as a gateway to Kenanga Wholesale City (KWC), a popular destination for textile and fashion shopping located nearby, making the station a bustling convergence point for students, police personnel, shoppers, and office workers."
+    },
+    {
+      "stopId": "MR5",
+      "stopName": "Imbi",
+      "stopLat": 3.14283,
+      "stopLon": 101.70945,
+      "routeId": "MR",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.70945,
+          3.14283
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "Starmart Express",
+          "tenant": "Star Mart Express Sdn Bhd",
+          "category": "Service"
+        },
+        {
+          "name": "Supernice Express",
+          "tenant": "Super Nice Express Sdn Bhd",
+          "category": "Service"
+        },
+        {
+          "name": "Suasana Edaran Ticket Counter",
+          "tenant": "Suasana Edaran Sdn  Bhd",
+          "category": "Service"
+        },
+        {
+          "name": "Eltabina Express",
+          "tenant": "Eltabina Jaya Sdn Bhd",
+          "category": "Service"
+        },
+        {
+          "name": "Euronet ATM",
+          "tenant": "Euronet Services Malaysia Sdn Bhd",
+          "category": "ATM"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "Toilet Facilities",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Escalators",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "First Aid Room (For Operation)",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "safety"
+        }
+      ],
+      "routeColor": "84bd00",
+      "routeType": "MR",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From KL Sentral to Titiwangsa",
+          "routeColor": "84bd00",
+          "routeDesc": "Titiwangsa - KL Sentral",
+          "routeLongName": "KL Monorail Line",
+          "stopSequence": 5
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Titiwangsa to KL Sentral",
+          "routeColor": "84bd00",
+          "routeDesc": "Titiwangsa - KL Sentral",
+          "routeLongName": "KL Monorail Line",
+          "stopSequence": 7
+        }
+      ],
+      "isActive": true,
+      "description": "The Imbi station, designated as station MR5, is a prominent stop on the KL Monorail Line situated in the heart of Kuala Lumpur's bustling city center. Positioned directly above Jalan Imbi, the station acts as a strategic gateway to the southern precinct of the Bukit Bintang shopping district, often synonymous with the city's Golden Triangle. Located between the Hang Tuah interchange and the energetic Bukit Bintang station, Imbi serves a high volume of commuters, including daily office workers, tourists, and shoppers. The elevated station features side platforms and is designed with essential accessibility features to accommodate passengers with disabilities, ensuring inclusive mobility within the dense urban environment. Its architectural layout is tightly woven into the surrounding commercial infrastructure, reflecting the high-density nature of the area.\n\nThe station takes its name from the major thoroughfare it services, Jalan Imbi. Historically, this area was a transition zone between the colonial residential districts and the commercial center. While the exact etymology of \"Imbi\" is sometimes debated, it follows the naming convention of many older Kuala Lumpur streets which were often named after local prominent figures or indigenous flora during the city's early expansion. Over the decades, the character of the neighborhood has shifted dramatically, evolving from a quieter district into a high-energy commercial hub dominated by retail complexes and hospitality establishments.\n\nOne of the most notable features of the Imbi station is its seamless physical integration with Berjaya Times Square, one of the largest shopping malls and indoor theme park complexes in Malaysia. A dedicated pedestrian link bridge connects the station directly to the mall, allowing passengers to move from the platform to the retail space without descending to street level. This convenience has made it a preferred stop for families and tourists. Uniquely, the station's vicinity functions as a significant hub for inter-city travel; unlike most monorail stations that serve only local traffic, the ground level and adjacent areas of Imbi are well-known pick-up points for long-distance express buses. Tenants such as Starmart Express and Supernice Express operate counters here, facilitating travel to destinations like Singapore and Hat Yai, effectively making the station a multi-modal transport node.\n\nBeyond Berjaya Times Square, the station offers immediate access to a cluster of significant landmarks. It is within walking distance of Plaza Berjaya and the Melia Kuala Lumpur hotel. A short walk brings visitors to Low Yat Plaza, Malaysia's premier IT and lifestyle mall, and Sungei Wang Plaza, a long-standing favorite for affordable fashion. The station also sits on the periphery of the Tun Razak Exchange (TRX) financial district, providing secondary access to this emerging global business hub. The convergence of retail, hospitality, and long-distance transport options makes Imbi one of the most dynamic and versatile stations on the KL Monorail network."
+    },
+    {
+      "stopId": "MR6",
+      "stopName": "Bukit Bintang",
+      "stopLat": 3.146022,
+      "stopLon": 101.7115,
+      "routeId": "MR",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.7115,
+          3.146022
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "Super Sunday",
+          "tenant": "Super Sunday",
+          "category": "Fashion"
+        },
+        {
+          "name": "Oud Al-Anood",
+          "tenant": "Oud Al Anood Enterprise",
+          "category": "Beauty & Health"
+        },
+        {
+          "name": "Al-Sultan Restaurant",
+          "tenant": "Big Apple Alliance Sdn Bhd",
+          "category": "F&B (Cafe)"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "Toilet Facilities",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Escalators",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "First Aid Room (For Operation)",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "safety"
+        }
+      ],
+      "routeColor": "84bd00",
+      "routeType": "MR",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From KL Sentral to Titiwangsa",
+          "routeColor": "84bd00",
+          "routeDesc": "Titiwangsa - KL Sentral",
+          "routeLongName": "KL Monorail Line",
+          "stopSequence": 6
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Titiwangsa to KL Sentral",
+          "routeColor": "84bd00",
+          "routeDesc": "Titiwangsa - KL Sentral",
+          "routeLongName": "KL Monorail Line",
+          "stopSequence": 6
+        }
+      ],
+      "isActive": true,
+      "description": "Bukit Bintang station, designated as station MR6, is a pivotal stop on the KL Monorail Line situated in the heart of Kuala Lumpur's premier shopping and entertainment district, often referred to as the Golden Triangle. Elevated above the busy intersection of Jalan Sultan Ismail and Jalan Bukit Bintang, this station serves as a primary gateway for tourists and locals alike accessing the city's most vibrant commercial zone. While originally operating as a standalone monorail station, it has evolved into a key interchange point, offering seamless connectivity to the underground Bukit Bintang MRT station serving the MRT Kajang Line. The integration allows passengers to transfer between the monorail and MRT networks without exiting the paid area, significantly enhancing urban mobility within the capital. The station is fully equipped with essential amenities, including escalators and lifts, ensuring accessibility for all commuters in this high-density area.\n\nThe name \"Bukit Bintang\" translates literally from Malay as \"Star Hill,\" with \"Bukit\" meaning hill and \"Bintang\" meaning star. The area was historically a hilly region, though much of the topography has been leveled or obscured by intense urban development over the decades. The origin of the specific \"Star\" reference remains somewhat ambiguous in local folklore, though it is often associated with the prominence of the location as a center of activity and brightness, a reputation it maintains today as the city's fashion and entertainment nexus. Before its transformation into a concrete jungle of skyscrapers and malls, the area was once a quiet residential district that gradually morphed into the commercial powerhouse seen today.\n\nAs one of the busiest stations in the RapidKL network, Bukit Bintang is distinguished by its unique naming rights history; it was notably the first station in the network to be granted naming rights, briefly known as \"AirAsia-Bukit Bintang\" in partnership with the low-cost carrier, reflecting its status as a high-visibility landmark. Architecturally, the station follows the standard elevated design of the KL Monorail but is tightly hemmed in by surrounding buildings, creating a \"canyon\" effect along Jalan Sultan Ismail. A notable convenience feature is the direct bridged connections linking the station concourse to adjacent shopping complexes, allowing commuters to enter retail spaces like Lot 10 and Sungei Wang Plaza directly from the platform level, bypassing the heavy traffic on the streets below.\n\nThe immediate vicinity of the station is arguably the most concentrated retail hub in Malaysia. Within a short walking distance, visitors can access a cluster of major shopping malls including the upscale Pavilion Kuala Lumpur, Starhill Gallery, Fahrenheit88, and the tech-centric Low Yat Plaza. Just a few minutes away lies the famous Jalan Alor, a street renowned for its sprawling array of outdoor hawker stalls and seafood restaurants that comes alive at night. Additionally, the Changkat Bukit Bintang area offers a vibrant nightlife scene with numerous bistros and pubs. The station's strategic location ensures it remains a pulsing artery of Kuala Lumpur, catering to shoppers, food enthusiasts, and office workers throughout the day and well into the night."
+    },
+    {
+      "stopId": "MR7",
+      "stopName": "Raja Chulan",
+      "stopLat": 3.150878,
+      "stopLon": 101.710432,
+      "routeId": "MR",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.710432,
+          3.150878
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "Neurally Café",
+          "tenant": "Neu Rallly Enterprise",
+          "category": "F&B (Beverage)"
+        },
+        {
+          "name": "Koppiku",
+          "tenant": "Koppiku Sdn Bhd",
+          "category": "F&B (Beverage)"
+        },
+        {
+          "name": "Euronet ATM",
+          "tenant": "Euronet Services Malaysia Sdn Bhd",
+          "category": "ATM"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "Toilet Facilities",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Escalators",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "First Aid Room (For Operation)",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "safety"
+        }
+      ],
+      "routeColor": "84bd00",
+      "routeType": "MR",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From KL Sentral to Titiwangsa",
+          "routeColor": "84bd00",
+          "routeDesc": "Titiwangsa - KL Sentral",
+          "routeLongName": "KL Monorail Line",
+          "stopSequence": 7
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Titiwangsa to KL Sentral",
+          "routeColor": "84bd00",
+          "routeDesc": "Titiwangsa - KL Sentral",
+          "routeLongName": "KL Monorail Line",
+          "stopSequence": 5
+        }
+      ],
+      "isActive": true,
+      "description": "Raja Chulan is an elevated monorail station forming an integral part of the KL Monorail Line, situated deep within the heart of Kuala Lumpur's Golden Triangle. Strategically located above the median of the bustling Jalan Sultan Ismail, the station serves as a critical transport node for the dense concentration of commercial skyscrapers and high-rise office buildings that characterize this section of the central business district. As station MR7 on the network, it sits nestled between the Bukit Bintang and Bukit Nanas stations, acting as a primary gateway for the thousands of corporate employees and professionals working in the surrounding financial hub. The station features the standard dual side-platform design typical of the KL Monorail system, with an elevated concourse that offers commuters a vantage point overlooking the heavy traffic of one of the city's most vital arterial roads. While it experiences peak footfall during weekday rush hours due to the office crowd, it remains a convenient, wheelchair-accessible entry point to the city center throughout the day.\n\nThe station derives its name from the adjacent thoroughfare, Jalan Raja Chulan, which intersects with Jalan Sultan Ismail near the station. The road was formerly known as Weld Road during the colonial era but was renamed to honor Raja Chulan ibni Sultan Abdullah Muhammad Shah II. Born in 1869, Raja Chulan was a prominent member of the Perak royal family who held the title of Raja Di-Hilir of Perak. He was a significant figure in the history of British Malaya, becoming the first Malay unofficial member of the Federal Council in 1924. He was known for his advocacy for Malay education and the inclusion of Malays in the civil service. The renaming of the street in the early 1980s was part of a national initiative to commemorate Malaysian historical figures, permanently etching his legacy into the capital's urban geography.\n\nA notable feature of the Raja Chulan station is its strategic integration into Kuala Lumpur's elevated pedestrian walkway system. While the station primarily serves the corporate sector, it offers excellent connectivity for pedestrians seeking to navigate the city's tropical climate in comfort. A pedestrian bridge links the station directly to nearby commercial developments, effectively plugging it into the wider Bukit Bintang-KLCC pedestrian network. This allows commuters to walk from the station towards the Pavilion Kuala Lumpur shopping mall and the KLCC Convention Centre via air-conditioned or covered walkways, bypassing the traffic on the street level. Consequently, savvy locals often use Raja Chulan as a quieter alternative to the frequently congested Bukit Bintang station when accessing the northern end of the shopping district.\n\nThe immediate vicinity of the Raja Chulan station is dominated by major corporate landmarks and hospitality venues, reflecting its status as a business hub. It stands directly adjacent to The Weld, which holds the distinction of being the first full-fledged supermarket in Kuala Lumpur before evolving into a boutique shopping centre. The station is surrounded by prominent office towers such as Menara Dion, Wisma Genting, and Menara Boustead, which house numerous multinational corporations. The area is also known for its proximity to the Jalan P. Ramlee entertainment precinct, a popular destination for dining and nightlife. Furthermore, the station serves high-end hospitality and residential developments, including the EQ Kuala Lumpur (formerly Hotel Equatorial) and St. Mary Residences, making it a vital hub for both business and leisure travelers within the metropolis."
+    },
+    {
+      "stopId": "MR8",
+      "stopName": "Bukit Nanas",
+      "stopLat": 3.156214,
+      "stopLon": 101.704809,
+      "routeId": "MR",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.704809,
+          3.156214
+        ]
+      },
+      "kiosks": [
+        {
+          "name": "Euronet ATM",
+          "tenant": "Euronet Services Malaysia Sdn Bhd",
+          "category": "ATM"
+        }
+      ],
+      "facilities": [
+        {
+          "name": "Toilet Facilities",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Escalators",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "First Aid Room (For Operation)",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "safety"
+        }
+      ],
+      "routeColor": "84bd00",
+      "routeType": "MR",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From KL Sentral to Titiwangsa",
+          "routeColor": "84bd00",
+          "routeDesc": "Titiwangsa - KL Sentral",
+          "routeLongName": "KL Monorail Line",
+          "stopSequence": 8
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Titiwangsa to KL Sentral",
+          "routeColor": "84bd00",
+          "routeDesc": "Titiwangsa - KL Sentral",
+          "routeLongName": "KL Monorail Line",
+          "stopSequence": 4
+        }
+      ],
+      "isActive": true,
+      "description": "The Bukit Nanas station is an elevated rapid transit station situated along the busy Jalan Sultan Ismail in the heart of Kuala Lumpur's Golden Triangle. Serving the KL Monorail Line, the station acts as a critical transport node for the central business district, catering to a mix of corporate commuters, local residents, and international tourists. While it operates as a distinct station on the monorail network, it is strategically significant due to its close proximity to the Dang Wangi station on the Kelana Jaya Line. A covered pedestrian walkway connects the two stations, allowing passengers to transfer between the monorail and light rail transit systems, traversing the distance of approximately 300 meters comfortably above street level. The station is fully wheelchair accessible, featuring lifts and escalators to facilitate movement between the street level, concourse, and platforms.\n\nThe station derives its name from the adjacent geographical landmark, Bukit Nanas, which translates literally to \"Pineapple Hill\" in Malay. The origin of this name is steeped in local history and legend, dating back to the Selangor Civil War in the 19th century. It is believed that locals planted pineapples around the hill's perimeter to serve as a natural defensive barrier against attackers, as the dense, spiky foliage made the terrain difficult to breach. Today, the hill is home to the KL Forest Eco Park (formerly the Bukit Nanas Forest Reserve), which holds the distinction of being the only remaining tropical rainforest within the city center and one of the oldest permanent forest reserves in Malaysia, gazetted in 1906.\n\nArchitecturally, the station follows the standard elevated design of the KL Monorail system with side platforms encased by a curved roof. A notable feature of this location is its dual character; it sits at the intersection of Kuala Lumpur's intense urban development and its preserved natural heritage. Passengers waiting on the platform are treated to views of modern skyscrapers on one side and the lush canopy of the forest reserve on the other. The station is particularly busy during peak office hours due to the density of corporate offices in the vicinity, as well as during weekends and holidays when tourists flock to the nearby attractions.\n\nThe immediate vicinity of the Bukit Nanas station is populated by some of Kuala Lumpur's most established hospitality and entertainment landmarks. It is the primary stop for visitors heading to the Kuala Lumpur Tower (Menara KL), one of the tallest telecommunications towers in the world, which stands atop the hill. The station also serves major hotels such as the Concorde Hotel, which houses the well-known Hard Rock Cafe Kuala Lumpur, as well as the Shangri-La Hotel and the Renaissance Kuala Lumpur. Furthermore, the station provides convenient access to the Malaysian Tourism Centre (MaTiC) on Jalan Ampang, making it a central starting point for visitors exploring the cultural and historical facets of the capital."
+    },
+    {
+      "stopId": "MR9",
+      "stopName": "Medan Tuanku",
+      "stopLat": 3.15935,
+      "stopLon": 101.69888,
+      "routeId": "MR",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.69888,
+          3.15935
+        ]
+      },
+      "kiosks": [],
+      "facilities": [
+        {
+          "name": "Toilet Facilities",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Escalators",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "First Aid Room (For Operation)",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "safety"
+        }
+      ],
+      "routeColor": "84bd00",
+      "routeType": "MR",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From KL Sentral to Titiwangsa",
+          "routeColor": "84bd00",
+          "routeDesc": "Titiwangsa - KL Sentral",
+          "routeLongName": "KL Monorail Line",
+          "stopSequence": 9
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Titiwangsa to KL Sentral",
+          "routeColor": "84bd00",
+          "routeDesc": "Titiwangsa - KL Sentral",
+          "routeLongName": "KL Monorail Line",
+          "stopSequence": 3
+        }
+      ],
+      "isActive": true,
+      "description": "The Medan Tuanku Monorail station is an elevated rapid transit facility located in the heart of Kuala Lumpur, serving the KL Monorail Line. Situated directly above Jalan Sultan Ismail, one of the city's primary arterial roads, the station functions as a crucial connector between the bustling Chow Kit district to the north and the Golden Triangle business hub to the south. The station features the standard elevated design characteristic of the KL Monorail network, with side platforms and overhead concourses that offer views of the surrounding cityscape. It is particularly valued for its strategic position serving a mix of educational institutions, heritage sites, and modern commercial developments, making it a vibrant stop for students, tourists, and local commuters alike.\n\nThe name \"Medan Tuanku\" carries significant linguistic and geographical weight in the Malay language. \"Medan\" generally translates to a field, square, or open area, while \"Tuanku\" is a royal honorific meaning \"Your Highness\" or \"My Lord,\" typically reserved for the Rulers of the Malay states or the Yang di-Pertuan Agong. The station derives its name from the immediate locality and its proximity to the intersection with Jalan Tuanku Abdul Rahman. This major road was named in honor of Tuanku Abdul Rahman ibni Almarhum Tuanku Muhammad, the first Yang di-Pertuan Agong (Supreme Head of State) of the Federation of Malaya. Consequently, the name reflects the area's historical status as a significant commercial node associated with the royal heritage of the nation's founding figures.\n\nA notable architectural and functional feature of the Medan Tuanku station is its elevated pedestrian connectivity. The station is seamlessly linked via a bridge to Quill City Mall (formerly known as Vision City), allowing passengers to access the shopping complex and the adjacent University Kuala Lumpur (UniKL) City Campus without needing to navigate the heavy traffic on Jalan Sultan Ismail below. This connection has made the station a primary transit point for thousands of university students and faculty members. Additionally, the station serves as the gateway to \"The Row\" (formerly Asian Heritage Row), a celebrated urban regeneration project located on Jalan Doraisamy. This area features a preserved row of 1940s pre-war shophouses that have been adaptively reused to house trendy cafes, restaurants, and event spaces, blending Kuala Lumpur's colonial architectural history with modern lifestyle culture.\n\nBeyond the immediate connection to Quill City Mall and UniKL, the station creates easy access to several other prominent landmarks. The Sheraton Imperial Kuala Lumpur Hotel stands as a major hospitality landmark just across the street, known for its distinct architecture. A short walk from the station leads to the historic Jalan Tuanku Abdul Rahman, a district famous for its high concentration of textile merchants, carpet shops, and traditional fabric boutiques that have operated for decades. The station acts as a bridge between the modern commercialism of the nearby shopping centers and the traditional trade atmosphere of the older city districts."
+    },
+    {
+      "stopId": "MR10",
+      "stopName": "Chow Kit",
+      "stopLat": 3.167358,
+      "stopLon": 101.698379,
+      "routeId": "MR",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.698379,
+          3.167358
+        ]
+      },
+      "kiosks": [],
+      "facilities": [
+        {
+          "name": "Toilet Facilities",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Escalators",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "First Aid Room (For Operation)",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "safety"
+        }
+      ],
+      "routeColor": "84bd00",
+      "routeType": "MR",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From KL Sentral to Titiwangsa",
+          "routeColor": "84bd00",
+          "routeDesc": "Titiwangsa - KL Sentral",
+          "routeLongName": "KL Monorail Line",
+          "stopSequence": 10
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Titiwangsa to KL Sentral",
+          "routeColor": "84bd00",
+          "routeDesc": "Titiwangsa - KL Sentral",
+          "routeLongName": "KL Monorail Line",
+          "stopSequence": 2
+        }
+      ],
+      "isActive": true,
+      "description": "The Chow Kit monorail station serves as a vital transport node within the Kuala Lumpur Monorail network, designated by the station code MR10. Suspended above the bustling intersection of Jalan Tuanku Abdul Rahman, Jalan Sultan Ismail, and Jalan Ipoh, the station sits at the heart of the gritty, vibrant district known as Chow Kit. Unlike the gleaming skyscrapers and modern developments found near the KLCC or Bukit Bintang stations, this neighborhood is characterized by its frenetic commercial energy, rows of traditional pre-war shophouses, and high-density foot traffic. As an elevated station, it provides commuters with a vantage point over one of Kuala Lumpur's busiest road junctions, acting as a primary gateway to the northern section of the city center. While the station does not offer direct interchanges to other rail lines, it functions as a significant hub for rapid bus transit, connecting passengers to outlying suburbs and facilitating movement through one of the city's oldest commercial precincts.\n\nThe station and its surrounding enclave derive their name from Loke Chow Kit, a prominent figure in Kuala Lumpur's colonial history. Born in Penang, Loke Chow Kit was a wealthy tin miner, municipal councilor, and the owner of Chow Kit & Co., which was recorded as the first department store in Kuala Lumpur. His contributions to the city's early development were substantial, and the naming of the area honors his legacy as a community leader and entrepreneur during the late 19th and early 20th centuries. The area has long been a center of commerce, evolving from colonial-era trading posts to the wholesale and retail hub it is recognized as today.\n\nChow Kit is culturally synonymous with the Bazaar Baru Chow Kit, widely regarded as the largest wet market in Kuala Lumpur. Just a short walk from the station, this market is a sensory explosion of fresh produce, meat, local fruits, and spices, attracting locals and restaurateurs from across the Klang Valley. Consequently, the station sees a heavy influx of passengers during the early morning hours as market-goers arrive. In the evenings, the area transforms with the popular \"Bundle Chow Kit\" night markets, famous for second-hand clothing, accessories, and street food. This constant activity ensures the station remains one of the more lively stops on the monorail line, retaining a raw, authentic Kuala Lumpur atmosphere that contrasts sharply with the sanitized malls found elsewhere in the Golden Triangle.\n\nBeyond the markets, the station serves several key landmarks and institutions that anchor the neighborhood. The Gurdwara Sahib Tatt Khalsa, one of the largest and most significant Sikh temples in Southeast Asia, is located nearby, making the station a critical access point for the Sikh community, particularly during major festivals like Vaisakhi. The station is also within walking distance of the Institute of Medical Research and provides access to several budget hotels and wholesale plazas that define the area's economy. While the district is often associated with the older side of KL, the Chow Kit monorail station remains an essential lifeline for the working-class population and adventurous visitors seeking the traditional pulse of the Malaysian capital."
+    },
+    {
+      "stopId": "MR11",
+      "stopName": "Titiwangsa",
+      "stopLat": 3.173192,
+      "stopLon": 101.696022,
+      "routeId": "MR",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.696022,
+          3.173192
+        ]
+      },
+      "kiosks": [],
+      "facilities": [
+        {
+          "name": "Toilet Facilities",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "Escalators",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "amenity"
+        },
+        {
+          "name": "First Aid Room (For Operation)",
+          "category": "Facility",
+          "isAccessible": false,
+          "facilityType": "safety"
+        }
+      ],
+      "routeColor": "84bd00",
+      "routeType": "MR",
+      "isAccessible": true,
+      "trips": [
+        {
+          "agency": "rapidrail",
+          "directionId": 0,
+          "headsign": "From KL Sentral to Titiwangsa",
+          "routeColor": "84bd00",
+          "routeDesc": "Titiwangsa - KL Sentral",
+          "routeLongName": "KL Monorail Line",
+          "stopSequence": 11
+        },
+        {
+          "agency": "rapidrail",
+          "directionId": 1,
+          "headsign": "From Titiwangsa to KL Sentral",
+          "routeColor": "84bd00",
+          "routeDesc": "Titiwangsa - KL Sentral",
+          "routeLongName": "KL Monorail Line",
+          "stopSequence": 1
+        }
+      ],
+      "isActive": true,
+      "description": "Titiwangsa station stands as one of the most critical interchange hubs within Kuala Lumpur's integrated rail network, serving as a vital gateway for the northern sector of the city. Located strategically along the bustling Jalan Tun Razak in the Pekeliling district, the station functions as the northern terminus for the KL Monorail Line. Beyond its role as a monorail stop, Titiwangsa is a major multimodal interchange, seamlessly connecting passengers to the LRT Ampang and Sri Petaling Lines, as well as the recently completed MRT Putrajaya Line. This convergence of three distinct rail lines makes it an essential node for commuters traveling between the central business district of the Golden Triangle, the suburban areas of Sentul and Ampang, and the federal administrative centre of Putrajaya. The monorail station itself is elevated, rising above the heavy traffic of the ring road, and is connected via pedestrian walkways to the adjacent LRT and underground MRT platforms, ensuring smooth transfers for thousands of daily passengers.\n\nThe station derives its name from the Titiwangsa parliamentary constituency and the broader geographical area, which includes the famous nearby lake gardens. The name \"Titiwangsa\" serves as a homage to the Titiwangsa Mountains (Banjaran Titiwangsa), the immense granite mountain range that forms the backbone of the Malay Peninsula. The term is rooted in Sanskrit influence, symbolizing the lineage or spine of the land. Historically, this area of Kuala Lumpur was defined by the Pekeliling Flats (Tun Razak Flats), one of the city's earliest high-rise public housing projects, which stood as a prominent landmark near the station before their eventual demolition to make way for modern redevelopment. The station's location has always been a nexus for transport, historically serving as a major bus interchange before the arrival of the rail networks.\n\nA notable feature of the Titiwangsa Monorail station is its role as a terminus with a buffer stop, where trains switch tracks to begin their return journey south towards KL Sentral. With the integration of the MRT Putrajaya Line, the station has undergone significant upgrades to handle increased footfall, transforming it into a modern integrated transport hub (ITT). This connectivity has been instrumental in alleviating traffic congestion on Jalan Tun Razak and Jalan Pahang. The station plays a pivotal role in urban mobility, particularly for the healthcare sector, as it is the primary rail access point for the expansive Kuala Lumpur General Hospital (HKL) complex, the largest public hospital in Malaysia.\n\nBeyond healthcare and transit, Titiwangsa station serves as the gateway to some of the city's most cherished recreational and cultural landmarks. Just a short distance away lies the Titiwangsa Lake Gardens (Taman Tasik Titiwangsa), a massive recreational park featuring a large lake, jogging tracks, and the Skyride balloon attraction, offering panoramic views of the Kuala Lumpur skyline. The area is also the cultural heart of the city, hosting the National Art Gallery (Balai Seni Negara) and the prestigious Istana Budaya (Palace of Culture), known for its striking architecture inspired by the traditional Malay kite and serving as the country's premier venue for performing arts. Additionally, the station provides convenient access to the KPJ Tawakkal Specialist Hospital and various commercial centers along the Jalan Pahang corridor."
+    }
+  ],
+  "metadata": {
+    "syncRunId": "3de427db-efe7-4920-b7eb-f214c1a68861",
+    "generatedAt": "2025-12-28T13:32:50.828Z",
+    "stationCount": 11
+  }
+}
